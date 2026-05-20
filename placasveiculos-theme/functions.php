@@ -168,6 +168,23 @@ function pv_customizer(WP_Customize_Manager $wp_customize): void {
         'Fabricamos placas para carros e motos seguindo o padrão Mercosul com tecnologia de ponta, entrega rápida e total conformidade com o DENATRAN.',
         'textarea');
 
+    // Fotos das placas no Hero (substituem o mockup CSS quando preenchidas)
+    foreach ([
+        'pv_hero_plate_car_img'  => 'Foto da Placa – Carro (substitui mockup)',
+        'pv_hero_plate_moto_img' => 'Foto da Placa – Moto (substitui mockup)',
+    ] as $setting_id => $setting_label) {
+        $wp_customize->add_setting($setting_id, [
+            'default'           => '',
+            'sanitize_callback' => 'esc_url_raw',
+            'transport'         => 'postMessage',
+        ]);
+        $wp_customize->add_control(new WP_Customize_Image_Control($wp_customize, $setting_id, [
+            'label'       => $setting_label,
+            'description' => __('Deixe em branco para exibir a placa animada em CSS.', 'placasveiculos'),
+            'section'     => 'pv_hero',
+        ]));
+    }
+
     // Estatísticas
     $stats = [
         ['pv_hero_stat1_n', 'Estatística 1 – Número',  'pv_hero', '50k+'],
@@ -263,6 +280,18 @@ function pv_customizer(WP_Customize_Manager $wp_customize): void {
         pv_field($wp_customize, "pv_product_{$n}_category", "Produto {$n} – Categoria",   'pv_products', $p['category']);
         pv_field($wp_customize, "pv_product_{$n}_title",    "Produto {$n} – Título",      'pv_products', $p['title']);
         pv_field($wp_customize, "pv_product_{$n}_desc",     "Produto {$n} – Descrição",   'pv_products', $p['desc'], 'textarea');
+
+        // Foto do produto (substitui mockup da placa na área visual)
+        $wp_customize->add_setting("pv_product_{$n}_img", [
+            'default'           => '',
+            'sanitize_callback' => 'esc_url_raw',
+            'transport'         => 'postMessage',
+        ]);
+        $wp_customize->add_control(new WP_Customize_Image_Control($wp_customize, "pv_product_{$n}_img", [
+            'label'       => "Produto {$n} – Foto da Placa",
+            'description' => __('Substitui o mockup CSS. Deixe em branco para manter a animação.', 'placasveiculos'),
+            'section'     => 'pv_products',
+        ]));
     }
 
     /* ==========================================================
@@ -411,17 +440,30 @@ function pv_customizer(WP_Customize_Manager $wp_customize): void {
     pv_field($wp_customize, 'pv_contact_form_subtitle','Formulário – Descrição',   'pv_contact_section', 'Preencha o formulário e entraremos em contato em até 2 horas.');
 
     /* ==========================================================
-       SEÇÃO: Cores
+       SEÇÃO: Cores – COMPLETO
        ========================================================== */
     $wp_customize->add_section('pv_colors', [
-        'title'    => __('🎨 Cores do Tema', 'placasveiculos'),
-        'priority' => 40,
+        'title'       => __('🎨 Cores do Tema', 'placasveiculos'),
+        'description' => __('Todas as cores usadas no tema. Cada alteração é refletida em tempo real no preview ao lado.', 'placasveiculos'),
+        'priority'    => 40,
     ]);
 
     $colors = [
-        'pv_color_primary' => ['Cor Primária (Azul)',   '#003087'],
-        'pv_color_accent'  => ['Cor de Destaque (Ouro)', '#FFD700'],
+        // Cores principais
+        'pv_color_primary'      => ['Azul Principal (botões, header)',    '#003087'],
+        'pv_color_primary_dark' => ['Azul Escuro (fundo hero, footer)',   '#001a4d'],
+        'pv_color_accent'       => ['Dourado / Destaque (badges, CTA)',   '#FFD700'],
+        'pv_color_accent_dark'  => ['Dourado Escuro (hover do destaque)', '#e6c200'],
+        // Cores de texto
+        'pv_color_text'         => ['Texto Principal',                    '#2C2C2C'],
+        'pv_color_text_light'   => ['Texto Secundário / Suave',           '#5a6a7e'],
+        // Cores de superfície
+        'pv_color_light'        => ['Fundo Claro (seções alternadas)',    '#F4F6F8'],
+        'pv_color_gray'         => ['Cinza (ícones, meta)',               '#8a9bb0'],
+        'pv_color_border'       => ['Bordas e Divisórias',                '#e2e8f0'],
+        'pv_color_success'      => ['Sucesso (mensagens positivas)',      '#10b981'],
     ];
+
     foreach ($colors as $id => [$label, $default]) {
         $wp_customize->add_setting($id, [
             'default'           => $default,
@@ -447,6 +489,7 @@ function pv_customizer(WP_Customize_Manager $wp_customize): void {
                 'pv_hero_stat1_n', 'pv_hero_stat1_l',
                 'pv_hero_stat2_n', 'pv_hero_stat2_l',
                 'pv_hero_stat3_n', 'pv_hero_stat3_l',
+                'pv_hero_plate_car_img', 'pv_hero_plate_moto_img',
             ],
         ],
         'pv_partial_features' => [
@@ -471,7 +514,8 @@ function pv_customizer(WP_Customize_Manager $wp_customize): void {
                 array_map(fn($n) => "pv_product_{$n}_badge",    [1,2,3]),
                 array_map(fn($n) => "pv_product_{$n}_category", [1,2,3]),
                 array_map(fn($n) => "pv_product_{$n}_title",    [1,2,3]),
-                array_map(fn($n) => "pv_product_{$n}_desc",     [1,2,3])
+                array_map(fn($n) => "pv_product_{$n}_desc",     [1,2,3]),
+                array_map(fn($n) => "pv_product_{$n}_img",      [1,2,3])
             ),
         ],
         'pv_partial_howto' => [
@@ -547,19 +591,33 @@ function pv_customizer_preview_js(): void {
 add_action('customize_preview_init', 'pv_customizer_preview_js');
 
 /* ============================================================
-   CSS DINÂMICO – cores do Customizer
+   CSS DINÂMICO – TODAS as cores do Customizer
    ============================================================ */
 function pv_customizer_css(): void {
-    $primary = get_theme_mod('pv_color_primary', '#003087');
-    $accent  = get_theme_mod('pv_color_accent',  '#FFD700');
+    $map = [
+        '--color-primary'      => ['pv_color_primary',      '#003087'],
+        '--color-primary-dark' => ['pv_color_primary_dark', '#001a4d'],
+        '--color-accent'       => ['pv_color_accent',       '#FFD700'],
+        '--color-accent-dark'  => ['pv_color_accent_dark',  '#e6c200'],
+        '--color-text'         => ['pv_color_text',         '#2C2C2C'],
+        '--color-text-light'   => ['pv_color_text_light',   '#5a6a7e'],
+        '--color-light'        => ['pv_color_light',        '#F4F6F8'],
+        '--color-gray'         => ['pv_color_gray',         '#8a9bb0'],
+        '--color-border'       => ['pv_color_border',       '#e2e8f0'],
+        '--color-success'      => ['pv_color_success',      '#10b981'],
+    ];
 
-    if ($primary === '#003087' && $accent === '#FFD700') return;
+    $rules = [];
+    foreach ($map as $var => [$mod, $default]) {
+        $val = get_theme_mod($mod, $default);
+        if ($val !== $default) {
+            $rules[] = $var . ':' . esc_attr($val);
+        }
+    }
 
-    printf(
-        '<style id="pv-custom-colors">:root{--color-primary:%s;--color-accent:%s;}</style>',
-        esc_attr($primary),
-        esc_attr($accent)
-    );
+    if ($rules) {
+        echo '<style id="pv-custom-colors">:root{' . implode(';', $rules) . '}</style>' . "\n";
+    }
 }
 add_action('wp_head', 'pv_customizer_css');
 

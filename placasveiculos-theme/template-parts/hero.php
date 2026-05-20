@@ -66,38 +66,58 @@
 
       <div class="hero-visual" aria-hidden="true">
         <div class="plate-showcase">
-          <div class="plate-card">
-            <div class="plate-card-label"><?php _e('Placa Mercosul — Carro', 'placasveiculos'); ?></div>
-            <div class="plate-mercosul">
-              <div class="plate-mercosul-top">
-                <span class="plate-top-country">BRASIL</span>
-                <div class="plate-top-flag">
-                  <span class="flag-bar flag-green"></span>
-                  <span class="flag-bar flag-yellow"></span>
-                  <span class="flag-bar flag-blue"></span>
+
+          <?php
+          $plates = [
+            [
+              'img_key'   => 'pv_hero_plate_car_img',
+              'label'     => __('Placa Mercosul — Carro', 'placasveiculos'),
+              'alt'       => 'Placa Mercosul para Carro',
+              'css_class' => '',
+              'letters'   => 'ABC',
+              'numbers'   => '1D23',
+            ],
+            [
+              'img_key'   => 'pv_hero_plate_moto_img',
+              'label'     => __('Placa Mercosul — Moto', 'placasveiculos'),
+              'alt'       => 'Placa Mercosul para Moto',
+              'css_class' => 'plate-moto',
+              'letters'   => 'XYZ',
+              'numbers'   => '9A87',
+            ],
+          ];
+          foreach ($plates as $plate):
+            $custom_img = get_theme_mod($plate['img_key'], '');
+          ?>
+            <div class="plate-card">
+              <div class="plate-card-label"><?php echo esc_html($plate['label']); ?></div>
+
+              <?php if ($custom_img): ?>
+                <div class="plate-photo">
+                  <img src="<?php echo esc_url($custom_img); ?>"
+                       alt="<?php echo esc_attr($plate['alt']); ?>"
+                       loading="lazy">
                 </div>
-                <span class="plate-top-country">BR</span>
-              </div>
-              <div class="plate-mercosul-body"><span class="plate-text">ABC<span>1D23</span></span></div>
-              <div class="plate-mercosul-bottom"></div>
-            </div>
-          </div>
-          <div class="plate-card">
-            <div class="plate-card-label"><?php _e('Placa Mercosul — Moto', 'placasveiculos'); ?></div>
-            <div class="plate-mercosul plate-moto">
-              <div class="plate-mercosul-top">
-                <span class="plate-top-country">BRASIL</span>
-                <div class="plate-top-flag">
-                  <span class="flag-bar flag-green"></span>
-                  <span class="flag-bar flag-yellow"></span>
-                  <span class="flag-bar flag-blue"></span>
+              <?php else: ?>
+                <div class="plate-mercosul <?php echo esc_attr($plate['css_class']); ?>">
+                  <div class="plate-mercosul-top">
+                    <span class="plate-top-country">BRASIL</span>
+                    <div class="plate-top-flag">
+                      <span class="flag-bar flag-green"></span>
+                      <span class="flag-bar flag-yellow"></span>
+                      <span class="flag-bar flag-blue"></span>
+                    </div>
+                    <span class="plate-top-country">BR</span>
+                  </div>
+                  <div class="plate-mercosul-body">
+                    <span class="plate-text"><?php echo esc_html($plate['letters']); ?><span><?php echo esc_html($plate['numbers']); ?></span></span>
+                  </div>
+                  <div class="plate-mercosul-bottom"></div>
                 </div>
-                <span class="plate-top-country">BR</span>
-              </div>
-              <div class="plate-mercosul-body"><span class="plate-text">XYZ<span>9A87</span></span></div>
-              <div class="plate-mercosul-bottom"></div>
+              <?php endif; ?>
             </div>
-          </div>
+          <?php endforeach; ?>
+
           <div class="plate-glow"></div>
         </div>
       </div>

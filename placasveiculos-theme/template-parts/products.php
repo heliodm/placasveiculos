@@ -58,29 +58,38 @@
         <article class="product-card reveal <?php echo esc_attr($p['delay']); ?>"
                  aria-label="<?php echo esc_attr($title); ?>">
 
+          <?php $custom_img = get_theme_mod("pv_product_{$n}_img", ''); ?>
           <div class="product-card-visual <?php echo esc_attr($p['bg']); ?>">
             <?php if ($badge): ?>
               <span class="product-card-badge"><?php echo esc_html($badge); ?></span>
             <?php endif; ?>
 
-            <div class="plate-mercosul <?php echo esc_attr($plate_class); ?>"
-                 <?php if ($is_special) echo 'style="background:#111;border-color:#333;"'; ?>>
-              <div class="plate-mercosul-top">
-                <span class="plate-top-country">BRASIL</span>
-                <div class="plate-top-flag">
-                  <span class="flag-bar flag-green"></span>
-                  <span class="flag-bar flag-yellow"></span>
-                  <span class="flag-bar flag-blue"></span>
+            <?php if ($custom_img): ?>
+              <div class="product-plate-photo">
+                <img src="<?php echo esc_url($custom_img); ?>"
+                     alt="<?php echo esc_attr($title); ?>"
+                     loading="lazy">
+              </div>
+            <?php else: ?>
+              <div class="plate-mercosul <?php echo esc_attr($plate_class); ?>"
+                   <?php if ($is_special) echo 'style="background:#111;border-color:#333;"'; ?>>
+                <div class="plate-mercosul-top">
+                  <span class="plate-top-country">BRASIL</span>
+                  <div class="plate-top-flag">
+                    <span class="flag-bar flag-green"></span>
+                    <span class="flag-bar flag-yellow"></span>
+                    <span class="flag-bar flag-blue"></span>
+                  </div>
+                  <span class="plate-top-country">BR</span>
                 </div>
-                <span class="plate-top-country">BR</span>
+                <div class="plate-mercosul-body" <?php if ($is_special) echo 'style="background:#111;"'; ?>>
+                  <span class="plate-text" <?php if ($is_special) echo 'style="color:#FFD700;"'; ?>>
+                    <?php echo esc_html($plate_letters); ?><span <?php if ($is_special) echo 'style="color:#fff;"'; ?>><?php echo esc_html($plate_numbers); ?></span>
+                  </span>
+                </div>
+                <div class="plate-mercosul-bottom"></div>
               </div>
-              <div class="plate-mercosul-body" <?php if ($is_special) echo 'style="background:#111;"'; ?>>
-                <span class="plate-text" <?php if ($is_special) echo 'style="color:#FFD700;"'; ?>>
-                  <?php echo esc_html($plate_letters); ?><span <?php if ($is_special) echo 'style="color:#fff;"'; ?>><?php echo esc_html($plate_numbers); ?></span>
-                </span>
-              </div>
-              <div class="plate-mercosul-bottom"></div>
-            </div>
+            <?php endif; ?>
           </div>
 
           <div class="product-card-body">
