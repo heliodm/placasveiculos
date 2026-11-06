@@ -11,38 +11,39 @@
   -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VeloPlacas – Rapidez e Eficiência em Placas Mercosul</title>
-  <meta name="description" content="VeloPlacas fabrica placas veiculares Mercosul com rapidez, eficiência e total conformidade com o DENATRAN. Entrega expressa para todo o Brasil.">
-  <meta property="og:title" content="VeloPlacas – Placas Mercosul Rápidas">
-  <meta property="og:description" content="Placas Mercosul para carros e motos com entrega expressa. Rapidez e eficiência são o nosso diferencial.">
+  <title>VeloPlacas – Velocidade e Precisão em Placas Mercosul</title>
+  <meta name="description" content="VeloPlacas: a fábrica de placas Mercosul mais rápida do Brasil. Produção expressa, entrega em 24h, qualidade garantida.">
+  <meta property="og:title" content="VeloPlacas – Placas Mercosul em tempo recorde">
+  <meta property="og:description" content="Velocidade e precisão em placas Mercosul para carros e motos.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --color-primary:      #e65100;
       --color-primary-dark: #bf360c;
-      --color-accent:       #ffca28;
-      --color-accent-dark:  #ffb300;
+      --color-secondary:    #ff6d00;
+      --color-accent:       #ffd600;
+      --color-dark:         #1a1a2e;
+      --color-dark-mid:     #16213e;
       --color-white:        #ffffff;
-      --color-light:        #fff8f1;
-      --color-gray:         #90a4ae;
-      --color-text:         #1c2b36;
+      --color-light:        #fff8f0;
+      --color-gray:         #78909c;
+      --color-text:         #1a1a2e;
       --color-text-light:   #546e7a;
-      --color-border:       #ffe0cc;
-      --color-success:      #2e7d32;
-      --font-heading: 'Barlow Condensed', 'Montserrat', sans-serif;
-      --font-body:    'Nunito', sans-serif;
-      --radius-sm:  4px;
-      --radius-md:  8px;
-      --radius-lg:  14px;
-      --radius-xl:  22px;
-      --shadow-sm:  0 2px 8px rgba(230,81,0,.08);
-      --shadow-md:  0 8px 32px rgba(230,81,0,.16);
+      --color-border:       #ffe0b2;
+      --font-heading: 'Nunito', sans-serif;
+      --font-body:    'Roboto', sans-serif;
+      --radius-sm:  8px;
+      --radius-md:  16px;
+      --radius-lg:  24px;
+      --radius-xl:  36px;
+      --shadow-sm:  0 2px 8px rgba(230,81,0,.1);
+      --shadow-md:  0 8px 32px rgba(230,81,0,.18);
       --shadow-lg:  0 20px 60px rgba(230,81,0,.24);
       --shadow-xl:  0 32px 80px rgba(230,81,0,.30);
-      --transition: all .25s ease;
+      --transition: all .3s cubic-bezier(.4,0,.2,1);
       --container-max: 1200px;
     }
 
@@ -58,401 +59,181 @@
     }
     img { max-width: 100%; height: auto; display: block; }
     a  { color: var(--color-primary); text-decoration: none; transition: var(--transition); }
-    a:hover { color: var(--color-accent-dark); }
+    a:hover { color: var(--color-primary-dark); }
     ul, ol { list-style: none; }
     button { cursor: pointer; border: none; background: none; font-family: inherit; }
 
     h1,h2,h3,h4,h5,h6 {
       font-family: var(--font-heading);
-      font-weight: 700;
+      font-weight: 800;
       line-height: 1.15;
-      color: var(--color-primary-dark);
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
+      color: var(--color-dark);
     }
     h1 { font-size: clamp(2.4rem, 5.5vw, 4.2rem); }
-    h2 { font-size: clamp(1.9rem, 3.8vw, 3rem); }
-    h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
-    h4 { font-size: 1.3rem; }
+    h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); }
+    h3 { font-size: clamp(1.2rem, 2.2vw, 1.6rem); }
+    h4 { font-size: 1.2rem; }
     p  { margin-bottom: 1rem; }
-    .lead { font-size: 1.15rem; color: var(--color-text-light); line-height: 1.7; }
 
     .container { max-width: var(--container-max); margin: 0 auto; padding: 0 1.5rem; }
     .section { padding: 5rem 0; }
     .section-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
+      display: inline-flex; align-items: center; gap: .5rem;
       background: rgba(230,81,0,.1);
       color: var(--color-primary);
-      font-size: .8rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      padding: .4rem 1rem;
-      border-radius: 100px;
-      margin-bottom: 1rem;
+      font-size: .78rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase;
+      padding: .4rem 1rem; border-radius: 100px; margin-bottom: 1rem;
     }
-    .section-tag::before {
-      content: '';
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: var(--color-accent);
-    }
+    .section-tag::before { content: '⚡'; font-size: .8rem; }
     .section-title  { margin-bottom: 1rem; }
-    .section-subtitle {
-      max-width: 560px;
-      color: var(--color-text-light);
-      font-size: 1.05rem;
-      margin-bottom: 3rem;
-      text-transform: none;
-      letter-spacing: 0;
-      font-family: var(--font-body);
-      font-weight: 400;
-    }
+    .section-subtitle { max-width: 560px; color: var(--color-text-light); font-size: 1.05rem; margin-bottom: 3rem; }
     .text-center { text-align: center; }
     .text-center .section-subtitle { margin-left: auto; margin-right: auto; }
 
     /* BUTTONS */
     .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: .6rem;
-      padding: .875rem 2rem;
-      border-radius: var(--radius-sm);
-      font-family: var(--font-heading);
-      font-size: 1rem;
-      font-weight: 700;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      transition: var(--transition);
-      white-space: nowrap;
+      display: inline-flex; align-items: center; gap: .6rem;
+      padding: .9rem 2rem; border-radius: var(--radius-sm);
+      font-family: var(--font-heading); font-size: .95rem; font-weight: 800;
+      letter-spacing: .03em; transition: var(--transition); white-space: nowrap;
+      clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%, 12px 50%);
     }
     .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
     .btn--primary {
-      background: var(--color-primary);
+      background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
       color: var(--color-white);
-      box-shadow: 0 4px 20px rgba(230,81,0,.35);
+      box-shadow: 0 4px 24px rgba(230,81,0,.5);
     }
-    .btn--primary:hover {
-      background: var(--color-primary-dark);
-      color: var(--color-white);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 30px rgba(230,81,0,.45);
-    }
+    .btn--primary:hover { background: linear-gradient(90deg, var(--color-primary-dark), var(--color-primary)); color: var(--color-white); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(230,81,0,.6); }
     .btn--accent {
       background: var(--color-accent);
-      color: var(--color-primary-dark);
-      box-shadow: 0 4px 20px rgba(255,202,40,.4);
+      color: var(--color-dark);
+      box-shadow: 0 4px 20px rgba(255,214,0,.5);
     }
-    .btn--accent:hover {
-      background: var(--color-accent-dark);
-      color: var(--color-primary-dark);
-      transform: translateY(-2px);
-    }
+    .btn--accent:hover { background: #ffca28; color: var(--color-dark); transform: translateY(-2px); }
     .btn--outline {
-      background: transparent;
-      color: var(--color-white);
-      border: 2px solid rgba(255,255,255,.5);
+      background: transparent; color: var(--color-primary); border: 2.5px solid var(--color-primary);
+      clip-path: none; border-radius: var(--radius-sm);
     }
-    .btn--outline:hover {
-      background: rgba(255,255,255,.12);
-      color: var(--color-white);
-      border-color: var(--color-white);
-    }
+    .btn--outline:hover { background: var(--color-primary); color: var(--color-white); }
     .btn--cta-primary {
-      background: var(--color-accent);
-      color: var(--color-primary-dark);
-      box-shadow: 0 4px 20px rgba(255,202,40,.35);
+      background: var(--color-white); color: var(--color-primary);
+      box-shadow: 0 4px 20px rgba(0,0,0,.2);
+      clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%, 12px 50%);
     }
-    .btn--cta-primary:hover {
-      background: var(--color-accent-dark);
-      color: var(--color-primary-dark);
-      transform: translateY(-2px);
-    }
-    .btn--cta-secondary {
-      background: transparent;
-      color: var(--color-white);
-      border: 2px solid rgba(255,255,255,.4);
-    }
-    .btn--cta-secondary:hover {
-      background: rgba(255,255,255,.12);
-      color: var(--color-white);
-      transform: translateY(-2px);
-    }
+    .btn--cta-primary:hover { background: var(--color-accent); color: var(--color-dark); transform: translateY(-2px); }
+    .btn--cta-secondary { background: rgba(255,255,255,.12); color: var(--color-white); border: 2px solid rgba(255,255,255,.4); clip-path: none; border-radius: var(--radius-sm); }
+    .btn--cta-secondary:hover { background: rgba(255,255,255,.22); color: var(--color-white); transform: translateY(-2px); }
 
     /* HEADER */
     .site-header {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 1000;
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(26,26,46,.96); backdrop-filter: blur(16px);
+      border-bottom: 2px solid rgba(230,81,0,.0);
       transition: var(--transition);
-      background: rgba(191,54,12,.97);
     }
-    .site-header.scrolled {
-      background: rgba(191,54,12,.99);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      box-shadow: 0 4px 24px rgba(230,81,0,.3);
-    }
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 76px;
-    }
+    .site-header.scrolled { border-bottom-color: rgba(230,81,0,.5); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
     .site-logo {
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-      font-family: var(--font-heading);
-      font-weight: 800;
-      font-size: 1.5rem;
+      display: flex; align-items: center; gap: .75rem;
+      font-family: var(--font-heading); font-weight: 900; font-size: 1.5rem;
       color: var(--color-white);
-      letter-spacing: .04em;
-      text-transform: uppercase;
     }
-    .site-logo .logo-icon {
-      width: 44px; height: 44px;
-      background: var(--color-accent);
-      border-radius: var(--radius-sm);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.1rem;
-      flex-shrink: 0;
-      position: relative;
-      overflow: hidden;
-    }
-    .site-logo .logo-icon::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 7px;
-      background: var(--color-primary-dark);
-    }
-    .site-logo .logo-icon::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 7px;
-      background: var(--color-primary-dark);
-    }
-    .site-logo .logo-text span { color: var(--color-accent); }
+    .site-logo .logo-icon { font-size: 1.6rem; }
+    .site-logo .logo-text { letter-spacing: -.01em; }
+    .site-logo .logo-text span { color: var(--color-secondary); }
     .site-logo:hover { color: var(--color-white); }
     .main-nav ul { display: flex; align-items: center; gap: 2rem; }
-    .main-nav a {
-      color: rgba(255,255,255,.85);
-      font-family: var(--font-heading);
-      font-size: 1rem;
-      font-weight: 600;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      position: relative;
-      padding: .25rem 0;
-    }
-    .main-nav a::after {
-      content: '';
-      position: absolute;
-      bottom: -2px; left: 0;
-      width: 0; height: 2px;
-      background: var(--color-accent);
-      transition: var(--transition);
-    }
+    .main-nav a { color: rgba(255,255,255,.8); font-size: .9rem; font-weight: 700; letter-spacing: .03em; position: relative; padding: .25rem 0; }
+    .main-nav a::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 2px; background: var(--color-secondary); transition: var(--transition); }
     .main-nav a:hover { color: var(--color-white); }
     .main-nav a:hover::after { width: 100%; }
     .header-cta { display: flex; align-items: center; gap: 1rem; }
-    .menu-toggle {
-      display: none;
-      width: 40px; height: 40px;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      border-radius: var(--radius-sm);
-      background: rgba(255,255,255,.1);
+    .menu-toggle { display: none; width: 40px; height: 40px; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border-radius: var(--radius-sm); background: rgba(255,255,255,.1); }
+    .menu-toggle span { display: block; width: 22px; height: 2px; background: var(--color-white); transition: var(--transition); border-radius: 2px; }
+
+    /* HERO — dark bg, orange diagonal energy */
+    .hero {
+      position: relative; min-height: 100vh;
+      display: flex; align-items: center; overflow: hidden;
+      background: var(--color-dark);
+      clip-path: none;
     }
-    .menu-toggle span {
-      display: block;
-      width: 22px; height: 2px;
+    .hero::after {
+      content: '';
+      position: absolute; bottom: -1px; left: 0; right: 0; height: 80px;
       background: var(--color-white);
-      transition: var(--transition);
-      border-radius: 2px;
+      clip-path: polygon(0 100%, 100% 0, 100% 100%);
+    }
+    .hero-bg { position: absolute; inset: 0; overflow: hidden; }
+    .hero-diagonal {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, var(--color-dark) 45%, var(--color-primary-dark) 100%);
+    }
+    .hero-diagonal-stripe {
+      position: absolute; top: 0; bottom: 0; right: 0; width: 55%;
+      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 50%, var(--color-accent) 100%);
+      clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+      opacity: .15;
+    }
+    .hero-speed-lines {
+      position: absolute; inset: 0;
+      background-image: repeating-linear-gradient(135deg, transparent, transparent 40px, rgba(255,255,255,.018) 40px, rgba(255,255,255,.018) 42px);
+    }
+    .hero-glow {
+      position: absolute; width: 500px; height: 500px; border-radius: 50%;
+      background: var(--color-primary); filter: blur(120px); opacity: .12;
+      top: 50%; right: 10%; transform: translateY(-50%);
     }
 
-    /* HERO – diagonal split */
-    .hero {
-      position: relative;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      background: #1c2b36;
-    }
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 0; right: 0;
-      width: 55%;
-      height: 100%;
-      background: linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
-      clip-path: polygon(10% 0%, 100% 0%, 100% 100%, 0% 100%);
-      z-index: 0;
-    }
-    .hero-bg { position: absolute; inset: 0; overflow: hidden; z-index: 0; }
-    .hero-bg-pattern {
-      position: absolute; inset: 0;
-      opacity: 0.03;
-      background-image:
-        radial-gradient(circle at 20% 80%, rgba(255,202,40,1) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(230,81,0,1) 0%, transparent 50%);
-    }
-    .hero-bg-lines {
-      position: absolute; inset: 0;
-      opacity: 0.03;
-      background-image:
-        linear-gradient(rgba(255,255,255,1) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,1) 1px, transparent 1px);
-      background-size: 60px 60px;
-    }
-    .hero-floating {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(80px);
-      opacity: .12;
-      animation: float 8s ease-in-out infinite;
-    }
-    .hero-floating-1 { width: 500px; height: 500px; background: var(--color-accent); top: -150px; right: 10%; }
-    .hero-floating-2 { width: 350px; height: 350px; background: var(--color-primary); bottom: -80px; left: 5%; animation-delay: -4s; }
-    @keyframes float {
-      0%,100% { transform: translateY(0) scale(1); }
-      50%      { transform: translateY(-30px) scale(1.05); }
-    }
     .hero-inner {
       position: relative;
-      z-index: 1;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: center;
-      padding: 8rem 0 5rem;
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 4rem; align-items: center;
+      padding: 8rem 0 7rem;
     }
     .hero-content { color: var(--color-white); }
     .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
-      background: rgba(255,202,40,.15);
-      border: 1px solid rgba(255,202,40,.3);
-      color: var(--color-accent);
-      font-size: .8rem;
-      font-weight: 700;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      padding: .45rem 1.1rem;
-      border-radius: 100px;
-      margin-bottom: 1.5rem;
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: rgba(255,109,0,.18); border: 1px solid rgba(255,109,0,.5);
+      color: var(--color-secondary); font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+      padding: .45rem 1.1rem; border-radius: 100px; margin-bottom: 1.5rem;
       animation: fadeInDown .6s ease both;
     }
-    .hero-badge-dot {
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: var(--color-accent);
-      animation: pulse 2s ease-in-out infinite;
-    }
-    @keyframes pulse {
-      0%,100% { opacity: 1; transform: scale(1); }
-      50%      { opacity: .5; transform: scale(1.3); }
-    }
+    .hero-badge-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--color-accent); animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity:1; transform:scale(1); } 50% { opacity:.5; transform:scale(1.4); } }
     .hero-title { color: var(--color-white); margin-bottom: 1.5rem; animation: fadeInDown .6s .1s ease both; }
-    .hero-title .highlight { color: var(--color-accent); position: relative; }
-    .hero-title .highlight::after {
-      content: '';
-      position: absolute;
-      left: 0; bottom: -4px;
-      width: 100%; height: 3px;
-      background: var(--color-accent);
-      border-radius: 2px;
+    .hero-title .highlight {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--color-secondary), var(--color-accent));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
     }
-    .hero-subtitle {
-      font-size: 1.1rem;
-      color: rgba(255,255,255,.8);
-      margin-bottom: 2.5rem;
-      line-height: 1.7;
-      max-width: 480px;
-      text-transform: none;
-      letter-spacing: 0;
-      font-family: var(--font-body);
-      font-weight: 400;
-      animation: fadeInDown .6s .2s ease both;
-    }
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      flex-wrap: wrap;
-      margin-bottom: 3rem;
-      animation: fadeInDown .6s .3s ease both;
-    }
+    .hero-subtitle { font-size: 1.1rem; color: rgba(255,255,255,.75); margin-bottom: 2.5rem; line-height: 1.7; max-width: 480px; animation: fadeInDown .6s .2s ease both; }
+    .hero-actions { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; animation: fadeInDown .6s .3s ease both; }
     .hero-stats { display: flex; gap: 2.5rem; animation: fadeInDown .6s .4s ease both; }
-    .hero-stat-number {
-      font-family: var(--font-heading);
-      font-size: 2.8rem;
-      font-weight: 800;
-      color: var(--color-accent);
-      line-height: 1;
-      letter-spacing: .02em;
-    }
-    .hero-stat-label {
-      font-size: .8rem;
-      color: rgba(255,255,255,.65);
-      margin-top: .25rem;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: .06em;
-    }
+    .hero-stat-number { font-family: var(--font-heading); font-size: 2rem; font-weight: 900; color: var(--color-secondary); line-height: 1; }
+    .hero-stat-label { font-size: .78rem; color: rgba(255,255,255,.55); margin-top: .25rem; }
     .hero-visual { display: flex; align-items: center; justify-content: center; animation: fadeInRight .8s .2s ease both; }
-    .plate-showcase { position: relative; display: flex; flex-direction: column; gap: 2rem; align-items: center; }
-    .plate-card {
-      background: rgba(255,255,255,.1);
-      border: 1px solid rgba(255,255,255,.2);
+    .plate-showcase {
+      position: relative; display: flex; flex-direction: column; gap: 1.5rem; align-items: center;
+      padding: 2.5rem;
+      background: rgba(255,255,255,.04); border: 1px solid rgba(255,109,0,.2); border-radius: var(--radius-xl);
       backdrop-filter: blur(10px);
-      border-radius: var(--radius-xl);
-      padding: 2rem;
-      text-align: center;
-      transition: var(--transition);
     }
-    .plate-card:hover { background: rgba(255,255,255,.15); transform: translateY(-4px); box-shadow: var(--shadow-lg); }
-    .plate-card-label {
-      font-size: .75rem;
-      color: rgba(255,255,255,.65);
-      font-weight: 600;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      margin-bottom: 1rem;
-      font-family: var(--font-heading);
+    .plate-showcase::before {
+      content: ''; position: absolute; inset: 0; border-radius: var(--radius-xl);
+      background: linear-gradient(135deg, rgba(230,81,0,.08), transparent);
     }
-    .plate-mercosul {
-      width: 240px; height: 80px;
-      background: #ffffff;
-      border-radius: 6px;
-      border: 2px solid #ccc;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 4px 20px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.8);
-      display: flex;
-      flex-direction: column;
-      font-family: var(--font-heading);
+    .plate-card-label { font-size: .72rem; color: rgba(255,255,255,.5); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .75rem; text-align: center; }
+    .speed-badge {
+      position: absolute; top: -1rem; right: -1rem;
+      background: linear-gradient(135deg, var(--color-secondary), var(--color-accent));
+      color: var(--color-dark); font-family: var(--font-heading); font-weight: 900; font-size: .75rem;
+      padding: .4rem .8rem; border-radius: 100px;
     }
-    .plate-mercosul-top {
-      background: var(--color-primary);
-      height: 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 6px;
-      flex-shrink: 0;
-    }
+
+    /* PLATE MOCKUP */
+    .plate-mercosul { width: 240px; height: 80px; background: #fff; border-radius: 6px; border: 2px solid #ccc; position: relative; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,.3); display: flex; flex-direction: column; font-family: var(--font-heading); }
+    .plate-mercosul-top { background: var(--color-primary); height: 18px; display: flex; align-items: center; justify-content: space-between; padding: 0 6px; flex-shrink: 0; }
     .plate-top-country { color: #fff; font-size: .5rem; font-weight: 700; letter-spacing: .08em; }
     .plate-top-flag { display: flex; gap: 1px; align-items: center; }
     .flag-bar { width: 3px; height: 9px; border-radius: 1px; }
@@ -460,381 +241,181 @@
     .flag-yellow { background: #FFDF00; }
     .flag-blue   { background: #002776; }
     .plate-mercosul-body { flex: 1; display: flex; align-items: center; justify-content: center; padding: 0 8px; }
-    .plate-text {
-      font-family: 'Barlow Condensed', 'Montserrat', sans-serif;
-      font-size: 1.8rem;
-      font-weight: 900;
-      letter-spacing: .15em;
-      color: #1a1a1a;
-      text-transform: uppercase;
-    }
+    .plate-text { font-family: 'Nunito', sans-serif; font-size: 1.8rem; font-weight: 900; letter-spacing: .15em; color: #1a1a1a; text-transform: uppercase; }
     .plate-text span { color: var(--color-primary); }
     .plate-mercosul-bottom { height: 8px; background: var(--color-primary); flex-shrink: 0; }
     .plate-moto { width: 160px; height: 80px; }
     .plate-moto .plate-text { font-size: 1.4rem; }
-    .plate-glow {
-      position: absolute;
-      width: 200px; height: 200px;
-      background: var(--color-accent);
-      border-radius: 50%;
-      filter: blur(60px);
-      opacity: .2;
-      top: 50%; left: 50%;
-      transform: translate(-50%,-50%);
-      pointer-events: none;
-    }
 
     /* BADGES STRIP */
-    .badges-strip {
-      background: var(--color-primary);
-      border: none;
-      padding: 1.25rem 0;
-    }
-    .badges-inner {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 3rem;
-      flex-wrap: wrap;
-    }
-    .badge-item {
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-      color: rgba(255,255,255,.9);
-      font-size: .85rem;
-      font-weight: 700;
-      white-space: nowrap;
-      font-family: var(--font-heading);
-      letter-spacing: .04em;
-      text-transform: uppercase;
-    }
-    .badge-item-icon { font-size: 1.3rem; color: var(--color-accent); }
+    .badges-strip { background: var(--color-dark); padding: 1.25rem 0; border-bottom: 2px solid rgba(230,81,0,.2); }
+    .badges-inner { display: flex; align-items: center; justify-content: center; gap: 3rem; flex-wrap: wrap; }
+    .badge-item { display: flex; align-items: center; gap: .75rem; color: rgba(255,255,255,.65); font-size: .83rem; font-weight: 700; white-space: nowrap; }
+    .badge-item-icon { font-size: 1.2rem; }
 
     /* FEATURES */
-    .features { background: var(--color-white); }
+    .features { background: var(--color-light); position: relative; overflow: hidden; }
+    .features::before { content: ''; position: absolute; top: -40px; left: -40px; width: 300px; height: 300px; background: var(--color-primary); border-radius: 50%; filter: blur(100px); opacity: .05; }
     .features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
     .feature-card {
-      padding: 2rem;
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--color-border);
-      background: var(--color-white);
-      transition: var(--transition);
-      position: relative;
-      overflow: hidden;
+      padding: 2rem; border-radius: var(--radius-md); border: 2px solid transparent;
+      background: var(--color-white); transition: var(--transition);
+      position: relative; overflow: hidden;
     }
-    .feature-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: var(--transition);
-    }
-    .feature-card:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--color-primary);
-    }
-    .feature-card:hover::before { transform: scaleX(1); }
-    .feature-icon {
-      width: 56px; height: 56px;
-      background: linear-gradient(135deg, var(--color-primary), #ff7043);
-      border-radius: var(--radius-md);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.25rem;
-      color: var(--color-white);
-      font-size: 1.4rem;
-    }
-    .feature-title { font-size: 1.15rem; font-family: var(--font-heading); font-weight: 700; color: var(--color-primary-dark); margin-bottom: .5rem; }
-    .feature-desc { font-size: .9rem; color: var(--color-text-light); line-height: 1.6; margin: 0; text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
+    .feature-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--color-primary), var(--color-accent)); }
+    .feature-card:hover { border-color: rgba(230,81,0,.2); transform: translateY(-6px); box-shadow: var(--shadow-md); }
+    .feature-icon { width: 56px; height: 56px; background: rgba(230,81,0,.1); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 1.4rem; }
+    .feature-title { font-size: 1.05rem; font-family: var(--font-heading); font-weight: 800; color: var(--color-dark); margin-bottom: .5rem; }
+    .feature-desc { font-size: .88rem; color: var(--color-text-light); line-height: 1.6; margin: 0; }
 
     /* PRODUCTS */
-    .products { background: var(--color-light); }
+    .products { background: var(--color-white); }
     .products-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
-    .product-card {
-      background: var(--color-white);
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      box-shadow: var(--shadow-sm);
-      transition: var(--transition);
-      border: 1px solid var(--color-border);
-    }
-    .product-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: transparent; }
-    .product-card-visual {
-      height: 220px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem;
-      position: relative;
-      overflow: hidden;
-    }
-    .product-card-visual.bg-blue  { background: linear-gradient(135deg, #bf360c, #e65100); }
-    .product-card-visual.bg-navy  { background: linear-gradient(135deg, #1c2b36, #37474f); }
-    .product-card-visual.bg-dark  { background: linear-gradient(135deg, #1a1a1a, #37474f); }
-    .product-card-visual .plate-mercosul { transform: scale(1.1); transition: var(--transition); }
-    .product-card:hover .plate-mercosul { transform: scale(1.15) rotate(-1deg); }
-    .product-card-badge {
-      position: absolute; top: 1rem; right: 1rem;
-      background: var(--color-accent);
-      color: var(--color-primary-dark);
-      font-size: .7rem; font-weight: 800;
-      letter-spacing: .06em; text-transform: uppercase;
-      padding: .3rem .75rem;
-      border-radius: 100px;
-      font-family: var(--font-heading);
-    }
+    .product-card { background: var(--color-white); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition); border: 2px solid #f0f0f0; }
+    .product-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: rgba(230,81,0,.3); }
+    .product-card-visual { height: 220px; display: flex; align-items: center; justify-content: center; padding: 2rem; position: relative; overflow: hidden; }
+    .product-card-visual.bg-blue  { background: linear-gradient(135deg, var(--color-dark), #2d2d4e); }
+    .product-card-visual.bg-navy  { background: linear-gradient(135deg, #1a1a0e, #3d2000); }
+    .product-card-visual.bg-dark  { background: linear-gradient(135deg, #0a0a0a, #1a0000); }
+    .product-card-visual::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--color-primary), var(--color-accent)); }
+    .product-card-visual .plate-mercosul { transition: var(--transition); }
+    .product-card:hover .plate-mercosul { transform: scale(1.1) rotate(-2deg); }
+    .product-card-badge { position: absolute; top: 1rem; right: 1rem; background: linear-gradient(90deg, var(--color-primary), var(--color-secondary)); color: var(--color-white); font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .3rem .75rem; border-radius: 100px; }
     .product-card-body { padding: 1.75rem; }
-    .product-card-category { font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--color-primary); margin-bottom: .5rem; font-family: var(--font-heading); }
-    .product-card-title { font-size: 1.3rem; margin-bottom: .75rem; }
-    .product-card-desc { font-size: .9rem; color: var(--color-text-light); margin-bottom: 1.5rem; line-height: 1.6; text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
+    .product-card-category { font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--color-primary); margin-bottom: .5rem; }
+    .product-card-title { font-size: 1.15rem; margin-bottom: .75rem; }
+    .product-card-desc { font-size: .88rem; color: var(--color-text-light); margin-bottom: 1.5rem; line-height: 1.6; }
 
     /* HOW IT WORKS */
-    .how-it-works { background: var(--color-white); }
+    .how-it-works { background: var(--color-dark); color: var(--color-white); }
+    .how-it-works .section-tag { background: rgba(255,109,0,.15); color: var(--color-secondary); }
+    .how-it-works .section-title { color: var(--color-white); }
+    .how-it-works .section-subtitle { color: rgba(255,255,255,.65); }
     .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; position: relative; }
-    .steps-grid::before {
-      content: '';
-      position: absolute;
-      top: 32px;
-      left: calc(25% / 2);
-      right: calc(25% / 2);
-      height: 2px;
-      background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
-    }
-    .step-card { text-align: center; position: relative; }
-    .step-number {
-      width: 64px; height: 64px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
-      color: var(--color-white);
-      font-family: var(--font-heading);
-      font-size: 1.5rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 1.5rem;
-      position: relative; z-index: 1;
-      box-shadow: 0 4px 20px rgba(230,81,0,.35);
-      border: 3px solid var(--color-white);
-    }
-    .step-title { font-size: 1.1rem; margin-bottom: .5rem; }
-    .step-desc { font-size: .875rem; color: var(--color-text-light); line-height: 1.6; margin: 0; text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
+    .steps-grid::before { content: ''; position: absolute; top: 32px; left: calc(25% / 2); right: calc(25% / 2); height: 3px; background: linear-gradient(90deg, var(--color-primary), var(--color-accent)); border-radius: 2px; }
+    .step-card { text-align: center; }
+    .step-number { width: 64px; height: 64px; border-radius: var(--radius-sm); background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: var(--color-white); font-family: var(--font-heading); font-size: 1.5rem; font-weight: 900; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; position: relative; z-index: 1; box-shadow: 0 6px 24px rgba(230,81,0,.4); transform: rotate(-4deg); }
+    .step-title { font-size: 1rem; color: var(--color-white); margin-bottom: .5rem; }
+    .step-desc { font-size: .875rem; color: rgba(255,255,255,.6); line-height: 1.6; margin: 0; }
 
     /* ABOUT */
     .about { background: var(--color-light); }
     .about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
     .about-visual { position: relative; }
-    .about-image-wrapper {
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      box-shadow: var(--shadow-xl);
-      background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
-      aspect-ratio: 4/3;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .about-image-placeholder { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; color: rgba(255,255,255,.75); font-size: .9rem; font-weight: 500; text-transform: none; letter-spacing: 0; }
-    .about-image-icon { font-size: 4rem; filter: drop-shadow(0 4px 12px rgba(0,0,0,.3)); }
-    .about-badge {
-      position: absolute; bottom: -1.5rem; right: -1.5rem;
-      background: var(--color-white);
-      border-radius: var(--radius-lg);
-      padding: 1.25rem 1.5rem;
-      box-shadow: var(--shadow-lg);
-      display: flex; align-items: center; gap: 1rem;
-      border: 1px solid var(--color-border);
-    }
-    .about-badge-icon {
-      width: 48px; height: 48px;
-      background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
-      border-radius: var(--radius-sm);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.4rem; flex-shrink: 0;
-    }
-    .about-badge-text strong { display: block; font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800; color: var(--color-primary-dark); line-height: 1; }
-    .about-badge-text span { font-size: .78rem; color: var(--color-text-light); text-transform: none; letter-spacing: 0; font-family: var(--font-body); }
+    .about-image-wrapper { border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-xl); background: linear-gradient(135deg, var(--color-dark), var(--color-primary-dark)); aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; }
+    .about-image-placeholder { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; color: rgba(255,255,255,.8); font-size: .9rem; font-weight: 600; }
+    .about-image-icon { font-size: 4rem; }
+    .about-badge { position: absolute; bottom: -1.5rem; right: -1.5rem; background: var(--color-white); border-radius: var(--radius-md); padding: 1.25rem 1.5rem; box-shadow: var(--shadow-lg); display: flex; align-items: center; gap: 1rem; }
+    .about-badge-icon { width: 48px; height: 48px; background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; flex-shrink: 0; }
+    .about-badge-text strong { display: block; font-family: var(--font-heading); font-size: 1.4rem; font-weight: 900; color: var(--color-primary); line-height: 1; }
+    .about-badge-text span { font-size: .78rem; color: var(--color-text-light); }
     .about-list { margin: 2rem 0; display: flex; flex-direction: column; gap: 1rem; }
     .about-list-item { display: flex; align-items: flex-start; gap: .875rem; }
-    .about-list-icon {
-      width: 24px; height: 24px;
-      background: rgba(230,81,0,.12);
-      border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0; margin-top: .1rem;
-      color: var(--color-primary); font-size: .75rem; font-weight: 700;
-    }
-    .about-list-text { font-size: .95rem; color: var(--color-text); line-height: 1.5; text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
+    .about-list-icon { width: 24px; height: 24px; background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: .1rem; color: var(--color-white); font-size: .7rem; font-weight: 800; }
+    .about-list-text { font-size: .95rem; color: var(--color-text); }
 
     /* TESTIMONIALS */
-    .testimonials { background: var(--color-primary-dark); color: var(--color-white); }
-    .testimonials .section-tag { background: rgba(255,202,40,.15); color: var(--color-accent); }
+    .testimonials { background: var(--color-dark-mid); color: var(--color-white); }
+    .testimonials .section-tag { background: rgba(255,109,0,.12); color: var(--color-secondary); }
     .testimonials .section-title { color: var(--color-white); }
-    .testimonials .section-subtitle { color: rgba(255,255,255,.7); }
+    .testimonials .section-subtitle { color: rgba(255,255,255,.65); }
     .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-    .testimonial-card {
-      background: rgba(255,255,255,.07);
-      border: 1px solid rgba(255,255,255,.1);
-      border-radius: var(--radius-lg);
-      padding: 2rem;
-      transition: var(--transition);
-    }
-    .testimonial-card:hover { background: rgba(255,255,255,.12); transform: translateY(-4px); }
-    .testimonial-stars { display: flex; gap: .25rem; margin-bottom: 1rem; font-size: 1rem; color: var(--color-accent); }
-    .testimonial-text { color: rgba(255,255,255,.85); font-size: .95rem; line-height: 1.7; margin-bottom: 1.5rem; font-style: italic; text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
+    .testimonial-card { background: rgba(255,255,255,.05); border: 1px solid rgba(255,109,0,.2); border-radius: var(--radius-lg); padding: 2rem; transition: var(--transition); }
+    .testimonial-card:hover { background: rgba(255,109,0,.08); transform: translateY(-4px); border-color: rgba(255,109,0,.4); }
+    .testimonial-stars { display: flex; gap: .25rem; margin-bottom: 1rem; font-size: 1.1rem; color: var(--color-accent); }
+    .testimonial-text { color: rgba(255,255,255,.8); font-size: .92rem; line-height: 1.7; margin-bottom: 1.5rem; font-style: italic; }
     .testimonial-author { display: flex; align-items: center; gap: .875rem; }
-    .testimonial-avatar {
-      width: 44px; height: 44px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
-      display: flex; align-items: center; justify-content: center;
-      font-family: var(--font-heading); font-weight: 800; color: var(--color-primary-dark);
-      font-size: 1rem; flex-shrink: 0;
-    }
-    .testimonial-name { font-family: var(--font-heading); font-weight: 700; color: var(--color-white); font-size: 1rem; }
-    .testimonial-role { font-size: .78rem; color: rgba(255,255,255,.55); text-transform: none; letter-spacing: 0; font-family: var(--font-body); }
+    .testimonial-avatar { width: 44px; height: 44px; border-radius: var(--radius-sm); background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-weight: 900; color: var(--color-white); font-size: .95rem; flex-shrink: 0; }
+    .testimonial-name { font-family: var(--font-heading); font-weight: 800; color: var(--color-white); font-size: .92rem; }
+    .testimonial-role { font-size: .78rem; color: rgba(255,255,255,.5); }
 
     /* CTA */
-    .cta-section {
-      background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
-      padding: 5rem 0;
-    }
-    .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
-    .cta-content { max-width: 600px; }
-    .cta-title { font-size: clamp(1.9rem, 3vw, 2.6rem); color: var(--color-white); margin-bottom: .75rem; }
-    .cta-subtitle { color: rgba(255,255,255,.8); font-size: 1.05rem; margin: 0; text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
+    .cta-section { background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 50%, var(--color-secondary) 100%); padding: 5rem 0; position: relative; overflow: hidden; }
+    .cta-section::before { content: ''; position: absolute; inset: 0; background-image: repeating-linear-gradient(135deg, transparent, transparent 50px, rgba(255,255,255,.03) 50px, rgba(255,255,255,.03) 52px); }
+    .cta-inner { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
+    .cta-title { font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--color-white); margin-bottom: .75rem; }
+    .cta-subtitle { color: rgba(255,255,255,.85); font-size: 1.05rem; margin: 0; }
     .cta-actions { display: flex; gap: 1rem; flex-shrink: 0; }
 
     /* CONTACT */
-    .contact { background: var(--color-white); }
+    .contact { background: var(--color-dark); }
+    .contact .section-tag { background: rgba(255,109,0,.12); color: var(--color-secondary); }
+    .contact .section-title { color: var(--color-white); }
+    .contact .section-subtitle { color: rgba(255,255,255,.65); }
     .contact-inner { display: grid; grid-template-columns: 1fr 1.4fr; gap: 4rem; align-items: start; }
-    .contact-info .section-subtitle { margin-bottom: 2rem; }
     .contact-cards { display: flex; flex-direction: column; gap: 1rem; }
-    .contact-card {
-      display: flex; align-items: center; gap: 1rem;
-      padding: 1.25rem;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--color-border);
-      transition: var(--transition);
-    }
-    .contact-card:hover { border-color: var(--color-primary); box-shadow: var(--shadow-sm); }
-    .contact-card-icon {
-      width: 48px; height: 48px;
-      background: rgba(230,81,0,.08);
-      border-radius: var(--radius-sm);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.25rem; flex-shrink: 0;
-      color: var(--color-primary);
-    }
-    .contact-card-label { font-size: .75rem; color: var(--color-text-light); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-family: var(--font-heading); }
-    .contact-card-value { font-weight: 600; color: var(--color-text); font-size: .95rem; text-transform: none; letter-spacing: 0; font-family: var(--font-body); }
-    .contact-form-wrapper { background: var(--color-light); border-radius: var(--radius-xl); padding: 2.5rem; }
-    .contact-form-title { font-size: 1.5rem; margin-bottom: .5rem; }
-    .contact-form-subtitle { font-size: .9rem; color: var(--color-text-light); margin-bottom: 2rem; text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
+    .contact-card { display: flex; align-items: center; gap: 1rem; padding: 1.25rem; border-radius: var(--radius-sm); border: 1px solid rgba(255,109,0,.2); background: rgba(255,255,255,.04); transition: var(--transition); }
+    .contact-card:hover { border-color: rgba(255,109,0,.5); background: rgba(255,255,255,.07); }
+    .contact-card-icon { width: 48px; height: 48px; background: rgba(230,81,0,.2); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0; color: var(--color-secondary); }
+    .contact-card-label { font-size: .72rem; color: rgba(255,255,255,.5); font-weight: 700; text-transform: uppercase; letter-spacing: .1em; }
+    .contact-card-value { font-weight: 700; color: rgba(255,255,255,.9); font-size: .9rem; }
+    .contact-card-value a { color: rgba(255,255,255,.9); }
+    .contact-card-value a:hover { color: var(--color-secondary); }
+    .contact-form-wrapper { background: rgba(255,255,255,.04); border: 1px solid rgba(255,109,0,.25); border-radius: var(--radius-xl); padding: 2.5rem; }
+    .contact-form-title { font-size: 1.4rem; color: var(--color-white); margin-bottom: .5rem; }
+    .contact-form-subtitle { font-size: .88rem; color: rgba(255,255,255,.55); margin-bottom: 2rem; }
     .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
     .form-group { display: flex; flex-direction: column; gap: .5rem; }
     .form-group.full { grid-column: 1 / -1; }
-    .form-label { font-size: .82rem; font-weight: 700; color: var(--color-text); letter-spacing: .04em; text-transform: uppercase; font-family: var(--font-heading); }
-    .form-input, .form-select, .form-textarea {
-      width: 100%;
-      padding: .875rem 1rem;
-      border: 1.5px solid var(--color-border);
-      border-radius: var(--radius-sm);
-      font-family: var(--font-body);
-      font-size: .95rem;
-      color: var(--color-text);
-      background: var(--color-white);
-      transition: var(--transition);
-      outline: none;
-    }
-    .form-input:focus, .form-select:focus, .form-textarea:focus {
-      border-color: var(--color-primary);
-      box-shadow: 0 0 0 3px rgba(230,81,0,.1);
-    }
+    .form-label { font-size: .8rem; font-weight: 700; color: rgba(255,255,255,.75); letter-spacing: .04em; }
+    .form-input, .form-select, .form-textarea { width: 100%; padding: .875rem 1rem; border: 1.5px solid rgba(255,109,0,.25); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: .92rem; color: rgba(255,255,255,.9); background: rgba(255,255,255,.07); transition: var(--transition); outline: none; }
+    .form-input::placeholder, .form-textarea::placeholder { color: rgba(255,255,255,.3); }
+    .form-select option { background: var(--color-dark); color: var(--color-white); }
+    .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--color-secondary); box-shadow: 0 0 0 3px rgba(255,109,0,.18); }
     .form-textarea { resize: vertical; min-height: 120px; }
-    .form-submit { margin-top: .5rem; width: 100%; justify-content: center; }
-    .form-msg { padding: 1rem 1.25rem; border-radius: var(--radius-sm); font-size: .9rem; font-weight: 500; text-transform: none; letter-spacing: 0; font-family: var(--font-body); }
-    .form-msg--success { background: rgba(46,125,50,.1); border: 1px solid rgba(46,125,50,.3); color: #1b5e20; }
-    .form-msg--error   { background: rgba(239,68,68,.1); border: 1px solid rgba(239,68,68,.3); color: #991b1b; }
+    .form-submit { margin-top: .5rem; width: 100%; justify-content: center; clip-path: none; border-radius: var(--radius-sm); }
+    .form-msg { padding: 1rem 1.25rem; border-radius: var(--radius-sm); font-size: .9rem; font-weight: 600; }
+    .form-msg--success { background: rgba(255,109,0,.12); border: 1px solid rgba(255,109,0,.4); color: var(--color-secondary); }
+    .form-msg--error   { background: rgba(239,68,68,.1); border: 1px solid rgba(239,68,68,.3); color: #fca5a5; }
 
     /* FOOTER */
-    .site-footer { background: var(--color-primary-dark); color: rgba(255,255,255,.8); padding: 4rem 0 0; }
+    .site-footer { background: #0d0d1a; color: rgba(255,255,255,.75); padding: 4rem 0 0; border-top: 2px solid rgba(230,81,0,.2); }
     .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
     .footer-brand .site-logo { margin-bottom: 1rem; }
-    .footer-brand p { font-size: .875rem; color: rgba(255,255,255,.55); line-height: 1.7; margin-bottom: 1.5rem; text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
+    .footer-brand p { font-size: .875rem; color: rgba(255,255,255,.5); line-height: 1.7; margin-bottom: 1.5rem; }
     .footer-social { display: flex; gap: .75rem; }
-    .social-btn {
-      width: 38px; height: 38px;
-      border-radius: var(--radius-sm);
-      background: rgba(255,255,255,.08);
-      display: flex; align-items: center; justify-content: center;
-      color: rgba(255,255,255,.7);
-      font-size: 1rem; transition: var(--transition);
-      border: 1px solid rgba(255,255,255,.1);
-    }
-    .social-btn:hover { background: var(--color-accent); color: var(--color-primary-dark); border-color: var(--color-accent); }
-    .footer-nav h4 { color: var(--color-white); font-size: .9rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 1.25rem; font-family: var(--font-heading); }
+    .social-btn { width: 38px; height: 38px; border-radius: var(--radius-sm); background: rgba(255,255,255,.07); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.65); transition: var(--transition); border: 1px solid rgba(255,255,255,.1); }
+    .social-btn:hover { background: var(--color-primary); color: var(--color-white); border-color: var(--color-primary); }
+    .footer-nav h4 { color: var(--color-white); font-size: .88rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 1.25rem; }
     .footer-nav ul { display: flex; flex-direction: column; gap: .65rem; }
-    .footer-nav a { color: rgba(255,255,255,.55); font-size: .875rem; transition: var(--transition); text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
-    .footer-nav a:hover { color: var(--color-accent); padding-left: .25rem; }
-    .footer-nav li { color: rgba(255,255,255,.55); font-size: .875rem; text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
-    .footer-bottom {
-      border-top: 1px solid rgba(255,255,255,.08);
-      padding: 1.5rem 0;
-      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-    }
-    .footer-bottom-text { font-size: .82rem; color: rgba(255,255,255,.4); text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
+    .footer-nav a { color: rgba(255,255,255,.55); font-size: .875rem; transition: var(--transition); }
+    .footer-nav a:hover { color: var(--color-secondary); padding-left: .3rem; }
+    .footer-nav li { color: rgba(255,255,255,.55); font-size: .875rem; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.07); padding: 1.5rem 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .footer-bottom-text { font-size: .82rem; color: rgba(255,255,255,.35); }
     .footer-bottom-links { display: flex; gap: 1.5rem; }
-    .footer-bottom-links a { font-size: .82rem; color: rgba(255,255,255,.4); transition: var(--transition); text-transform: none; letter-spacing: 0; font-family: var(--font-body); font-weight: 400; }
-    .footer-bottom-links a:hover { color: var(--color-accent); }
+    .footer-bottom-links a { font-size: .82rem; color: rgba(255,255,255,.35); }
+    .footer-bottom-links a:hover { color: var(--color-secondary); }
 
     /* WHATSAPP FLOAT */
-    .whatsapp-float {
-      position: fixed; bottom: 2rem; right: 2rem;
-      width: 60px; height: 60px;
-      background: #25d366; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 4px 20px rgba(37,211,102,.4);
-      z-index: 999; transition: var(--transition); color: #fff;
-    }
-    .whatsapp-float:hover { background: #1da851; transform: scale(1.1) translateY(-2px); box-shadow: 0 8px 30px rgba(37,211,102,.5); }
+    .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; width: 60px; height: 60px; background: #25d366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,.45); z-index: 999; transition: var(--transition); color: #fff; }
+    .whatsapp-float:hover { background: #1da851; transform: scale(1.1) translateY(-2px); }
     .whatsapp-float svg { width: 30px; height: 30px; }
 
     /* ANIMATIONS */
-    @keyframes fadeInDown {
-      from { opacity: 0; transform: translateY(-20px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes fadeInRight {
-      from { opacity: 0; transform: translateX(40px); }
-      to   { opacity: 1; transform: translateX(0); }
-    }
-    .reveal { opacity: 0; transform: translateY(30px); transition: opacity .6s ease, transform .6s ease; }
+    @keyframes fadeInDown { from { opacity:0; transform:translateY(-20px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes fadeInRight { from { opacity:0; transform:translateX(40px); } to { opacity:1; transform:translateX(0); } }
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .6s ease, transform .6s ease; }
     .reveal.visible { opacity: 1; transform: none; }
     .reveal-delay-1 { transition-delay: .1s; }
     .reveal-delay-2 { transition-delay: .2s; }
     .reveal-delay-3 { transition-delay: .3s; }
     .reveal-delay-4 { transition-delay: .4s; }
 
-    :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; border-radius: 2px; }
+    :focus-visible { outline: 3px solid var(--color-secondary); outline-offset: 3px; border-radius: 2px; }
     ::selection { background: var(--color-primary); color: var(--color-white); }
     ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: var(--color-light); }
+    ::-webkit-scrollbar-track { background: var(--color-dark); }
     ::-webkit-scrollbar-thumb { background: var(--color-primary); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--color-primary-dark); }
 
+    /* RESPONSIVE */
     @media (max-width: 1024px) {
       .features-grid { grid-template-columns: repeat(2, 1fr); }
       .steps-grid    { grid-template-columns: repeat(2, 1fr); }
       .steps-grid::before { display: none; }
       .footer-grid   { grid-template-columns: 1fr 1fr; }
-      .hero-inner    { grid-template-columns: 1fr; gap: 3rem; padding: 7rem 0 4rem; }
+      .hero-inner    { grid-template-columns: 1fr; gap: 3rem; padding: 7rem 0 6rem; }
       .hero-visual   { order: -1; }
-      .hero::before  { width: 100%; clip-path: none; opacity: .15; }
     }
     @media (max-width: 768px) {
       .section { padding: 3.5rem 0; }
@@ -850,21 +431,11 @@
       .footer-bottom { flex-direction: column; text-align: center; }
       .main-nav, .header-cta .btn { display: none; }
       .menu-toggle { display: flex; }
-      .main-nav.open {
-        display: flex; position: fixed;
-        top: 76px; left: 0; right: 0;
-        background: var(--color-primary-dark);
-        padding: 1.5rem;
-        border-top: 1px solid rgba(255,255,255,.1);
-      }
+      .main-nav.open { display: flex; position: fixed; top: 72px; left: 0; right: 0; background: var(--color-dark); padding: 1.5rem; border-top: 1px solid rgba(255,109,0,.2); }
       .main-nav.open ul { flex-direction: column; width: 100%; gap: 0; }
-      .main-nav.open a {
-        display: block; padding: .875rem 0;
-        border-bottom: 1px solid rgba(255,255,255,.07);
-        font-size: 1.1rem;
-      }
+      .main-nav.open a { display: block; padding: .875rem 0; border-bottom: 1px solid rgba(255,255,255,.07); font-size: 1rem; }
       .features-grid, .steps-grid { grid-template-columns: 1fr; }
-      .form-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-column: 1fr; grid-template-columns: 1fr; }
       .badges-inner { gap: 1.5rem; }
     }
     @media (max-width: 480px) {
@@ -872,9 +443,7 @@
       .plate-moto     { width: 130px; }
       .plate-text     { font-size: 1.5rem; }
     }
-    @media print {
-      .site-header, .site-footer, .whatsapp-float, .hero-bg { display: none !important; }
-    }
+    @media print { .site-header, .site-footer, .whatsapp-float { display: none !important; } }
   </style>
 </head>
 <body>
@@ -883,7 +452,7 @@
   <div class="container">
     <div class="header-inner">
       <a href="#inicio" class="site-logo" aria-label="VeloPlacas – página inicial">
-        <span class="logo-icon" aria-hidden="true">🚗</span>
+        <span class="logo-icon" aria-hidden="true">⚡</span>
         <span class="logo-text">Velo<span>Placas</span></span>
       </a>
       <nav class="main-nav" id="main-nav" aria-label="Menu principal">
@@ -898,7 +467,7 @@
       </nav>
       <div class="header-cta">
         <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20placas%20veiculares."
-           class="btn btn--accent" target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento pelo WhatsApp">
+           class="btn btn--accent" target="_blank" rel="noopener noreferrer">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           Orçamento
         </a>
@@ -910,334 +479,235 @@
   </div>
 </header>
 
+<!-- HERO — dark + orange energy -->
 <section class="hero" id="inicio" aria-label="Área principal">
   <div class="hero-bg" aria-hidden="true">
-    <div class="hero-bg-pattern"></div>
-    <div class="hero-bg-lines"></div>
-    <div class="hero-floating hero-floating-1"></div>
-    <div class="hero-floating hero-floating-2"></div>
+    <div class="hero-diagonal"></div>
+    <div class="hero-diagonal-stripe"></div>
+    <div class="hero-speed-lines"></div>
+    <div class="hero-glow"></div>
   </div>
   <div class="container">
     <div class="hero-inner">
       <div class="hero-content">
-        <div class="hero-badge" aria-label="Destaque">
-          <span class="hero-badge-dot" aria-hidden="true"></span>
-          Padrão Mercosul Oficial · Entrega Expressa
-        </div>
-        <h1 class="hero-title">
-          Placas <span class="highlight">Rápidas</span><br>e Precisas Mercosul
-        </h1>
-        <p class="hero-subtitle">
-          Fabricamos placas para carros e motos com velocidade e precisão. Entrega em 24h, conformidade total com o DENATRAN e qualidade garantida.
-        </p>
+        <div class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>⚡ Produção mais rápida do Brasil</div>
+        <h1 class="hero-title">Placas <span class="highlight">Mercosul</span><br>em alta velocidade</h1>
+        <p class="hero-subtitle">Fabricamos placas Mercosul para carros e motos com velocidade recorde e qualidade impecável. Orçamento em minutos, entrega em 24h.</p>
         <div class="hero-actions">
-          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20r%C3%A1pido%20de%20placas%20veiculares."
-             class="btn btn--accent" target="_blank" rel="noopener noreferrer">
+          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20de%20placas%20veiculares." class="btn btn--primary" target="_blank" rel="noopener noreferrer">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            Solicitar Orçamento
+            Pedir Agora — É Rápido!
           </a>
-          <a href="#produtos" class="btn btn--outline">
-            Ver Produtos
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+          <a href="#produtos" class="btn btn--outline" style="color:#fff;border-color:rgba(255,255,255,.4);">Ver Produtos</a>
         </div>
-        <div class="hero-stats" role="list" aria-label="Estatísticas">
-          <div class="hero-stat" role="listitem">
-            <div class="hero-stat-number">50k+</div>
-            <div class="hero-stat-label">Placas Entregues</div>
-          </div>
-          <div class="hero-stat" role="listitem">
-            <div class="hero-stat-number">24h</div>
-            <div class="hero-stat-label">Prazo de Entrega</div>
-          </div>
-          <div class="hero-stat" role="listitem">
-            <div class="hero-stat-number">98%</div>
-            <div class="hero-stat-label">Satisfação</div>
-          </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="hero-stat-number">24h</div><div class="hero-stat-label">Entrega expressa</div></div>
+          <div class="hero-stat"><div class="hero-stat-number">80k+</div><div class="hero-stat-label">Placas produzidas</div></div>
+          <div class="hero-stat"><div class="hero-stat-number">99%</div><div class="hero-stat-label">Satisfação</div></div>
         </div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
+      <div class="hero-visual">
         <div class="plate-showcase">
-          <div class="plate-card">
+          <span class="speed-badge">⚡ Entrega 24h</span>
+          <div>
             <div class="plate-card-label">Placa Mercosul — Carro</div>
-            <div class="plate-mercosul">
-              <div class="plate-mercosul-top">
-                <span class="plate-top-country">BRASIL</span>
-                <div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div>
-                <span class="plate-top-country">BR</span>
-              </div>
-              <div class="plate-mercosul-body"><span class="plate-text">ABC<span>1D23</span></span></div>
-              <div class="plate-mercosul-bottom"></div>
-            </div>
+            <div class="plate-mercosul"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">VLO<span>5E24</span></span></div><div class="plate-mercosul-bottom"></div></div>
           </div>
-          <div class="plate-card">
+          <div>
             <div class="plate-card-label">Placa Mercosul — Moto</div>
-            <div class="plate-mercosul plate-moto">
-              <div class="plate-mercosul-top">
-                <span class="plate-top-country">BRASIL</span>
-                <div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div>
-                <span class="plate-top-country">BR</span>
-              </div>
-              <div class="plate-mercosul-body"><span class="plate-text">XYZ<span>9A87</span></span></div>
-              <div class="plate-mercosul-bottom"></div>
-            </div>
+            <div class="plate-mercosul plate-moto"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">MTR<span>7X00</span></span></div><div class="plate-mercosul-bottom"></div></div>
           </div>
-          <div class="plate-glow"></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<div id="diferenciais-wrap">
-  <div class="badges-strip">
-    <div class="container">
-      <div class="badges-inner" role="list" aria-label="Selos de qualidade">
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">🛡️</span> Autorizado DENATRAN</div>
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">✅</span> Padrão Mercosul</div>
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">🏭</span> Fabricação Própria</div>
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">🚀</span> Entrega em 24h</div>
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">🔒</span> 100% Seguro</div>
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">🇧🇷</span> Produto Nacional</div>
-      </div>
+<!-- SELOS + DIFERENCIAIS -->
+<div class="badges-strip">
+  <div class="container">
+    <div class="badges-inner">
+      <div class="badge-item"><span class="badge-item-icon">⚡</span> Entrega em 24h</div>
+      <div class="badge-item"><span class="badge-item-icon">🛡️</span> Autorizado DENATRAN</div>
+      <div class="badge-item"><span class="badge-item-icon">🏭</span> Fábrica Própria</div>
+      <div class="badge-item"><span class="badge-item-icon">🏆</span> Qualidade Premium</div>
+      <div class="badge-item"><span class="badge-item-icon">📍</span> Todo o Brasil</div>
     </div>
   </div>
-
-  <section class="section features" id="diferenciais" aria-labelledby="features-heading">
-    <div class="container">
-      <div class="text-center">
-        <span class="section-tag">Por que nos escolher</span>
-        <h2 class="section-title" id="features-heading">Diferenciais que nos destacam</h2>
-        <p class="section-subtitle">Velocidade, qualidade e conformidade legal são os pilares da VeloPlacas. Entregamos mais rápido sem abrir mão do padrão.</p>
-      </div>
-      <div class="features-grid">
-        <div class="feature-card reveal reveal-delay-1" role="article" aria-label="Entrega Expressa">
-          <div class="feature-icon" aria-hidden="true">⚡</div>
-          <h3 class="feature-title">Entrega Expressa</h3>
-          <p class="feature-desc">Produção e envio em até 24 horas. Atendemos grandes volumes com a mesma agilidade de um pedido individual.</p>
-        </div>
-        <div class="feature-card reveal reveal-delay-2" role="article" aria-label="Qualidade Certificada">
-          <div class="feature-icon" aria-hidden="true">🏆</div>
-          <h3 class="feature-title">Qualidade Certificada</h3>
-          <p class="feature-desc">Alumínio de alta resistência com impressão UV. Durabilidade garantida contra intempéries e desbotamento.</p>
-        </div>
-        <div class="feature-card reveal reveal-delay-3" role="article" aria-label="100% Regularizado">
-          <div class="feature-icon" aria-hidden="true">🔒</div>
-          <h3 class="feature-title">100% Regularizado</h3>
-          <p class="feature-desc">Total conformidade com as normas Mercosul e DENATRAN. Documentação completa inclusa em cada pedido.</p>
-        </div>
-        <div class="feature-card reveal reveal-delay-4" role="article" aria-label="Todo o Brasil">
-          <div class="feature-icon" aria-hidden="true">🚚</div>
-          <h3 class="feature-title">Todo o Brasil</h3>
-          <p class="feature-desc">Enviamos para qualquer estado com embalagem reforçada. Rastreamento em tempo real do seu pedido.</p>
-        </div>
-      </div>
-    </div>
-  </section>
 </div>
 
-<section class="section products" id="produtos" aria-labelledby="products-heading">
+<section class="section features" id="diferenciais">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">Por que a VeloPlacas</span>
+      <h2 class="section-title">Mais rápidos. Mais precisos. Mais confiáveis.</h2>
+      <p class="section-subtitle">Nossa fábrica é otimizada para velocidade sem abrir mão de qualidade. Atendemos revendas, despachantes e clientes finais.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal reveal-delay-1"><div class="feature-icon">⚡</div><h3 class="feature-title">Produção Expressa</h3><p class="feature-desc">Linha de produção automatizada com capacidade de 1.000 placas/dia. Sem gargalos, sem atrasos.</p></div>
+      <div class="feature-card reveal reveal-delay-2"><div class="feature-icon">🎯</div><h3 class="feature-title">Precisão Máxima</h3><p class="feature-desc">Impressão UV de alta resolução com calibração digital rigorosa. Cada placa sai perfeita do forno.</p></div>
+      <div class="feature-card reveal reveal-delay-3"><div class="feature-icon">🔒</div><h3 class="feature-title">100% Homologado</h3><p class="feature-desc">Padrão Mercosul e DENATRAN em cada placa. Documentação completa inclusa sem custo adicional.</p></div>
+      <div class="feature-card reveal reveal-delay-4"><div class="feature-icon">🚀</div><h3 class="feature-title">Entrega Nacional</h3><p class="feature-desc">Parceria com as melhores transportadoras. Rastreamento em tempo real para todo o Brasil.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section products" id="produtos">
   <div class="container">
     <div class="text-center">
       <span class="section-tag">Nossos Produtos</span>
-      <h2 class="section-title" id="products-heading">Placas para todos os veículos</h2>
-      <p class="section-subtitle">Linha completa de placas Mercosul para carros, motos e especiais. Entrega rápida para todo o Brasil.</p>
+      <h2 class="section-title">Placas para todos os veículos</h2>
+      <p class="section-subtitle">Linha completa de placas Mercosul para carros, motos e frotas com entrega expressa.</p>
     </div>
     <div class="products-grid">
-      <article class="product-card reveal" aria-label="Placa Mercosul para Carro">
-        <div class="product-card-visual bg-blue">
-          <span class="product-card-badge">Mais Vendido</span>
-          <div class="plate-mercosul">
-            <div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div>
-            <div class="plate-mercosul-body"><span class="plate-text">ABC<span>1D23</span></span></div>
-            <div class="plate-mercosul-bottom"></div>
-          </div>
-        </div>
+      <article class="product-card reveal">
+        <div class="product-card-visual bg-blue"><span class="product-card-badge">⚡ Mais Rápido</span><div class="plate-mercosul"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">ABC<span>1D23</span></span></div><div class="plate-mercosul-bottom"></div></div></div>
         <div class="product-card-body">
           <p class="product-card-category">Carro / Utilitário</p>
           <h3 class="product-card-title">Placa Mercosul para Carro</h3>
-          <p class="product-card-desc">Placa padrão Mercosul para automóveis, seguindo todas as especificações do DENATRAN. Alumínio premium com impressão UV de alta definição.</p>
-          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Placa%20Mercosul%20para%20Carro.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-            Solicitar Orçamento <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+          <p class="product-card-desc">Produção em até 2h após confirmação. Alumínio reforçado com tratamento UV. Entregamos em todo o Brasil.</p>
+          <a href="https://wa.me/5511999999999?text=Quero%20a%20Placa%20Mercosul%20para%20Carro%20com%20entrega%20expressa!" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Pedir Agora <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
         </div>
       </article>
-      <article class="product-card reveal reveal-delay-2" aria-label="Placa Mercosul para Moto">
-        <div class="product-card-visual bg-navy">
-          <div class="plate-mercosul plate-moto">
-            <div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div>
-            <div class="plate-mercosul-body"><span class="plate-text">XYZ<span>9A87</span></span></div>
-            <div class="plate-mercosul-bottom"></div>
-          </div>
-        </div>
+      <article class="product-card reveal reveal-delay-2">
+        <div class="product-card-visual bg-navy"><div class="plate-mercosul plate-moto"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">XYZ<span>9A87</span></span></div><div class="plate-mercosul-bottom"></div></div></div>
         <div class="product-card-body">
           <p class="product-card-category">Motocicleta</p>
           <h3 class="product-card-title">Placa Mercosul para Moto</h3>
-          <p class="product-card-desc">Placa Mercosul no formato menor, específica para motocicletas. Resistente a vibração, intempéries e desbotamento.</p>
-          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Placa%20Mercosul%20para%20Moto.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-            Solicitar Orçamento <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+          <p class="product-card-desc">Placa no formato moto com resistência extra a vibrações. Acabamento premium idêntico ao original DENATRAN.</p>
+          <a href="https://wa.me/5511999999999?text=Quero%20a%20Placa%20Mercosul%20para%20Moto!" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Pedir Agora <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
         </div>
       </article>
-      <article class="product-card reveal reveal-delay-3" aria-label="Placa Edição Especial">
-        <div class="product-card-visual bg-dark">
-          <span class="product-card-badge">Premium</span>
-          <div class="plate-mercosul" style="background:#111;border-color:#333;">
-            <div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div>
-            <div class="plate-mercosul-body" style="background:#111;"><span class="plate-text" style="color:#FFD700;">ABC<span style="color:#fff;">1D23</span></span></div>
-            <div class="plate-mercosul-bottom"></div>
-          </div>
-        </div>
+      <article class="product-card reveal reveal-delay-3">
+        <div class="product-card-visual bg-dark"><span class="product-card-badge">Frota</span><div class="plate-mercosul" style="background:#111;border-color:#333;"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body" style="background:#111;"><span class="plate-text" style="color:#ff6d00;">FRO<span style="color:#ffd600;">1T4</span></span></div><div class="plate-mercosul-bottom"></div></div></div>
         <div class="product-card-body">
-          <p class="product-card-category">Especial / Premium</p>
-          <h3 class="product-card-title">Placa Edição Especial</h3>
-          <p class="product-card-desc">Para veículos que merecem destaque. Placas com acabamento diferenciado, disponíveis em variações autorizadas pelo DETRAN.</p>
-          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Tenho%20interesse%20nas%20Placas%20Especiais.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-            Solicitar Orçamento <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+          <p class="product-card-category">Empresas / Frotas</p>
+          <h3 class="product-card-title">Atendimento para Frotas</h3>
+          <p class="product-card-desc">Produção em grande escala com preços diferenciados. Capacidade de 1.000+ placas por semana para empresas.</p>
+          <a href="https://wa.me/5511999999999?text=Quero%20um%20or%C3%A7amento%20para%20frota!" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Consultar Frota <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<section class="section how-it-works" id="como-funciona" aria-labelledby="how-heading">
+<section class="section how-it-works" id="como-funciona">
   <div class="container">
     <div class="text-center">
-      <span class="section-tag">Processo Ágil</span>
-      <h2 class="section-title" id="how-heading">Como funciona o pedido</h2>
-      <p class="section-subtitle">Em apenas 4 passos rápidos você recebe sua placa Mercosul homologada em qualquer estado do Brasil.</p>
+      <span class="section-tag">Processo Veloz</span>
+      <h2 class="section-title">4 passos, resultado em horas</h2>
+      <p class="section-subtitle">Nosso processo é o mais ágil do mercado. Do pedido à entrega, tudo em tempo recorde.</p>
     </div>
     <div class="steps-grid">
-      <div class="step-card reveal reveal-delay-1" role="article"><div class="step-number" aria-hidden="true">01</div><h3 class="step-title">Solicitação</h3><p class="step-desc">Entre em contato pelo WhatsApp ou formulário e informe os dados do veículo.</p></div>
-      <div class="step-card reveal reveal-delay-2" role="article"><div class="step-number" aria-hidden="true">02</div><h3 class="step-title">Documentação</h3><p class="step-desc">Envie o CRLV e documentos do proprietário. Verificamos tudo em minutos.</p></div>
-      <div class="step-card reveal reveal-delay-3" role="article"><div class="step-number" aria-hidden="true">03</div><h3 class="step-title">Fabricação</h3><p class="step-desc">Produção imediata em nossa fábrica com equipamentos de última geração.</p></div>
-      <div class="step-card reveal reveal-delay-4" role="article"><div class="step-number" aria-hidden="true">04</div><h3 class="step-title">Entrega Rápida</h3><p class="step-desc">Enviamos em 24h para todo o Brasil. Rastreamento em tempo real incluso.</p></div>
+      <div class="step-card reveal reveal-delay-1"><div class="step-number">01</div><h3 class="step-title">Contato Rápido</h3><p class="step-desc">Chame no WhatsApp e receba resposta em até 10 minutos.</p></div>
+      <div class="step-card reveal reveal-delay-2"><div class="step-number">02</div><h3 class="step-title">Envio de Docs</h3><p class="step-desc">Fotos do CRLV e documento do proprietário pelo próprio WhatsApp.</p></div>
+      <div class="step-card reveal reveal-delay-3"><div class="step-number">03</div><h3 class="step-title">Produção Expressa</h3><p class="step-desc">Sua placa fica pronta em 2h com tecnologia de impressão UV.</p></div>
+      <div class="step-card reveal reveal-delay-4"><div class="step-number">04</div><h3 class="step-title">Entrega Garantida</h3><p class="step-desc">Enviamos em 24h para todo Brasil com código de rastreamento.</p></div>
     </div>
     <div class="text-center" style="margin-top:3rem;">
-      <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20iniciar%20meu%20pedido%20de%20placa%20Mercosul." class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-        Iniciar meu Pedido Agora <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </a>
+      <a href="https://wa.me/5511999999999?text=Quero%20iniciar%20meu%20pedido%20agora!" class="btn btn--primary">⚡ Iniciar Pedido Agora</a>
     </div>
   </div>
 </section>
 
-<section class="section about" id="sobre" aria-labelledby="about-heading">
+<section class="section about" id="sobre">
   <div class="container">
     <div class="about-inner">
       <div class="about-visual reveal">
-        <div class="about-image-wrapper">
-          <div class="about-image-placeholder">
-            <span class="about-image-icon">🏭</span>
-            <span>Fábrica VeloPlacas</span>
-          </div>
-        </div>
-        <div class="about-badge" aria-hidden="true">
-          <div class="about-badge-icon">🏆</div>
-          <div class="about-badge-text"><strong>+10</strong><span>Anos no mercado</span></div>
-        </div>
+        <div class="about-image-wrapper"><div class="about-image-placeholder"><span class="about-image-icon">🏭</span><span>Fábrica VeloPlacas</span></div></div>
+        <div class="about-badge"><div class="about-badge-icon">⚡</div><div class="about-badge-text"><strong>24h</strong><span>Entrega expressa</span></div></div>
       </div>
       <div class="about-content">
-        <span class="section-tag">Nossa História</span>
-        <h2 class="section-title" id="about-heading">Tradição e velocidade em placas veiculares</h2>
-        <p class="lead">Somos especializados na fabricação ágil de placas Mercosul, atendendo com velocidade e qualidade revendedoras, despachantes e clientes em todo o Brasil.</p>
-        <p style="color:var(--color-text-light);text-transform:none;letter-spacing:0;font-family:var(--font-body);font-weight:400;">Nossa fábrica em Campinas opera com tecnologia de impressão UV de alta velocidade, garantindo prazos recordes sem comprometer a conformidade com o DENATRAN.</p>
-        <ul class="about-list" role="list">
-          <li class="about-list-item"><span class="about-list-icon" aria-hidden="true">✓</span><span class="about-list-text">Fábrica própria com capacidade para 1000+ placas/dia</span></li>
-          <li class="about-list-item"><span class="about-list-icon" aria-hidden="true">✓</span><span class="about-list-text">Entrega em até 24 horas para capitais e regiões metropolitanas</span></li>
-          <li class="about-list-item"><span class="about-list-icon" aria-hidden="true">✓</span><span class="about-list-text">Materiais certificados e de procedência garantida</span></li>
-          <li class="about-list-item"><span class="about-list-icon" aria-hidden="true">✓</span><span class="about-list-text">Atendimento especializado para frotas e empresas</span></li>
-          <li class="about-list-item"><span class="about-list-icon" aria-hidden="true">✓</span><span class="about-list-text">Rastreamento em tempo real de cada pedido</span></li>
+        <span class="section-tag">Nossa Missão</span>
+        <h2 class="section-title">Velocidade e qualidade não são opostos</h2>
+        <p style="color:var(--color-text-light);font-size:1.1rem;">Na VeloPlacas, reinventamos a produção de placas Mercosul. Enquanto outros fabricantes levam dias, nós entregamos em horas — sem abrir mão da qualidade que você merece.</p>
+        <p style="color:var(--color-text-light);">Nossa planta fabril é 100% automatizada, com linha de impressão UV de última geração e controle de qualidade em cada etapa do processo. São mais de 80 mil placas produzidas com zero reclamações de qualidade.</p>
+        <ul class="about-list">
+          <li class="about-list-item"><span class="about-list-icon">✓</span><span class="about-list-text">Linha de produção automatizada, capacidade de 1.000 placas/dia</span></li>
+          <li class="about-list-item"><span class="about-list-icon">✓</span><span class="about-list-text">Orçamento respondido em até 10 minutos pelo WhatsApp</span></li>
+          <li class="about-list-item"><span class="about-list-icon">✓</span><span class="about-list-text">Despacho no mesmo dia para pedidos feitos até as 14h</span></li>
+          <li class="about-list-item"><span class="about-list-icon">✓</span><span class="about-list-text">Atendimento B2B com condições especiais para revendas</span></li>
         </ul>
-        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20VeloPlacas." class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-          Fale Conosco <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
+        <a href="https://wa.me/5511999999999" class="btn btn--primary" target="_blank" rel="noopener noreferrer">⚡ Falar Agora</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section testimonials" id="depoimentos" aria-labelledby="testimonials-heading">
+<section class="section testimonials" id="depoimentos">
   <div class="container">
     <div class="text-center">
       <span class="section-tag">Depoimentos</span>
-      <h2 class="section-title" id="testimonials-heading">O que nossos clientes dizem</h2>
-      <p class="section-subtitle">Mais de 50 mil clientes atendidos com velocidade e qualidade. Veja o que eles têm a dizer.</p>
+      <h2 class="section-title">Clientes que confiam na velocidade</h2>
+      <p class="section-subtitle">Mais de 80 mil clientes. Entregas no prazo. Qualidade sempre.</p>
     </div>
     <div class="testimonials-grid">
-      <article class="testimonial-card reveal reveal-delay-1" aria-label="Depoimento de Carlos Silva">
-        <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
-        <blockquote class="testimonial-text">"Placa entregue no dia seguinte! Pedido feito pela manhã e a placa chegou no outro dia. Qualidade impecável e documentação completa."</blockquote>
-        <div class="testimonial-author"><div class="testimonial-avatar" aria-hidden="true">CS</div><div><div class="testimonial-name">Carlos Silva</div><div class="testimonial-role">Proprietário de veículo, SP</div></div></div>
+      <article class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-stars">★★★★★</div>
+        <blockquote class="testimonial-text">"Encomendei de manhã e a placa chegou no dia seguinte antes do meio-dia. Impressionante! Qualidade perfeita e tudo certinho com o DETRAN."</blockquote>
+        <div class="testimonial-author"><div class="testimonial-avatar">RP</div><div><div class="testimonial-name">Ricardo Pinto</div><div class="testimonial-role">Despachante, GO</div></div></div>
       </article>
-      <article class="testimonial-card reveal reveal-delay-2" aria-label="Depoimento de Ana Rodrigues">
-        <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
-        <blockquote class="testimonial-text">"Para despachante, a agilidade da VeloPlacas é essencial. Nunca atrasei uma entrega aos meus clientes desde que comecei a trabalhar com eles."</blockquote>
-        <div class="testimonial-author"><div class="testimonial-avatar" aria-hidden="true">AR</div><div><div class="testimonial-name">Ana Rodrigues</div><div class="testimonial-role">Despachante, MG</div></div></div>
+      <article class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-stars">★★★★★</div>
+        <blockquote class="testimonial-text">"Trabalho com frota e precisava de 50 placas para ontem. A VeloPlacas entregou tudo em 48h. Nunca vi isso em outro fornecedor."</blockquote>
+        <div class="testimonial-author"><div class="testimonial-avatar">JF</div><div><div class="testimonial-name">Juliana Ferreira</div><div class="testimonial-role">Gerente de Frota, SP</div></div></div>
       </article>
-      <article class="testimonial-card reveal reveal-delay-3" aria-label="Depoimento de Marcos Pereira">
-        <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
-        <blockquote class="testimonial-text">"Rapidez incrível! Placa da minha moto chegou perfeita em tempo record. O processo pelo WhatsApp é simples e eficiente."</blockquote>
-        <div class="testimonial-author"><div class="testimonial-avatar" aria-hidden="true">MP</div><div><div class="testimonial-name">Marcos Pereira</div><div class="testimonial-role">Motociclista, RJ</div></div></div>
+      <article class="testimonial-card reveal reveal-delay-3">
+        <div class="testimonial-stars">★★★★★</div>
+        <blockquote class="testimonial-text">"O processo pelo WhatsApp é instantâneo. Em 15 minutos já tinha confirmação e a placa foi produzida na mesma tarde. Recomendo demais!"</blockquote>
+        <div class="testimonial-author"><div class="testimonial-avatar">TL</div><div><div class="testimonial-name">Thiago Lima</div><div class="testimonial-role">Motociclista, MG</div></div></div>
       </article>
     </div>
   </div>
 </section>
 
-<section class="cta-section" id="cta" aria-labelledby="cta-heading">
+<section class="cta-section" id="cta">
   <div class="container">
     <div class="cta-inner">
       <div class="cta-content">
-        <h2 class="cta-title" id="cta-heading">Pronto para receber sua placa em 24 horas?</h2>
-        <p class="cta-subtitle">Entre em contato agora pelo WhatsApp e receba seu orçamento em minutos. Atendemos carros, motos e frotas com a máxima rapidez.</p>
+        <h2 class="cta-title">⚡ Placa pronta em horas, não em dias</h2>
+        <p class="cta-subtitle">Não perca tempo em filas de espera. Fale agora com nossa equipe e receba seu orçamento em 10 minutos.</p>
       </div>
       <div class="cta-actions">
-        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20de%20placas%20Mercosul." class="btn btn--cta-primary" target="_blank" rel="noopener noreferrer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          Falar no WhatsApp
-        </a>
-        <a href="#contato" class="btn btn--cta-secondary">Formulário de Contato</a>
+        <a href="https://wa.me/5511999999999?text=Quero%20um%20or%C3%A7amento%20expresso!" class="btn btn--cta-primary" target="_blank" rel="noopener noreferrer">⚡ Orçamento Express</a>
+        <a href="#contato" class="btn btn--cta-secondary">Formulário</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section contact" id="contato" aria-labelledby="contact-heading">
+<section class="section contact" id="contato">
   <div class="container">
     <div class="contact-inner">
       <div class="contact-info">
-        <span class="section-tag">Fale Conosco</span>
-        <h2 class="section-title" id="contact-heading">Entre em contato</h2>
-        <p class="section-subtitle">Estamos prontos para atender seu pedido com máxima agilidade. Escolha o canal de sua preferência.</p>
-        <div class="contact-cards" role="list">
-          <div class="contact-card" role="listitem">
-            <div class="contact-card-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
-            <div><div class="contact-card-label">WhatsApp</div><a href="https://wa.me/5511999999999" class="contact-card-value" target="_blank" rel="noopener noreferrer">(11) 9 9999-9999</a></div>
+        <span class="section-tag">Contato Rápido</span>
+        <h2 class="section-title">Fale com nossa equipe</h2>
+        <p class="section-subtitle">Respondemos em até 10 minutos. Sem enrolação, sem burocracia.</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
+            <div><div class="contact-card-label">WhatsApp</div><div class="contact-card-value"><a href="https://wa.me/5511999999999">(11) 9 9999-9999</a></div></div>
           </div>
-          <div class="contact-card" role="listitem">
-            <div class="contact-card-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 7.8 19.79 19.79 0 01.07 4.18 2 2 0 012.06 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.18 9.91a16 16 0 006.91 6.91l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div>
-            <div><div class="contact-card-label">Telefone</div><a href="tel:+5511999999999" class="contact-card-value">(11) 9 9999-9999</a></div>
+          <div class="contact-card">
+            <div class="contact-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><div class="contact-card-label">E-mail</div><div class="contact-card-value"><a href="mailto:contato@veloplacas.com.br">contato@veloplacas.com.br</a></div></div>
           </div>
-          <div class="contact-card" role="listitem">
-            <div class="contact-card-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
-            <div><div class="contact-card-label">E-mail</div><a href="mailto:contato@veloplacas.com.br" class="contact-card-value">contato@veloplacas.com.br</a></div>
-          </div>
-          <div class="contact-card" role="listitem">
-            <div class="contact-card-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-            <div><div class="contact-card-label">Endereço</div><span class="contact-card-value">Rod. dos Bandeirantes, km 50 – Campinas, SP</span></div>
+          <div class="contact-card">
+            <div class="contact-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="contact-card-label">Endereço</div><div class="contact-card-value">Av. Industrial, 2500 – Campinas, SP</div></div>
           </div>
         </div>
       </div>
       <div class="contact-form-wrapper">
-        <h3 class="contact-form-title">Envie uma mensagem</h3>
-        <p class="contact-form-subtitle">Preencha o formulário e entraremos em contato em até 2 horas.</p>
-        <form id="pv-contact-form" class="form-grid" novalidate aria-label="Formulário de contato">
+        <h3 class="contact-form-title">Envie sua mensagem</h3>
+        <p class="contact-form-subtitle">Resposta garantida em até 10 minutos pelo WhatsApp.</p>
+        <form id="pv-contact-form" class="form-grid" novalidate>
           <div class="form-group"><label class="form-label" for="pv-name">Nome *</label><input type="text" id="pv-name" name="name" class="form-input" placeholder="Seu nome completo" required autocomplete="name"></div>
           <div class="form-group"><label class="form-label" for="pv-email">E-mail *</label><input type="email" id="pv-email" name="email" class="form-input" placeholder="seu@email.com" required autocomplete="email"></div>
           <div class="form-group"><label class="form-label" for="pv-phone">Telefone / WhatsApp</label><input type="tel" id="pv-phone" name="phone" class="form-input" placeholder="(11) 9 9999-9999" autocomplete="tel"></div>
-          <div class="form-group"><label class="form-label" for="pv-type">Tipo de Placa</label><select id="pv-type" name="type" class="form-select"><option value="">Selecione...</option><option value="carro">Placa para Carro</option><option value="moto">Placa para Moto</option><option value="especial">Placa Especial</option><option value="frota">Frota / Empresa</option><option value="segunda-via">Segunda Via</option></select></div>
+          <div class="form-group"><label class="form-label" for="pv-type">Tipo de Placa</label><select id="pv-type" name="type" class="form-select"><option value="">Selecione...</option><option value="carro">Placa para Carro</option><option value="moto">Placa para Moto</option><option value="frota">Frota / Empresa</option><option value="especial">Placa Especial</option><option value="segunda-via">Segunda Via</option></select></div>
           <div class="form-group full"><label class="form-label" for="pv-message">Mensagem *</label><textarea id="pv-message" name="message" class="form-textarea" placeholder="Descreva seu pedido ou dúvida..." required></textarea></div>
-          <div class="form-group full"><button type="submit" class="btn btn--primary form-submit" id="pv-submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>Enviar Mensagem</button></div>
+          <div class="form-group full"><button type="submit" class="btn btn--primary form-submit" id="pv-submit">⚡ Enviar Mensagem Express</button></div>
           <div id="pv-form-message" class="form-group full" style="display:none;" role="alert" aria-live="polite"></div>
         </form>
       </div>
@@ -1245,143 +715,75 @@
   </div>
 </section>
 
-<footer class="site-footer" aria-label="Rodapé do site">
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="#inicio" class="site-logo" aria-label="VeloPlacas"><span class="logo-icon" aria-hidden="true">🚗</span><span class="logo-text">Velo<span>Placas</span></span></a>
-        <p>Fabricamos placas Mercosul com a máxima velocidade e qualidade. Atendemos todo o Brasil com entrega expressa em 24 horas.</p>
-        <div class="footer-social" aria-label="Redes sociais">
-          <a href="https://wa.me/5511999999999" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-          <a href="#" class="social-btn" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-          <a href="#" class="social-btn" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="#inicio" class="site-logo"><span class="logo-icon">⚡</span><span class="logo-text">Velo<span>Placas</span></span></a>
+        <p>A fábrica de placas Mercosul mais rápida do Brasil. Produção expressa, qualidade garantida, entrega em 24h para todo o país.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/5511999999999" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
         </div>
       </div>
-      <nav class="footer-nav" aria-label="Navegação do rodapé"><h4>Navegação</h4><ul><li><a href="#inicio">Início</a></li><li><a href="#produtos">Produtos</a></li><li><a href="#como-funciona">Como Funciona</a></li><li><a href="#sobre">Sobre Nós</a></li><li><a href="#contato">Contato</a></li></ul></nav>
-      <div class="footer-nav"><h4>Produtos</h4><ul><li><a href="#produtos">Placa Carro Mercosul</a></li><li><a href="#produtos">Placa Moto Mercosul</a></li><li><a href="#produtos">Placa Especial</a></li><li><a href="#produtos">Placa para Frota</a></li><li><a href="#produtos">Segunda Via</a></li></ul></div>
-      <div class="footer-nav"><h4>Contato</h4><ul><li><a href="tel:+5511999999999">📞 (11) 9 9999-9999</a></li><li><a href="mailto:contato@veloplacas.com.br">✉️ contato@veloplacas.com.br</a></li><li>📍 Rod. Bandeirantes, km 50 – SP</li><li><a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li></ul></div>
+      <nav class="footer-nav">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="footer-nav">
+        <h4>Produtos</h4>
+        <ul>
+          <li><a href="#produtos">Placa Carro Mercosul</a></li>
+          <li><a href="#produtos">Placa Moto Mercosul</a></li>
+          <li><a href="#produtos">Frota / Empresas</a></li>
+          <li><a href="#produtos">Segunda Via</a></li>
+        </ul>
+      </div>
+      <div class="footer-nav">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">💬 WhatsApp: (11) 9 9999-9999</a></li>
+          <li><a href="mailto:contato@veloplacas.com.br">✉️ contato@veloplacas.com.br</a></li>
+          <li>📍 Av. Industrial, 2500 – Campinas, SP</li>
+        </ul>
+      </div>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="container" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
       <p class="footer-bottom-text">&copy; 2026 <strong>VeloPlacas</strong>. Todos os direitos reservados.</p>
-      <nav class="footer-bottom-links" aria-label="Links legais"><a href="#">Política de Privacidade</a><a href="#">Termos de Uso</a></nav>
+      <nav class="footer-bottom-links"><a href="#">Privacidade</a><a href="#">Termos</a></nav>
     </div>
   </div>
 </footer>
 
 <script>
-(function () {
+(function(){
   'use strict';
-  var WA_NUMBER = '5511999999999';
-  var WA_BASE   = 'https://wa.me/' + WA_NUMBER;
-
-  var header = document.getElementById('site-header');
-  function updateHeader() { if (!header) return; header.classList.toggle('scrolled', window.scrollY > 50); }
-  window.addEventListener('scroll', updateHeader, { passive: true });
-  updateHeader();
-
-  var toggle = document.getElementById('menu-toggle');
-  var nav    = document.getElementById('main-nav');
-  if (toggle && nav) {
-    toggle.addEventListener('click', function () {
-      var isOpen = nav.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(isOpen));
-      toggle.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
-      var spans = toggle.querySelectorAll('span');
-      if (isOpen) { spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)'; spans[1].style.opacity = '0'; spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)'; }
-      else { spans.forEach(function (s) { s.style.transform = ''; s.style.opacity = ''; }); }
-    });
-    nav.querySelectorAll('a').forEach(function (link) {
-      link.addEventListener('click', function () {
-        nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
-        toggle.querySelectorAll('span').forEach(function (s) { s.style.transform = ''; s.style.opacity = ''; });
-      });
-    });
-  }
-
-  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-    anchor.addEventListener('click', function (e) {
-      var id = anchor.getAttribute('href').slice(1);
-      if (!id) return;
-      var target = document.getElementById(id);
-      if (!target) return;
-      e.preventDefault();
-      window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' });
-    });
-  });
-
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('visible'); io.unobserve(entry.target); } });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-  } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('visible'); }); }
-
-  function animateCounter(el, end, suffix) {
-    var step = end / (1800 / 16); var current = 0;
-    var timer = setInterval(function () {
-      current += step;
-      if (current >= end) { current = end; clearInterval(timer); }
-      el.textContent = Math.floor(current).toLocaleString('pt-BR') + suffix;
-    }, 16);
-  }
-  var statsObserver = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (!entry.isIntersecting) return;
-      var el = entry.target; var raw = el.dataset.count || el.textContent;
-      var suffix = raw.replace(/[0-9.,]/g, ''); var number = parseFloat(raw.replace(/[^0-9.]/g, ''));
-      if (!isNaN(number)) animateCounter(el, number, suffix);
-      statsObserver.unobserve(el);
-    });
-  }, { threshold: 0.5 });
-  document.querySelectorAll('.hero-stat-number').forEach(function (el) { el.dataset.count = el.textContent; statsObserver.observe(el); });
-
-  var waFloat = document.createElement('a');
-  waFloat.href = WA_BASE + '?text=' + encodeURIComponent('Olá! Gostaria de um orçamento rápido de placas veiculares.');
-  waFloat.target = '_blank'; waFloat.rel = 'noopener noreferrer'; waFloat.className = 'whatsapp-float';
-  waFloat.setAttribute('aria-label', 'Falar no WhatsApp');
-  waFloat.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
-  document.body.appendChild(waFloat);
-
-  var form = document.getElementById('pv-contact-form');
-  var msgBox = document.getElementById('pv-form-message');
-  var submit = document.getElementById('pv-submit');
-  var typeLabels = { 'carro':'Placa para Carro','moto':'Placa para Moto','especial':'Placa Especial','frota':'Frota / Empresa','segunda-via':'Segunda Via' };
-  if (form && msgBox && submit) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var nameEl = form.querySelector('#pv-name'); var emailEl = form.querySelector('#pv-email');
-      var phoneEl = form.querySelector('#pv-phone'); var typeEl = form.querySelector('#pv-type'); var msgEl = form.querySelector('#pv-message');
-      if (!nameEl.value.trim() || !emailEl.value.trim() || !msgEl.value.trim()) { showMsg('error', 'Por favor, preencha todos os campos obrigatórios.'); return; }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value.trim())) { showMsg('error', 'Por favor, insira um e-mail válido.'); return; }
-      var text = 'Olá! Recebi uma mensagem pelo site VeloPlacas:\n\n' +
-        '👤 Nome: ' + nameEl.value.trim() + '\n' + '📧 E-mail: ' + emailEl.value.trim() + '\n' +
-        (phoneEl.value.trim() ? '📱 Telefone: ' + phoneEl.value.trim() + '\n' : '') +
-        (typeEl.value ? '🚗 Tipo: ' + (typeLabels[typeEl.value] || typeEl.value) + '\n' : '') +
-        '\n💬 Mensagem:\n' + msgEl.value.trim();
-      window.open(WA_BASE + '?text=' + encodeURIComponent(text), '_blank');
-      showMsg('success', 'Redirecionando para o WhatsApp… Obrigado pelo contato!');
-      form.reset();
-    });
-  }
-  function showMsg(type, text) {
-    if (!msgBox) return;
-    msgBox.className = 'form-group full form-msg form-msg--' + type; msgBox.textContent = text;
-    msgBox.style.display = 'block'; msgBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    setTimeout(function () { msgBox.style.display = 'none'; }, 8000);
-  }
-
-  var phoneInput = document.getElementById('pv-phone');
-  if (phoneInput) {
-    phoneInput.addEventListener('input', function () {
-      var v = this.value.replace(/\D/g, '').slice(0, 11);
-      if (v.length >= 11) v = v.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
-      else if (v.length >= 7) v = v.replace(/(\d{2})(\d{4,5})(\d{0,4})/, '($1) $2-$3');
-      else if (v.length >= 3) v = v.replace(/(\d{2})(\d+)/, '($1) $2');
-      this.value = v;
-    });
-  }
+  var WA_NUMBER='5511999999999';
+  var WA_BASE='https://wa.me/'+WA_NUMBER;
+  var header=document.getElementById('site-header');
+  function updateHeader(){ if(header) header.classList.toggle('scrolled', window.scrollY>50); }
+  window.addEventListener('scroll',updateHeader,{passive:true}); updateHeader();
+  var toggle=document.getElementById('menu-toggle'), nav=document.getElementById('main-nav');
+  if(toggle&&nav){ toggle.addEventListener('click',function(){ var o=nav.classList.toggle('open'); toggle.setAttribute('aria-expanded',String(o)); var s=toggle.querySelectorAll('span'); if(o){s[0].style.transform='rotate(45deg) translate(5px,5px)';s[1].style.opacity='0';s[2].style.transform='rotate(-45deg) translate(5px,-5px)';}else{s.forEach(function(x){x.style.transform='';x.style.opacity='';});} }); nav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); toggle.querySelectorAll('span').forEach(function(x){x.style.transform='';x.style.opacity='';}); }); }); }
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){ a.addEventListener('click',function(e){ var id=a.getAttribute('href').slice(1); if(!id) return; var t=document.getElementById(id); if(!t) return; e.preventDefault(); window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-80,behavior:'smooth'}); }); });
+  if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);} }); },{threshold:.1,rootMargin:'0px 0px -40px 0px'}); document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);}); }else{ document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');}); }
+  function animateCounter(el,end,suffix){ var step=end/(1800/16),current=0; var timer=setInterval(function(){ current+=step; if(current>=end){current=end;clearInterval(timer);} el.textContent=Math.floor(current).toLocaleString('pt-BR')+suffix; },16); }
+  var so=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(!e.isIntersecting) return; var el=e.target,raw=el.dataset.count||el.textContent; var suffix=raw.replace(/[0-9.,]/g,''),number=parseFloat(raw.replace(/[^0-9.]/g,'')); if(!isNaN(number)) animateCounter(el,number,suffix); so.unobserve(el); }); },{threshold:.5}); document.querySelectorAll('.hero-stat-number').forEach(function(el){el.dataset.count=el.textContent;so.observe(el);});
+  var waFloat=document.createElement('a'); waFloat.href=WA_BASE+'?text='+encodeURIComponent('Olá! Quero um orçamento de placas Mercosul.'); waFloat.target='_blank'; waFloat.rel='noopener noreferrer'; waFloat.className='whatsapp-float'; waFloat.setAttribute('aria-label','Falar no WhatsApp'); waFloat.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>'; document.body.appendChild(waFloat);
+  var form=document.getElementById('pv-contact-form'),msgBox=document.getElementById('pv-form-message');
+  var typeLabels={'carro':'Placa para Carro','moto':'Placa para Moto','frota':'Frota / Empresa','especial':'Placa Especial','segunda-via':'Segunda Via'};
+  if(form&&msgBox){ form.addEventListener('submit',function(e){ e.preventDefault(); var n=form.querySelector('#pv-name'),em=form.querySelector('#pv-email'),ph=form.querySelector('#pv-phone'),tp=form.querySelector('#pv-type'),ms=form.querySelector('#pv-message'); if(!n.value.trim()||!em.value.trim()||!ms.value.trim()){showMsg('error','Por favor, preencha todos os campos obrigatórios.');return;} if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())){showMsg('error','Insira um e-mail válido.');return;} var text='Olá! Mensagem do site:\n\n👤 Nome: '+n.value.trim()+'\n📧 E-mail: '+em.value.trim()+'\n'+(ph.value.trim()?'📱 Telefone: '+ph.value.trim()+'\n':'')+(tp.value?'🚗 Tipo: '+(typeLabels[tp.value]||tp.value)+'\n':'')+'\n💬 Mensagem:\n'+ms.value.trim(); window.open(WA_BASE+'?text='+encodeURIComponent(text),'_blank'); showMsg('success','⚡ Redirecionando para o WhatsApp!'); form.reset(); }); }
+  function showMsg(type,text){ if(!msgBox) return; msgBox.className='form-group full form-msg form-msg--'+type; msgBox.textContent=text; msgBox.style.display='block'; msgBox.scrollIntoView({behavior:'smooth',block:'nearest'}); setTimeout(function(){msgBox.style.display='none';},7000); }
+  var ph=document.getElementById('pv-phone'); if(ph){ ph.addEventListener('input',function(){ var v=this.value.replace(/\D/g,'').slice(0,11); if(v.length>=11) v=v.replace(/(\d{2})(\d{5})(\d{4})/,'($1) $2-$3'); else if(v.length>=7) v=v.replace(/(\d{2})(\d{4,5})(\d{0,4})/,'($1) $2-$3'); else if(v.length>=3) v=v.replace(/(\d{2})(\d+)/,'($1) $2'); this.value=v; }); }
 })();
 </script>
 </body>
