@@ -11,974 +11,420 @@
   -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ElitePlacas – Excelência e Distinção em Placas Mercosul</title>
-  <meta name="description" content="ElitePlacas: excelência e distinção na fabricação de placas veiculares Mercosul para carros e motos com total conformidade com o DENATRAN.">
-  <meta property="og:title" content="ElitePlacas – Placas Mercosul Premium">
-  <meta property="og:description" content="Excelência e distinção na fabricação de placas Mercosul para carros e motos.">
+  <title>ElitePlacas – O Padrão Premium em Placas Mercosul</title>
+  <meta name="description" content="ElitePlacas: excelência e sofisticação em placas veiculares Mercosul. Para quem valoriza qualidade acima de tudo.">
+  <meta property="og:title" content="ElitePlacas – O Padrão Premium em Placas Mercosul">
+  <meta property="og:description" content="Excelência e sofisticação em cada detalhe das nossas placas Mercosul.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
   <style>
-    /* ============================================================
-       VARIÁVEIS – ELITE PURPLE/GOLD
-       ============================================================ */
     :root {
-      --color-primary:      #4a148c;
-      --color-primary-dark: #1a0033;
-      --color-accent:       #c9a227;
-      --color-accent-dark:  #a07d1a;
+      --color-primary:      #6a1b9a;
+      --color-primary-dark: #4a148c;
+      --color-primary-mid:  #7b1fa2;
+      --color-accent:       #d4af37;
+      --color-accent-light: #f0d060;
+      --color-accent-dark:  #b8942a;
+      --color-dark:         #12001e;
+      --color-dark-mid:     #1a0028;
+      --color-dark-soft:    #22003a;
       --color-white:        #ffffff;
-      --color-light:        #faf7f2;
-      --color-gray:         #9e9e9e;
-      --color-text:         #1a1a2e;
-      --color-text-light:   #6b5b7b;
-      --color-border:       #e8e0f0;
-      --color-success:      #2e7d32;
-      --font-heading: 'Playfair Display', 'Georgia', serif;
-      --font-body:    'Raleway', sans-serif;
-      --radius-sm:  4px;
-      --radius-md:  8px;
-      --radius-lg:  16px;
-      --radius-xl:  24px;
-      --shadow-sm:  0 2px 8px rgba(74,20,140,.08);
-      --shadow-md:  0 8px 32px rgba(74,20,140,.14);
-      --shadow-lg:  0 20px 60px rgba(74,20,140,.20);
-      --shadow-xl:  0 32px 80px rgba(74,20,140,.28);
-      --transition: all .35s ease;
-      --container-max: 1200px;
+      --color-off-white:    #faf8ff;
+      --color-light:        #f3eeff;
+      --color-text:         #1a0028;
+      --color-text-mid:     #4a3060;
+      --color-text-light:   #7a6090;
+      --color-border:       #e1d4f5;
+      --font-heading: 'Playfair Display', Georgia, serif;
+      --font-body:    'Lato', 'Helvetica Neue', sans-serif;
+      --radius-sm:  6px;
+      --radius-md:  12px;
+      --radius-lg:  20px;
+      --radius-xl:  32px;
+      --shadow-sm:  0 2px 10px rgba(106,27,154,.08);
+      --shadow-md:  0 10px 40px rgba(106,27,154,.14);
+      --shadow-lg:  0 24px 64px rgba(106,27,154,.20);
+      --shadow-xl:  0 40px 100px rgba(106,27,154,.28);
+      --shadow-gold: 0 4px 20px rgba(212,175,55,.3);
+      --transition: all .35s cubic-bezier(.4,0,.2,1);
+      --container-max: 1180px;
     }
 
-    /* ============================================================
-       RESET & BASE
-       ============================================================ */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; font-size: 16px; }
     body {
       font-family: var(--font-body);
       color: var(--color-text);
       background: var(--color-white);
-      line-height: 1.6;
+      line-height: 1.65;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
     img { max-width: 100%; height: auto; display: block; }
     a  { color: var(--color-primary); text-decoration: none; transition: var(--transition); }
-    a:hover { color: var(--color-accent-dark); }
+    a:hover { color: var(--color-primary-dark); }
     ul, ol { list-style: none; }
     button { cursor: pointer; border: none; background: none; font-family: inherit; }
 
-    /* ============================================================
-       TIPOGRAFIA – LUXURY SERIF
-       ============================================================ */
-    h1, h2, h3, h4, h5, h6 {
-      font-family: 'Playfair Display', Georgia, serif;
+    h1,h2,h3,h4,h5,h6 {
+      font-family: var(--font-heading);
       font-weight: 700;
-      font-style: italic;
-      line-height: 1.2;
-      color: var(--color-primary-dark);
+      line-height: 1.18;
+      color: var(--color-dark);
     }
-    h1 { font-size: clamp(2.4rem, 5vw, 4.2rem); }
-    h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); }
-    h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
-    h4 { font-size: 1.25rem; }
+    h1 { font-size: clamp(2.5rem, 5.5vw, 4.4rem); font-weight: 900; }
+    h2 { font-size: clamp(1.9rem, 3.5vw, 3rem); font-weight: 800; }
+    h3 { font-size: clamp(1.2rem, 2vw, 1.6rem); font-weight: 700; }
+    h4 { font-size: 1.15rem; }
     p  { margin-bottom: 1rem; }
-    .lead { font-size: 1.2rem; color: var(--color-text-light); line-height: 1.7; }
 
-    /* ============================================================
-       UTILITÁRIOS
-       ============================================================ */
-    .container {
-      max-width: var(--container-max);
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
-    .section { padding: 5rem 0; }
+    .container { max-width: var(--container-max); margin: 0 auto; padding: 0 1.5rem; }
+    .section { padding: 5.5rem 0; }
     .section-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
-      background: rgba(74,20,140,.08);
-      color: var(--color-primary);
-      font-family: var(--font-body);
-      font-style: normal;
-      font-size: .78rem;
-      font-weight: 700;
-      letter-spacing: .2em;
-      text-transform: uppercase;
-      padding: .4rem 1rem;
-      border-radius: 100px;
+      display: inline-flex; align-items: center; gap: .6rem;
+      color: var(--color-accent-dark); font-family: var(--font-body);
+      font-size: .75rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase;
       margin-bottom: 1rem;
     }
-    .section-tag::before {
-      content: '';
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: var(--color-accent);
-    }
-    .section-title  { margin-bottom: 1rem; }
-    .section-subtitle {
-      max-width: 560px;
-      color: var(--color-text-light);
-      font-size: 1.1rem;
-      margin-bottom: 3rem;
-    }
+    .section-tag::before, .section-tag::after { content: '—'; color: var(--color-accent); opacity: .6; }
+    .section-title  { margin-bottom: 1.25rem; }
+    .section-subtitle { max-width: 540px; color: var(--color-text-light); font-size: 1.08rem; margin-bottom: 3rem; font-weight: 300; line-height: 1.8; }
     .text-center { text-align: center; }
     .text-center .section-subtitle { margin-left: auto; margin-right: auto; }
 
-    /* ============================================================
-       BOTÕES
-       ============================================================ */
+    /* GOLD DIVIDER */
+    .gold-divider { display: block; width: 60px; height: 2px; background: linear-gradient(90deg, var(--color-accent), var(--color-accent-light)); margin: 1rem 0 2rem; }
+    .text-center .gold-divider { margin-left: auto; margin-right: auto; }
+
+    /* BUTTONS */
     .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: .6rem;
-      padding: .875rem 2rem;
-      border-radius: 100px;
-      font-family: var(--font-body);
-      font-size: .95rem;
-      font-weight: 700;
-      letter-spacing: .04em;
-      transition: var(--transition);
-      white-space: nowrap;
+      display: inline-flex; align-items: center; gap: .65rem;
+      padding: 1rem 2.25rem; border-radius: var(--radius-sm);
+      font-family: var(--font-body); font-size: .9rem; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase;
+      transition: var(--transition); white-space: nowrap;
     }
     .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
     .btn--primary {
-      background: var(--color-primary);
+      background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary-mid));
       color: var(--color-white);
-      box-shadow: 0 4px 20px rgba(74,20,140,.35);
+      box-shadow: 0 4px 20px rgba(106,27,154,.4), inset 0 1px 0 rgba(255,255,255,.1);
     }
-    .btn--primary:hover {
-      background: var(--color-primary-dark);
-      color: var(--color-white);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 30px rgba(74,20,140,.45);
-    }
+    .btn--primary:hover { background: linear-gradient(135deg, #38006b, var(--color-primary-dark)); color: var(--color-white); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(106,27,154,.5); }
     .btn--accent {
-      background: var(--color-accent);
-      color: var(--color-primary-dark);
-      box-shadow: 0 4px 20px rgba(201,162,39,.4);
+      background: linear-gradient(135deg, var(--color-accent-dark), var(--color-accent));
+      color: var(--color-dark); box-shadow: var(--shadow-gold);
     }
-    .btn--accent:hover {
-      background: var(--color-accent-dark);
-      color: var(--color-primary-dark);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 30px rgba(201,162,39,.5);
-    }
+    .btn--accent:hover { background: linear-gradient(135deg, #9a7a1a, var(--color-accent-dark)); color: var(--color-dark); transform: translateY(-2px); }
     .btn--outline {
-      background: transparent;
-      color: var(--color-white);
-      border: 2px solid rgba(255,255,255,.5);
+      background: transparent; color: var(--color-primary);
+      border: 1.5px solid var(--color-primary);
     }
-    .btn--outline:hover {
-      background: rgba(255,255,255,.12);
-      color: var(--color-white);
-      border-color: var(--color-white);
+    .btn--outline:hover { background: var(--color-primary); color: var(--color-white); }
+    .btn--ghost-gold {
+      background: transparent; color: var(--color-accent);
+      border: 1.5px solid rgba(212,175,55,.5);
     }
-    .btn--cta-primary {
-      background: var(--color-accent);
-      color: var(--color-primary-dark);
-      box-shadow: 0 4px 20px rgba(201,162,39,.35);
-    }
-    .btn--cta-primary:hover {
-      background: var(--color-accent-dark);
-      color: var(--color-primary-dark);
-      transform: translateY(-2px);
-    }
-    .btn--cta-secondary {
-      background: transparent;
-      color: var(--color-white);
-      border: 2px solid rgba(255,255,255,.4);
-    }
-    .btn--cta-secondary:hover {
-      background: rgba(255,255,255,.12);
-      color: var(--color-white);
-      transform: translateY(-2px);
-    }
+    .btn--ghost-gold:hover { background: rgba(212,175,55,.1); color: var(--color-accent-light); border-color: var(--color-accent); }
 
-    /* ============================================================
-       HEADER
-       ============================================================ */
+    /* HEADER */
     .site-header {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 1000;
-      background: rgba(26,0,51,.95);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(18,0,30,.97); backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(212,175,55,.0);
       transition: var(--transition);
     }
-    .site-header.scrolled {
-      box-shadow: var(--shadow-md);
-    }
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 76px;
-    }
+    .site-header.scrolled { border-bottom-color: rgba(212,175,55,.2); box-shadow: 0 4px 30px rgba(0,0,0,.4); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; height: 78px; }
     .site-logo {
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-      font-family: 'Playfair Display', serif;
-      font-weight: 700;
-      font-style: italic;
-      font-size: 1.5rem;
-      color: var(--color-white);
-      letter-spacing: -.01em;
+      display: flex; align-items: center; gap: .875rem;
+      font-family: var(--font-heading); font-weight: 900; font-size: 1.5rem;
+      color: var(--color-white); letter-spacing: .01em;
     }
-    .site-logo .logo-icon {
-      width: 44px; height: 44px;
-      background: var(--color-accent);
-      border-radius: var(--radius-sm);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.1rem;
-      flex-shrink: 0;
-      position: relative;
-      overflow: hidden;
-    }
-    .site-logo .logo-icon::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 8px;
-      background: var(--color-primary);
-    }
-    .site-logo .logo-icon::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 8px;
-      background: var(--color-primary);
-    }
+    .logo-icon { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--color-accent-dark), var(--color-accent)); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
     .site-logo .logo-text span { color: var(--color-accent); }
     .site-logo:hover { color: var(--color-white); }
-    .main-nav ul { display: flex; align-items: center; gap: 2rem; }
-    .main-nav a {
-      color: rgba(255,255,255,.85);
-      font-size: .92rem;
-      font-weight: 500;
-      letter-spacing: .04em;
-      position: relative;
-      padding: .25rem 0;
-    }
-    .main-nav a::after {
-      content: '';
-      position: absolute;
-      bottom: -2px; left: 0;
-      width: 0; height: 2px;
-      background: var(--color-accent);
-      transition: var(--transition);
-    }
-    .main-nav a:hover { color: var(--color-white); }
+    .main-nav ul { display: flex; align-items: center; gap: 2.25rem; }
+    .main-nav a { color: rgba(255,255,255,.75); font-size: .82rem; font-weight: 400; letter-spacing: .1em; text-transform: uppercase; position: relative; padding: .25rem 0; }
+    .main-nav a::after { content: ''; position: absolute; bottom: -2px; left: 50%; transform: translateX(-50%); width: 0; height: 1px; background: var(--color-accent); transition: var(--transition); }
+    .main-nav a:hover { color: var(--color-accent-light); }
     .main-nav a:hover::after { width: 100%; }
     .header-cta { display: flex; align-items: center; gap: 1rem; }
-    .menu-toggle {
-      display: none;
-      width: 40px; height: 40px;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      border-radius: var(--radius-sm);
-      background: rgba(255,255,255,.1);
-    }
-    .menu-toggle span {
-      display: block;
-      width: 22px; height: 2px;
-      background: var(--color-white);
-      transition: var(--transition);
-      border-radius: 2px;
-    }
+    .menu-toggle { display: none; width: 40px; height: 40px; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border-radius: var(--radius-sm); background: rgba(212,175,55,.1); border: 1px solid rgba(212,175,55,.2); }
+    .menu-toggle span { display: block; width: 20px; height: 1.5px; background: var(--color-accent); transition: var(--transition); }
 
-    /* ============================================================
-       HERO – REGAL PURPLE
-       ============================================================ */
+    /* HERO — dark luxury, purple + gold */
     .hero {
-      position: relative;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      background: linear-gradient(135deg, #1a0033 0%, #2d0066 50%, #4a148c 100%);
+      position: relative; min-height: 100vh;
+      display: flex; align-items: center; overflow: hidden;
+      background: var(--color-dark);
     }
     .hero-bg { position: absolute; inset: 0; overflow: hidden; }
-    .hero-bg-pattern {
-      position: absolute;
-      inset: 0;
-      background-image:
-        radial-gradient(circle at 20% 80%, rgba(201,162,39,.12) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(201,162,39,.08) 0%, transparent 50%);
-    }
-    .hero-bg-lines {
-      position: absolute;
-      inset: 0;
-      background-image:
-        linear-gradient(rgba(201,162,39,.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(201,162,39,.03) 1px, transparent 1px);
-      background-size: 60px 60px;
-    }
-    .hero-floating {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(80px);
-      opacity: .15;
-      animation: float 8s ease-in-out infinite;
-    }
-    .hero-floating-1 { width: 600px; height: 600px; background: var(--color-accent); top: -200px; right: -100px; }
-    .hero-floating-2 { width: 400px; height: 400px; background: #7b1fa2; bottom: -100px; left: -100px; animation-delay: -4s; }
-    @keyframes float {
-      0%,100% { transform: translateY(0) scale(1); }
-      50%      { transform: translateY(-30px) scale(1.05); }
-    }
+    .hero-bg-gradient { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 70% at 70% 50%, rgba(106,27,154,.4) 0%, transparent 60%), radial-gradient(ellipse 50% 50% at 20% 80%, rgba(74,20,140,.3) 0%, transparent 50%), var(--color-dark); }
+    .hero-bg-texture { position: absolute; inset: 0; background-image: repeating-linear-gradient(45deg, transparent, transparent 80px, rgba(212,175,55,.012) 80px, rgba(212,175,55,.012) 82px); }
+    .hero-bg-vignette { position: absolute; inset: 0; background: radial-gradient(ellipse 100% 100% at 50% 50%, transparent 40%, rgba(0,0,0,.4) 100%); }
+    .hero-orb { position: absolute; border-radius: 50%; filter: blur(100px); }
+    .hero-orb-1 { width: 600px; height: 600px; background: var(--color-primary-mid); opacity: .15; top: -150px; right: -100px; }
+    .hero-orb-2 { width: 300px; height: 300px; background: var(--color-accent-dark); opacity: .1; bottom: 50px; left: 10%; }
+
     .hero-inner {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: center;
-      padding: 8rem 0 5rem;
+      position: relative; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 5rem; align-items: center;
+      padding: 9rem 0 6rem;
     }
     .hero-content { color: var(--color-white); }
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
-      background: rgba(201,162,39,.15);
-      border: 1px solid rgba(201,162,39,.4);
-      color: var(--color-accent);
-      font-size: .8rem;
-      font-weight: 700;
-      font-style: normal;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      padding: .45rem 1.1rem;
-      border-radius: 100px;
-      margin-bottom: 1.5rem;
-      animation: fadeInDown .6s ease both;
+    .hero-eyebrow {
+      display: flex; align-items: center; gap: .75rem;
+      color: var(--color-accent); font-size: .78rem; font-weight: 400; letter-spacing: .22em; text-transform: uppercase;
+      margin-bottom: 1.75rem; animation: fadeInDown .7s ease both;
     }
-    .hero-badge-dot {
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: var(--color-accent);
-      animation: pulse 2s ease-in-out infinite;
-    }
-    @keyframes pulse {
-      0%,100% { opacity: 1; transform: scale(1); }
-      50%      { opacity: .5; transform: scale(1.3); }
-    }
-    .hero-title { color: var(--color-white); margin-bottom: 1.5rem; animation: fadeInDown .6s .1s ease both; }
-    .hero-title .highlight {
-      color: var(--color-accent);
-      position: relative;
-    }
-    /* No underline for luxury style */
-    .hero-subtitle {
-      font-size: 1.15rem;
-      color: rgba(255,255,255,.8);
-      margin-bottom: 2.5rem;
-      line-height: 1.7;
-      max-width: 480px;
-      animation: fadeInDown .6s .2s ease both;
-    }
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      flex-wrap: wrap;
-      margin-bottom: 3rem;
-      animation: fadeInDown .6s .3s ease both;
-    }
-    .hero-stats { display: flex; gap: 2.5rem; animation: fadeInDown .6s .4s ease both; }
-    .hero-stat-number {
-      font-family: 'Playfair Display', serif;
-      font-size: 2rem;
-      font-weight: 800;
-      font-style: italic;
-      color: var(--color-accent);
-      line-height: 1;
-    }
-    .hero-stat-label { font-size: .8rem; color: rgba(255,255,255,.65); margin-top: .25rem; font-weight: 500; }
-    .hero-visual { display: flex; align-items: center; justify-content: center; animation: fadeInRight .8s .2s ease both; }
-    .plate-showcase { position: relative; display: flex; flex-direction: column; gap: 2rem; align-items: center; }
-    .plate-card {
-      background: rgba(255,255,255,.06);
-      border: 1px solid rgba(201,162,39,.2);
-      backdrop-filter: blur(10px);
+    .hero-eyebrow::before, .hero-eyebrow::after { content: ''; width: 30px; height: 1px; background: rgba(212,175,55,.5); }
+    .hero-title { color: var(--color-white); margin-bottom: .5rem; animation: fadeInDown .7s .1s ease both; }
+    .hero-title .title-gold { color: var(--color-accent); font-style: italic; }
+    .hero-title-sub { font-family: var(--font-body); font-weight: 300; font-size: 1.15rem; color: rgba(255,255,255,.65); letter-spacing: .04em; margin-bottom: 2rem; display: block; animation: fadeInDown .7s .15s ease both; }
+    .hero-divider { width: 60px; height: 1px; background: linear-gradient(90deg, var(--color-accent), transparent); margin-bottom: 2rem; animation: fadeInDown .7s .2s ease both; }
+    .hero-subtitle { font-size: 1.08rem; color: rgba(255,255,255,.7); margin-bottom: 2.5rem; line-height: 1.8; max-width: 480px; font-weight: 300; animation: fadeInDown .7s .25s ease both; }
+    .hero-actions { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; margin-bottom: 3.5rem; animation: fadeInDown .7s .3s ease both; }
+    .hero-stats { display: flex; gap: 3rem; animation: fadeInDown .7s .4s ease both; }
+    .hero-stat { position: relative; }
+    .hero-stat::after { content: ''; position: absolute; right: -1.5rem; top: 50%; transform: translateY(-50%); width: 1px; height: 30px; background: rgba(212,175,55,.2); }
+    .hero-stat:last-child::after { display: none; }
+    .hero-stat-number { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 900; color: var(--color-accent); line-height: 1; }
+    .hero-stat-label { font-size: .72rem; color: rgba(255,255,255,.45); margin-top: .3rem; letter-spacing: .08em; text-transform: uppercase; }
+    .hero-visual { display: flex; align-items: center; justify-content: center; animation: fadeInRight .9s .3s ease both; }
+    .plate-showcase-elite {
+      position: relative; display: flex; flex-direction: column; gap: 2rem; align-items: center;
+      padding: 3rem;
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(212,175,55,.18);
       border-radius: var(--radius-xl);
-      padding: 2rem;
-      text-align: center;
-      transition: var(--transition);
     }
-    .plate-card:hover {
-      background: rgba(255,255,255,.1);
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-lg);
-      border-color: rgba(201,162,39,.4);
-    }
-    .plate-card-label {
-      font-size: .75rem;
-      color: rgba(201,162,39,.7);
-      font-weight: 600;
-      letter-spacing: .15em;
-      text-transform: uppercase;
-      margin-bottom: 1rem;
-    }
-    .plate-mercosul {
-      width: 240px; height: 80px;
-      background: #ffffff;
-      border-radius: 6px;
-      border: 2px solid #ccc;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 4px 20px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.8);
-      display: flex;
-      flex-direction: column;
-      font-family: var(--font-heading);
-    }
-    .plate-mercosul-top {
-      background: var(--color-primary);
-      height: 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 6px;
-      flex-shrink: 0;
-    }
-    .plate-top-country { color: var(--color-white); font-size: .5rem; font-weight: 700; letter-spacing: .08em; font-style: normal; }
+    .plate-showcase-elite::before { content: ''; position: absolute; inset: 0; border-radius: var(--radius-xl); background: linear-gradient(135deg, rgba(106,27,154,.12), rgba(212,175,55,.06)); }
+    .plate-corner { position: absolute; width: 20px; height: 20px; border-color: var(--color-accent); border-style: solid; opacity: .5; }
+    .plate-corner-tl { top: 12px; left: 12px; border-width: 1px 0 0 1px; }
+    .plate-corner-tr { top: 12px; right: 12px; border-width: 1px 1px 0 0; }
+    .plate-corner-bl { bottom: 12px; left: 12px; border-width: 0 0 1px 1px; }
+    .plate-corner-br { bottom: 12px; right: 12px; border-width: 0 1px 1px 0; }
+    .plate-card-label { font-size: .68rem; color: rgba(212,175,55,.7); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; text-align: center; margin-bottom: .75rem; }
+
+    /* PLATE MOCKUP */
+    .plate-mercosul { width: 240px; height: 80px; background: #fff; border-radius: 6px; border: 2px solid #ccc; position: relative; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,.35), 0 0 0 1px rgba(212,175,55,.1); display: flex; flex-direction: column; font-family: var(--font-heading); }
+    .plate-mercosul-top { background: var(--color-primary); height: 18px; display: flex; align-items: center; justify-content: space-between; padding: 0 6px; flex-shrink: 0; }
+    .plate-top-country { color: #fff; font-size: .5rem; font-weight: 700; letter-spacing: .08em; }
     .plate-top-flag { display: flex; gap: 1px; align-items: center; }
     .flag-bar { width: 3px; height: 9px; border-radius: 1px; }
     .flag-green  { background: #009c3b; }
     .flag-yellow { background: #FFDF00; }
     .flag-blue   { background: #002776; }
     .plate-mercosul-body { flex: 1; display: flex; align-items: center; justify-content: center; padding: 0 8px; }
-    .plate-text {
-      font-family: 'Montserrat', sans-serif;
-      font-style: normal;
-      font-size: 1.8rem;
-      font-weight: 900;
-      letter-spacing: .15em;
-      color: #1a1a1a;
-      text-transform: uppercase;
-    }
-    .plate-text span { color: var(--color-accent); }
+    .plate-text { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; letter-spacing: .15em; color: #1a1a1a; text-transform: uppercase; }
+    .plate-text span { color: var(--color-primary); }
     .plate-mercosul-bottom { height: 8px; background: var(--color-primary); flex-shrink: 0; }
     .plate-moto { width: 160px; height: 80px; }
     .plate-moto .plate-text { font-size: 1.4rem; }
-    .plate-glow {
-      position: absolute;
-      width: 200px; height: 200px;
-      background: var(--color-accent);
-      border-radius: 50%;
-      filter: blur(60px);
-      opacity: .2;
-      top: 50%; left: 50%;
-      transform: translate(-50%,-50%);
-      pointer-events: none;
-    }
 
-    /* ============================================================
-       SELOS
-       ============================================================ */
-    .badges-strip {
-      background: var(--color-light);
-      border-top: 1px solid var(--color-border);
-      border-bottom: 1px solid var(--color-border);
-      padding: 1.5rem 0;
-    }
-    .badges-inner {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 3rem;
-      flex-wrap: wrap;
-    }
-    .badge-item {
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-      color: var(--color-text-light);
-      font-size: .85rem;
-      font-weight: 600;
-      white-space: nowrap;
-    }
-    .badge-item-icon { font-size: 1.3rem; color: var(--color-accent); }
+    /* BADGES STRIP */
+    .badges-strip { background: var(--color-dark-mid); border-top: 1px solid rgba(212,175,55,.12); border-bottom: 1px solid rgba(212,175,55,.12); padding: 1.75rem 0; }
+    .badges-inner { display: flex; align-items: center; justify-content: center; gap: 3.5rem; flex-wrap: wrap; }
+    .badge-item { display: flex; align-items: center; gap: .75rem; color: rgba(212,175,55,.75); font-size: .78rem; font-weight: 400; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+    .badge-item-icon { font-size: 1.1rem; }
 
-    /* ============================================================
-       DIFERENCIAIS
-       ============================================================ */
-    .features { background: var(--color-white); }
-    .features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+    /* FEATURES */
+    .features { background: var(--color-off-white); }
+    .features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem; }
     .feature-card {
-      padding: 2rem;
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--color-border);
-      background: var(--color-white);
-      transition: var(--transition);
-      position: relative;
-      overflow: hidden;
+      padding: 2.25rem 1.75rem; border-radius: var(--radius-md);
+      border: 1px solid var(--color-border); background: var(--color-white);
+      transition: var(--transition); position: relative;
     }
-    /* Gold bottom bar on hover instead of top */
-    .feature-card::before { display: none; }
-    .feature-card::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 2px;
-      background: var(--color-accent);
-      transform: scaleX(0);
-      transition: var(--transition);
-    }
-    .feature-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 12px 40px rgba(74,20,140,.18);
-      border-color: var(--color-border);
-    }
+    .feature-card::after { content: ''; position: absolute; bottom: 0; left: 1.5rem; right: 1.5rem; height: 2px; background: linear-gradient(90deg, var(--color-accent-dark), var(--color-accent-light)); transform: scaleX(0); transition: var(--transition); border-radius: 1px; }
+    .feature-card:hover { border-color: rgba(106,27,154,.18); box-shadow: var(--shadow-md); transform: translateY(-5px); }
     .feature-card:hover::after { transform: scaleX(1); }
-    .feature-icon {
-      width: 56px; height: 56px;
-      background: linear-gradient(135deg, var(--color-primary), #7b1fa2);
-      border-radius: var(--radius-md);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.25rem;
-      color: var(--color-white);
-      font-size: 1.4rem;
-    }
-    .feature-title { font-size: 1.1rem; font-family: 'Playfair Display', serif; font-weight: 700; font-style: italic; color: var(--color-primary-dark); margin-bottom: .5rem; }
-    .feature-desc { font-size: .9rem; color: var(--color-text-light); line-height: 1.6; margin: 0; }
+    .feature-icon { width: 54px; height: 54px; border-radius: 50%; background: rgba(106,27,154,.07); border: 1px solid rgba(106,27,154,.12); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 1.3rem; }
+    .feature-title { font-size: 1.05rem; font-family: var(--font-heading); font-weight: 700; color: var(--color-dark); margin-bottom: .6rem; }
+    .feature-desc { font-size: .88rem; color: var(--color-text-light); line-height: 1.65; margin: 0; font-weight: 300; }
 
-    /* ============================================================
-       PRODUTOS
-       ============================================================ */
-    .products { background: var(--color-light); }
+    /* PRODUCTS */
+    .products { background: var(--color-dark); }
+    .products .section-tag { color: var(--color-accent); }
+    .products .section-title { color: var(--color-white); }
+    .products .section-subtitle { color: rgba(255,255,255,.55); }
     .products-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
-    .product-card {
-      background: var(--color-white);
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      box-shadow: var(--shadow-sm);
-      transition: var(--transition);
-      border: 1px solid var(--color-border);
-    }
-    .product-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: transparent; }
-    .product-card-visual {
-      height: 220px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem;
-      position: relative;
-      overflow: hidden;
-    }
-    .product-card-visual.bg-blue  { background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary)); }
-    .product-card-visual.bg-navy  { background: linear-gradient(135deg, #0d001a, #1a0033); }
-    .product-card-visual.bg-dark  { background: linear-gradient(135deg, #2d0066, #4a148c); }
-    .product-card-visual .plate-mercosul { transform: scale(1.1); transition: var(--transition); }
-    .product-card:hover .plate-mercosul { transform: scale(1.15) rotate(-1deg); }
-    .product-card-badge {
-      position: absolute;
-      top: 1rem; right: 1rem;
-      background: var(--color-accent);
-      color: var(--color-primary-dark);
-      font-size: .7rem;
-      font-weight: 800;
-      font-style: normal;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      padding: .3rem .75rem;
-      border-radius: 100px;
-    }
-    .product-card-body { padding: 1.75rem; }
-    .product-card-category { font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--color-primary); margin-bottom: .5rem; }
-    .product-card-title { font-size: 1.2rem; margin-bottom: .75rem; }
-    .product-card-desc { font-size: .9rem; color: var(--color-text-light); margin-bottom: 1.5rem; line-height: 1.6; }
+    .product-card { background: rgba(255,255,255,.04); border: 1px solid rgba(212,175,55,.12); border-radius: var(--radius-lg); overflow: hidden; transition: var(--transition); }
+    .product-card:hover { border-color: rgba(212,175,55,.4); transform: translateY(-8px); box-shadow: 0 24px 60px rgba(0,0,0,.4); }
+    .product-card-visual { height: 220px; display: flex; align-items: center; justify-content: center; padding: 2rem; position: relative; overflow: hidden; }
+    .product-card-visual.bg-blue  { background: linear-gradient(135deg, var(--color-dark-soft), var(--color-primary-dark)); }
+    .product-card-visual.bg-navy  { background: linear-gradient(135deg, #0d001a, #2a004a); }
+    .product-card-visual.bg-dark  { background: linear-gradient(135deg, #080008, #1a0030); }
+    .product-card-visual::after { content: ''; position: absolute; bottom: 0; left: 15%; right: 15%; height: 1px; background: linear-gradient(90deg, transparent, var(--color-accent), transparent); }
+    .product-card-visual .plate-mercosul { transition: var(--transition); }
+    .product-card:hover .plate-mercosul { transform: scale(1.06); }
+    .product-card-badge { position: absolute; top: 1rem; right: 1rem; background: linear-gradient(135deg, var(--color-accent-dark), var(--color-accent)); color: var(--color-dark); font-size: .65rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: .3rem .8rem; border-radius: 100px; }
+    .product-card-body { padding: 2rem; }
+    .product-card-category { font-size: .68rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--color-accent); margin-bottom: .75rem; }
+    .product-card-title { font-size: 1.15rem; color: var(--color-white); margin-bottom: .75rem; }
+    .product-card-desc { font-size: .88rem; color: rgba(255,255,255,.55); margin-bottom: 1.75rem; line-height: 1.65; font-weight: 300; }
 
-    /* ============================================================
-       COMO FUNCIONA
-       ============================================================ */
-    .how-it-works { background: var(--color-white); }
+    /* HOW IT WORKS */
+    .how-it-works { background: var(--color-light); }
     .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; position: relative; }
-    .steps-grid::before {
-      content: '';
-      position: absolute;
-      top: 32px;
-      left: calc(25% / 2);
-      right: calc(25% / 2);
-      height: 2px;
-      background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
-    }
-    .step-card { text-align: center; position: relative; }
-    .step-number {
-      width: 64px; height: 64px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--color-primary), #7b1fa2);
-      color: var(--color-white);
-      font-family: 'Playfair Display', serif;
-      font-size: 1.4rem;
-      font-weight: 800;
-      font-style: italic;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 1.5rem;
-      position: relative;
-      z-index: 1;
-      box-shadow: 0 4px 20px rgba(74,20,140,.35);
-      border: 3px solid var(--color-accent);
-    }
-    .step-title { font-size: 1rem; margin-bottom: .5rem; }
-    .step-desc { font-size: .875rem; color: var(--color-text-light); line-height: 1.6; margin: 0; }
+    .steps-grid::before { content: ''; position: absolute; top: 28px; left: calc(25% / 2); right: calc(25% / 2); height: 1px; background: linear-gradient(90deg, var(--color-accent-dark), var(--color-accent-light), var(--color-accent-dark)); }
+    .step-card { text-align: center; }
+    .step-number { width: 56px; height: 56px; border-radius: 50%; background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary-mid)); color: var(--color-accent); font-family: var(--font-heading); font-size: 1.3rem; font-weight: 900; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; position: relative; z-index: 1; box-shadow: var(--shadow-md), inset 0 1px 0 rgba(255,255,255,.1); border: 2px solid rgba(212,175,55,.3); }
+    .step-title { font-size: .95rem; color: var(--color-dark); margin-bottom: .5rem; }
+    .step-desc { font-size: .85rem; color: var(--color-text-light); line-height: 1.6; margin: 0; font-weight: 300; }
 
-    /* ============================================================
-       SOBRE
-       ============================================================ */
-    .about { background: var(--color-light); }
+    /* ABOUT */
+    .about { background: var(--color-white); }
     .about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
     .about-visual { position: relative; }
-    .about-image-wrapper {
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      box-shadow: var(--shadow-xl);
-      background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
-      aspect-ratio: 4/3;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .about-image-placeholder { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; color: rgba(255,255,255,.7); font-size: .9rem; font-weight: 500; }
-    .about-image-icon { font-size: 4rem; filter: drop-shadow(0 4px 12px rgba(0,0,0,.3)); }
-    .about-badge {
-      position: absolute;
-      bottom: -1.5rem; right: -1.5rem;
-      background: var(--color-white);
-      border-radius: var(--radius-lg);
-      padding: 1.25rem 1.5rem;
-      box-shadow: var(--shadow-lg);
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      border: 1px solid var(--color-border);
-    }
-    .about-badge-icon {
-      width: 48px; height: 48px;
-      background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
-      border-radius: var(--radius-sm);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.4rem;
-      flex-shrink: 0;
-    }
-    .about-badge-text strong { display: block; font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 800; font-style: italic; color: var(--color-primary-dark); line-height: 1; }
-    .about-badge-text span { font-size: .78rem; color: var(--color-text-light); }
-    .about-list { margin: 2rem 0; display: flex; flex-direction: column; gap: 1rem; }
-    .about-list-item { display: flex; align-items: flex-start; gap: .875rem; }
-    .about-list-icon {
-      width: 24px; height: 24px;
-      background: rgba(74,20,140,.1);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: .1rem;
-      color: var(--color-primary);
-      font-size: .75rem;
-      font-weight: 700;
-    }
-    .about-list-text { font-size: .95rem; color: var(--color-text); line-height: 1.5; }
+    .about-image-wrapper { border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-xl); background: linear-gradient(135deg, var(--color-dark), var(--color-primary-dark)); aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(212,175,55,.12); }
+    .about-image-placeholder { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; color: rgba(255,255,255,.75); font-size: .88rem; font-weight: 300; letter-spacing: .08em; text-transform: uppercase; }
+    .about-image-icon { font-size: 3.5rem; }
+    .about-badge { position: absolute; bottom: -1.5rem; right: -1.5rem; background: var(--color-dark); border: 1px solid rgba(212,175,55,.3); border-radius: var(--radius-md); padding: 1.25rem 1.5rem; box-shadow: var(--shadow-lg); display: flex; align-items: center; gap: 1rem; }
+    .about-badge-icon { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--color-accent-dark), var(--color-accent)); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+    .about-badge-text strong { display: block; font-family: var(--font-heading); font-size: 1.3rem; font-weight: 900; color: var(--color-accent); line-height: 1; }
+    .about-badge-text span { font-size: .75rem; color: rgba(255,255,255,.55); letter-spacing: .06em; text-transform: uppercase; }
+    .about-list { margin: 2rem 0; display: flex; flex-direction: column; gap: 1.1rem; }
+    .about-list-item { display: flex; align-items: flex-start; gap: 1rem; }
+    .about-list-icon { color: var(--color-accent); font-size: .8rem; margin-top: .2rem; flex-shrink: 0; }
+    .about-list-text { font-size: .92rem; color: var(--color-text-mid); line-height: 1.6; font-weight: 300; }
 
-    /* ============================================================
-       DEPOIMENTOS – LUXURY WITH DECORATIVE QUOTES
-       ============================================================ */
-    .testimonials { background: var(--color-primary-dark); color: var(--color-white); }
-    .testimonials .section-tag { background: rgba(201,162,39,.15); color: var(--color-accent); }
+    /* TESTIMONIALS */
+    .testimonials { background: var(--color-dark-mid); }
+    .testimonials .section-tag { color: var(--color-accent); }
     .testimonials .section-title { color: var(--color-white); }
-    .testimonials .section-subtitle { color: rgba(255,255,255,.7); }
-    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-    .testimonial-card {
-      background: rgba(255,255,255,.06);
-      border: 1px solid rgba(201,162,39,.15);
-      border-radius: var(--radius-lg);
-      padding: 2rem;
-      transition: var(--transition);
-      position: relative;
-      overflow: hidden;
-    }
-    .testimonial-card::before {
-      content: '\201C';
-      font-size: 5rem;
-      font-family: 'Playfair Display', serif;
-      color: var(--color-accent);
-      opacity: 0.3;
-      position: absolute;
-      top: 0.5rem;
-      left: 1rem;
-      line-height: 1;
-      pointer-events: none;
-    }
-    .testimonial-card:hover {
-      background: rgba(255,255,255,.1);
-      transform: translateY(-4px);
-      border-color: rgba(201,162,39,.3);
-    }
-    .testimonial-stars { display: flex; gap: .25rem; margin-bottom: 1rem; font-size: 1rem; color: var(--color-accent); }
-    .testimonial-text { color: rgba(255,255,255,.85); font-size: .95rem; line-height: 1.7; margin-bottom: 1.5rem; font-style: italic; position: relative; z-index: 1; }
-    .testimonial-author { display: flex; align-items: center; gap: .875rem; }
-    .testimonial-avatar {
-      width: 44px; height: 44px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Playfair Display', serif;
-      font-weight: 700;
-      font-style: italic;
-      color: var(--color-primary-dark);
-      font-size: 1rem;
-      flex-shrink: 0;
-    }
-    .testimonial-name { font-family: 'Playfair Display', serif; font-weight: 700; font-style: italic; color: var(--color-white); font-size: .95rem; }
-    .testimonial-role { font-size: .78rem; color: rgba(255,255,255,.55); }
+    .testimonials .section-subtitle { color: rgba(255,255,255,.5); }
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
+    .testimonial-card { background: rgba(255,255,255,.04); border: 1px solid rgba(212,175,55,.1); border-radius: var(--radius-lg); padding: 2.25rem; transition: var(--transition); }
+    .testimonial-card:hover { background: rgba(106,27,154,.08); border-color: rgba(212,175,55,.3); transform: translateY(-4px); }
+    .testimonial-stars { display: flex; gap: .2rem; margin-bottom: 1.25rem; color: var(--color-accent); font-size: .9rem; }
+    .testimonial-text { color: rgba(255,255,255,.75); font-size: .92rem; line-height: 1.8; margin-bottom: 1.75rem; font-style: italic; font-weight: 300; }
+    .testimonial-author { display: flex; align-items: center; gap: 1rem; }
+    .testimonial-avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary-mid)); border: 1px solid rgba(212,175,55,.2); display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-weight: 700; color: var(--color-accent); font-size: .9rem; flex-shrink: 0; }
+    .testimonial-name { font-family: var(--font-heading); font-weight: 700; color: var(--color-white); font-size: .9rem; }
+    .testimonial-role { font-size: .75rem; color: rgba(255,255,255,.4); letter-spacing: .06em; }
 
-    /* ============================================================
-       CTA
-       ============================================================ */
-    .cta-section {
-      background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
-      padding: 5rem 0;
-    }
-    .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
-    .cta-content { max-width: 600px; }
-    .cta-title { font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--color-white); margin-bottom: .75rem; }
-    .cta-subtitle { color: rgba(255,255,255,.75); font-size: 1.05rem; margin: 0; }
-    .cta-actions { display: flex; gap: 1rem; flex-shrink: 0; }
+    /* CTA */
+    .cta-section { background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 60%, var(--color-primary-mid) 100%); padding: 5.5rem 0; position: relative; overflow: hidden; }
+    .cta-section::before { content: ''; position: absolute; inset: 0; background-image: repeating-linear-gradient(45deg, transparent, transparent 100px, rgba(212,175,55,.025) 100px, rgba(212,175,55,.025) 102px); }
+    .cta-inner { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
+    .cta-eyebrow { font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--color-accent); margin-bottom: .75rem; display: block; }
+    .cta-title { font-size: clamp(1.9rem, 3.2vw, 2.6rem); color: var(--color-white); margin-bottom: .75rem; }
+    .cta-subtitle { color: rgba(255,255,255,.75); font-size: 1rem; margin: 0; font-weight: 300; }
+    .cta-actions { display: flex; gap: 1rem; flex-shrink: 0; flex-direction: column; align-items: flex-end; }
 
-    /* ============================================================
-       CONTATO
-       ============================================================ */
-    .contact { background: var(--color-white); }
-    .contact-inner { display: grid; grid-template-columns: 1fr 1.4fr; gap: 4rem; align-items: start; }
-    .contact-info .section-subtitle { margin-bottom: 2rem; }
+    /* CONTACT */
+    .contact { background: var(--color-off-white); }
+    .contact-inner { display: grid; grid-template-columns: 1fr 1.5fr; gap: 4.5rem; align-items: start; }
+    .contact-info .section-subtitle { margin-bottom: 2.5rem; }
     .contact-cards { display: flex; flex-direction: column; gap: 1rem; }
-    .contact-card {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      padding: 1.25rem;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--color-border);
-      transition: var(--transition);
-    }
-    .contact-card:hover { border-color: var(--color-primary); box-shadow: var(--shadow-sm); }
-    .contact-card-icon {
-      width: 48px; height: 48px;
-      background: rgba(74,20,140,.07);
-      border-radius: var(--radius-sm);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.25rem;
-      flex-shrink: 0;
-      color: var(--color-primary);
-    }
-    .contact-card-label { font-size: .75rem; color: var(--color-text-light); font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
-    .contact-card-value { font-weight: 600; color: var(--color-text); font-size: .95rem; }
-    .contact-form-wrapper {
-      background: var(--color-light);
-      border-radius: var(--radius-xl);
-      padding: 2.5rem;
-      border: 1px solid var(--color-border);
-    }
-    .contact-form-title { font-size: 1.4rem; margin-bottom: .5rem; }
-    .contact-form-subtitle { font-size: .9rem; color: var(--color-text-light); margin-bottom: 2rem; }
-    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-    .form-group { display: flex; flex-direction: column; gap: .5rem; }
+    .contact-card { display: flex; align-items: center; gap: 1.1rem; padding: 1.3rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border); background: var(--color-white); transition: var(--transition); }
+    .contact-card:hover { border-color: rgba(106,27,154,.2); box-shadow: var(--shadow-sm); }
+    .contact-card-icon { width: 46px; height: 46px; border-radius: 50%; background: rgba(106,27,154,.07); border: 1px solid rgba(106,27,154,.12); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; color: var(--color-primary); }
+    .contact-card-label { font-size: .68rem; color: var(--color-text-light); font-weight: 700; text-transform: uppercase; letter-spacing: .1em; }
+    .contact-card-value { font-weight: 400; color: var(--color-text); font-size: .9rem; }
+    .contact-form-wrapper { background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius-xl); padding: 2.75rem; box-shadow: var(--shadow-sm); }
+    .contact-form-title { font-size: 1.5rem; margin-bottom: .4rem; }
+    .contact-form-subtitle { font-size: .88rem; color: var(--color-text-light); margin-bottom: 2.25rem; font-weight: 300; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+    .form-group { display: flex; flex-direction: column; gap: .45rem; }
     .form-group.full { grid-column: 1 / -1; }
-    .form-label { font-size: .82rem; font-weight: 600; color: var(--color-text); letter-spacing: .02em; }
-    .form-input, .form-select, .form-textarea {
-      width: 100%;
-      padding: .875rem 1rem;
-      border: 1.5px solid var(--color-border);
-      border-radius: var(--radius-sm);
-      font-family: var(--font-body);
-      font-size: .95rem;
-      color: var(--color-text);
-      background: var(--color-white);
-      transition: var(--transition);
-      outline: none;
-    }
-    .form-input:focus, .form-select:focus, .form-textarea:focus {
-      border-color: var(--color-primary);
-      box-shadow: 0 0 0 3px rgba(74,20,140,.1);
-    }
+    .form-label { font-size: .78rem; font-weight: 700; color: var(--color-text-mid); letter-spacing: .06em; text-transform: uppercase; }
+    .form-input, .form-select, .form-textarea { width: 100%; padding: .875rem 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: .92rem; color: var(--color-text); background: var(--color-white); transition: var(--transition); outline: none; font-weight: 300; }
+    .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--color-primary); box-shadow: 0 0 0 3px rgba(106,27,154,.1); }
     .form-textarea { resize: vertical; min-height: 120px; }
     .form-submit { margin-top: .5rem; width: 100%; justify-content: center; }
-    .form-msg { padding: 1rem 1.25rem; border-radius: var(--radius-sm); font-size: .9rem; font-weight: 500; }
-    .form-msg--success { background: rgba(16,185,129,.1); border: 1px solid rgba(16,185,129,.3); color: #065f46; }
-    .form-msg--error   { background: rgba(239,68,68,.1); border: 1px solid rgba(239,68,68,.3); color: #991b1b; }
+    .form-msg { padding: 1rem 1.25rem; border-radius: var(--radius-sm); font-size: .88rem; font-weight: 400; }
+    .form-msg--success { background: rgba(106,27,154,.07); border: 1px solid rgba(106,27,154,.2); color: var(--color-primary-dark); }
+    .form-msg--error   { background: rgba(239,68,68,.06); border: 1px solid rgba(239,68,68,.2); color: #991b1b; }
 
-    /* ============================================================
-       FOOTER
-       ============================================================ */
-    .site-footer { background: var(--color-primary-dark); color: rgba(255,255,255,.8); padding: 4rem 0 0; }
-    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
-    .footer-brand .site-logo { margin-bottom: 1rem; }
-    .footer-brand p { font-size: .875rem; color: rgba(255,255,255,.55); line-height: 1.7; margin-bottom: 1.5rem; }
+    /* FOOTER */
+    .site-footer { background: var(--color-dark); color: rgba(255,255,255,.65); padding: 5rem 0 0; border-top: 1px solid rgba(212,175,55,.12); }
+    .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 4rem; }
+    .footer-brand .site-logo { margin-bottom: 1.25rem; }
+    .footer-brand p { font-size: .875rem; color: rgba(255,255,255,.45); line-height: 1.8; margin-bottom: 1.75rem; font-weight: 300; }
     .footer-social { display: flex; gap: .75rem; }
-    .social-btn {
-      width: 38px; height: 38px;
-      border-radius: var(--radius-sm);
-      background: rgba(255,255,255,.08);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: rgba(255,255,255,.7);
-      font-size: 1rem;
-      transition: var(--transition);
-      border: 1px solid rgba(255,255,255,.1);
-    }
-    .social-btn:hover { background: var(--color-accent); color: var(--color-primary-dark); border-color: var(--color-accent); }
-    .footer-nav h4 { color: var(--color-white); font-family: 'Playfair Display', serif; font-style: italic; font-size: .95rem; font-weight: 700; letter-spacing: .03em; text-transform: none; margin-bottom: 1.25rem; }
-    .footer-nav ul { display: flex; flex-direction: column; gap: .65rem; }
-    .footer-nav a { color: rgba(255,255,255,.55); font-size: .875rem; transition: var(--transition); }
-    .footer-nav a:hover { color: var(--color-accent); padding-left: .25rem; }
-    .footer-nav li { color: rgba(255,255,255,.55); font-size: .875rem; }
-    .footer-bottom {
-      border-top: 1px solid rgba(255,255,255,.08);
-      padding: 1.5rem 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .footer-bottom-text { font-size: .82rem; color: rgba(255,255,255,.4); }
-    .footer-bottom-links { display: flex; gap: 1.5rem; }
-    .footer-bottom-links a { font-size: .82rem; color: rgba(255,255,255,.4); transition: var(--transition); }
+    .social-btn { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.55); transition: var(--transition); border: 1px solid rgba(212,175,55,.12); }
+    .social-btn:hover { background: rgba(212,175,55,.12); color: var(--color-accent); border-color: rgba(212,175,55,.3); }
+    .footer-nav h4 { color: var(--color-accent); font-family: var(--font-body); font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 1.5rem; }
+    .footer-nav ul { display: flex; flex-direction: column; gap: .7rem; }
+    .footer-nav a { color: rgba(255,255,255,.5); font-size: .875rem; transition: var(--transition); font-weight: 300; }
+    .footer-nav a:hover { color: var(--color-accent-light); }
+    .footer-nav li { color: rgba(255,255,255,.5); font-size: .875rem; font-weight: 300; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.06); padding: 1.75rem 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .footer-bottom-text { font-size: .78rem; color: rgba(255,255,255,.3); font-weight: 300; }
+    .footer-bottom-links { display: flex; gap: 2rem; }
+    .footer-bottom-links a { font-size: .78rem; color: rgba(255,255,255,.3); }
     .footer-bottom-links a:hover { color: var(--color-accent); }
 
-    /* ============================================================
-       WHATSAPP FLOAT
-       ============================================================ */
-    .whatsapp-float {
-      position: fixed;
-      bottom: 2rem; right: 2rem;
-      width: 60px; height: 60px;
-      background: #25d366;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 20px rgba(37,211,102,.4);
-      z-index: 999;
-      transition: var(--transition);
-      color: #fff;
-    }
-    .whatsapp-float:hover {
-      background: #1da851;
-      transform: scale(1.1) translateY(-2px);
-      box-shadow: 0 8px 30px rgba(37,211,102,.5);
-    }
-    .whatsapp-float svg { width: 30px; height: 30px; }
+    /* WHATSAPP FLOAT */
+    .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; width: 58px; height: 58px; background: #25d366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,.4); z-index: 999; transition: var(--transition); color: #fff; border: 2px solid rgba(255,255,255,.2); }
+    .whatsapp-float:hover { background: #1da851; transform: scale(1.08) translateY(-2px); }
+    .whatsapp-float svg { width: 28px; height: 28px; }
 
-    /* ============================================================
-       ANIMAÇÕES
-       ============================================================ */
-    @keyframes fadeInDown {
-      from { opacity: 0; transform: translateY(-20px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes fadeInRight {
-      from { opacity: 0; transform: translateX(40px); }
-      to   { opacity: 1; transform: translateX(0); }
-    }
-    .reveal { opacity: 0; transform: translateY(30px); transition: opacity .6s ease, transform .6s ease; }
+    /* ANIMATIONS */
+    @keyframes fadeInDown { from { opacity:0; transform:translateY(-22px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes fadeInRight { from { opacity:0; transform:translateX(42px); } to { opacity:1; transform:translateX(0); } }
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
     .reveal.visible { opacity: 1; transform: none; }
     .reveal-delay-1 { transition-delay: .1s; }
     .reveal-delay-2 { transition-delay: .2s; }
     .reveal-delay-3 { transition-delay: .3s; }
     .reveal-delay-4 { transition-delay: .4s; }
 
-    /* ============================================================
-       ACESSIBILIDADE & EXTRAS
-       ============================================================ */
-    :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; border-radius: 2px; }
+    :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; border-radius: 2px; }
     ::selection { background: var(--color-primary); color: var(--color-white); }
     ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: var(--color-light); }
-    ::-webkit-scrollbar-thumb { background: var(--color-accent); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--color-accent-dark); }
+    ::-webkit-scrollbar-track { background: var(--color-dark); }
+    ::-webkit-scrollbar-thumb { background: var(--color-primary-mid); border-radius: 4px; }
 
-    /* ============================================================
-       RESPONSIVIDADE
-       ============================================================ */
+    /* RESPONSIVE */
     @media (max-width: 1024px) {
       .features-grid { grid-template-columns: repeat(2, 1fr); }
       .steps-grid    { grid-template-columns: repeat(2, 1fr); }
       .steps-grid::before { display: none; }
       .footer-grid   { grid-template-columns: 1fr 1fr; }
-      .hero-inner    { grid-template-columns: 1fr; gap: 3rem; padding: 7rem 0 4rem; }
+      .hero-inner    { grid-template-columns: 1fr; gap: 3.5rem; padding: 7.5rem 0 5rem; }
       .hero-visual   { order: -1; }
     }
     @media (max-width: 768px) {
       .section { padding: 3.5rem 0; }
-      .hero-stats { gap: 1.5rem; }
+      .hero-stats { gap: 2rem; }
       .hero-actions { flex-direction: column; align-items: flex-start; }
       .products-grid, .testimonials-grid { grid-template-columns: 1fr; }
       .about-inner { grid-template-columns: 1fr; gap: 3rem; }
       .about-badge { right: 0; }
       .contact-inner { grid-template-columns: 1fr; gap: 3rem; }
       .cta-inner { flex-direction: column; text-align: center; }
-      .cta-actions { justify-content: center; flex-wrap: wrap; }
+      .cta-actions { align-items: center; }
       .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
       .footer-bottom { flex-direction: column; text-align: center; }
       .main-nav, .header-cta .btn { display: none; }
       .menu-toggle { display: flex; }
-      .main-nav.open {
-        display: flex;
-        position: fixed;
-        top: 76px; left: 0; right: 0;
-        background: var(--color-primary-dark);
-        padding: 1.5rem;
-        border-top: 1px solid rgba(255,255,255,.1);
-      }
+      .main-nav.open { display: flex; position: fixed; top: 78px; left: 0; right: 0; background: var(--color-dark); padding: 1.5rem; border-top: 1px solid rgba(212,175,55,.1); }
       .main-nav.open ul { flex-direction: column; width: 100%; gap: 0; }
-      .main-nav.open a {
-        display: block;
-        padding: .875rem 0;
-        border-bottom: 1px solid rgba(255,255,255,.07);
-        font-size: 1rem;
-      }
+      .main-nav.open a { display: block; padding: .9rem 0; border-bottom: 1px solid rgba(255,255,255,.06); font-size: .9rem; }
       .features-grid, .steps-grid { grid-template-columns: 1fr; }
       .form-grid { grid-template-columns: 1fr; }
-      .badges-inner { gap: 1.5rem; }
+      .badges-inner { gap: 2rem; }
     }
     @media (max-width: 480px) {
       .plate-mercosul { width: 190px; }
       .plate-moto     { width: 130px; }
       .plate-text     { font-size: 1.5rem; }
     }
-    @media print {
-      .site-header, .site-footer, .whatsapp-float, .hero-bg { display: none !important; }
-    }
+    @media print { .site-header, .site-footer, .whatsapp-float { display: none !important; } }
   </style>
 </head>
 <body>
 
-<!-- ================================================================
-  HEADER
-================================================================ -->
 <header class="site-header" id="site-header">
   <div class="container">
     <div class="header-inner">
       <a href="#inicio" class="site-logo" aria-label="ElitePlacas – página inicial">
-        <span class="logo-icon" aria-hidden="true">🚗</span>
+        <span class="logo-icon" aria-hidden="true">👑</span>
         <span class="logo-text">Elite<span>Placas</span></span>
       </a>
       <nav class="main-nav" id="main-nav" aria-label="Menu principal">
@@ -986,19 +432,16 @@
           <li><a href="#inicio">Início</a></li>
           <li><a href="#diferenciais">Diferenciais</a></li>
           <li><a href="#produtos">Produtos</a></li>
-          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#como-funciona">Processo</a></li>
           <li><a href="#sobre">Sobre</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
       </nav>
       <div class="header-cta">
-        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20placas%20veiculares."
-           class="btn btn--accent" target="_blank" rel="noopener noreferrer"
-           aria-label="Solicitar orçamento pelo WhatsApp">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-          </svg>
-          Orçamento
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20placas%20veiculares%20premium."
+           class="btn btn--accent" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Orçamento Premium
         </a>
         <button class="menu-toggle" id="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menu">
           <span></span><span></span><span></span>
@@ -1008,477 +451,250 @@
   </div>
 </header>
 
-<!-- ================================================================
-  HERO
-================================================================ -->
+<!-- HERO — dark luxury purple + gold -->
 <section class="hero" id="inicio" aria-label="Área principal">
   <div class="hero-bg" aria-hidden="true">
-    <div class="hero-bg-pattern"></div>
-    <div class="hero-bg-lines"></div>
-    <div class="hero-floating hero-floating-1"></div>
-    <div class="hero-floating hero-floating-2"></div>
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-bg-texture"></div>
+    <div class="hero-bg-vignette"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
   </div>
   <div class="container">
     <div class="hero-inner">
       <div class="hero-content">
-        <div class="hero-badge" aria-label="Destaque">
-          <span class="hero-badge-dot" aria-hidden="true"></span>
-          Padrão Mercosul Oficial · Autorizado DENATRAN
-        </div>
-        <h1 class="hero-title">
-          Placas <span class="highlight">Veiculares</span><br>Mercosul com Excelência
-        </h1>
-        <p class="hero-subtitle">
-          Fabricamos placas para carros e motos com distinção e precisão, seguindo o padrão Mercosul com tecnologia de ponta e total conformidade com o DENATRAN.
-        </p>
+        <div class="hero-eyebrow">Padrão de Excelência</div>
+        <h1 class="hero-title">A arte de fabricar<br>placas <span class="title-gold">Premium</span></h1>
+        <span class="hero-title-sub">Mercosul · DENATRAN · Qualidade Superior</span>
+        <div class="hero-divider"></div>
+        <p class="hero-subtitle">Fabricamos placas veiculares Mercosul com materiais de primeira linha, tecnologia de precisão e atenção meticulosa a cada detalhe. Porque o seu veículo merece o melhor.</p>
         <div class="hero-actions">
-          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20de%20placas%20veiculares."
-             class="btn btn--accent" target="_blank" rel="noopener noreferrer">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-            </svg>
+          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20premium%20de%20placas%20veiculares." class="btn btn--accent" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             Solicitar Orçamento
           </a>
-          <a href="#produtos" class="btn btn--outline">
-            Ver Produtos
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+          <a href="#produtos" class="btn btn--ghost-gold">Conhecer Produtos</a>
         </div>
-        <div class="hero-stats" role="list" aria-label="Estatísticas">
-          <div class="hero-stat" role="listitem">
-            <div class="hero-stat-number">50k+</div>
-            <div class="hero-stat-label">Placas Entregues</div>
-          </div>
-          <div class="hero-stat" role="listitem">
-            <div class="hero-stat-number">10+</div>
-            <div class="hero-stat-label">Anos de Mercado</div>
-          </div>
-          <div class="hero-stat" role="listitem">
-            <div class="hero-stat-number">98%</div>
-            <div class="hero-stat-label">Clientes Satisfeitos</div>
-          </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="hero-stat-number">15+</div><div class="hero-stat-label">Anos de excelência</div></div>
+          <div class="hero-stat"><div class="hero-stat-number">60k+</div><div class="hero-stat-label">Placas produzidas</div></div>
+          <div class="hero-stat"><div class="hero-stat-number">100%</div><div class="hero-stat-label">Conformidade DENATRAN</div></div>
         </div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="plate-showcase">
-          <div class="plate-card">
-            <div class="plate-card-label">Placa Mercosul — Carro</div>
-            <div class="plate-mercosul">
-              <div class="plate-mercosul-top">
-                <span class="plate-top-country">BRASIL</span>
-                <div class="plate-top-flag">
-                  <span class="flag-bar flag-green"></span>
-                  <span class="flag-bar flag-yellow"></span>
-                  <span class="flag-bar flag-blue"></span>
-                </div>
-                <span class="plate-top-country">BR</span>
-              </div>
-              <div class="plate-mercosul-body">
-                <span class="plate-text">ABC<span>1D23</span></span>
-              </div>
-              <div class="plate-mercosul-bottom"></div>
-            </div>
+      <div class="hero-visual">
+        <div class="plate-showcase-elite">
+          <span class="plate-corner plate-corner-tl"></span>
+          <span class="plate-corner plate-corner-tr"></span>
+          <span class="plate-corner plate-corner-bl"></span>
+          <span class="plate-corner plate-corner-br"></span>
+          <div>
+            <div class="plate-card-label">Placa Mercosul Premium — Carro</div>
+            <div class="plate-mercosul"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">ELT<span>6P24</span></span></div><div class="plate-mercosul-bottom"></div></div>
           </div>
-          <div class="plate-card">
-            <div class="plate-card-label">Placa Mercosul — Moto</div>
-            <div class="plate-mercosul plate-moto">
-              <div class="plate-mercosul-top">
-                <span class="plate-top-country">BRASIL</span>
-                <div class="plate-top-flag">
-                  <span class="flag-bar flag-green"></span>
-                  <span class="flag-bar flag-yellow"></span>
-                  <span class="flag-bar flag-blue"></span>
-                </div>
-                <span class="plate-top-country">BR</span>
-              </div>
-              <div class="plate-mercosul-body">
-                <span class="plate-text">XYZ<span>9A87</span></span>
-              </div>
-              <div class="plate-mercosul-bottom"></div>
-            </div>
+          <div>
+            <div class="plate-card-label">Placa Mercosul Premium — Moto</div>
+            <div class="plate-mercosul plate-moto"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">ELT<span>6M24</span></span></div><div class="plate-mercosul-bottom"></div></div>
           </div>
-          <div class="plate-glow"></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================================================================
-  SELOS + DIFERENCIAIS
-================================================================ -->
-<div id="diferenciais-wrap">
-  <div class="badges-strip">
-    <div class="container">
-      <div class="badges-inner" role="list" aria-label="Selos de qualidade">
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">🛡️</span> Autorizado DENATRAN</div>
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">✅</span> Padrão Mercosul</div>
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">🏭</span> Fabricação Própria</div>
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">🚀</span> Entrega Expressa</div>
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">🔒</span> 100% Seguro</div>
-        <div class="badge-item" role="listitem"><span class="badge-item-icon" aria-hidden="true">🇧🇷</span> Produto Nacional</div>
-      </div>
+<div class="badges-strip">
+  <div class="container">
+    <div class="badges-inner">
+      <div class="badge-item"><span class="badge-item-icon">👑</span> Padrão Premium</div>
+      <div class="badge-item"><span class="badge-item-icon">🛡️</span> Autorizado DENATRAN</div>
+      <div class="badge-item"><span class="badge-item-icon">✦</span> 15 Anos de Excelência</div>
+      <div class="badge-item"><span class="badge-item-icon">🌟</span> Materiais de 1ª Linha</div>
+      <div class="badge-item"><span class="badge-item-icon">📦</span> Entrega Segura</div>
     </div>
   </div>
-
-  <section class="section features" id="diferenciais" aria-labelledby="features-heading">
-    <div class="container">
-      <div class="text-center">
-        <span class="section-tag">Por que nos escolher</span>
-        <h2 class="section-title" id="features-heading">Diferenciais que nos destacam no mercado</h2>
-        <p class="section-subtitle">Combinamos tecnologia de ponta, experiência e atendimento de excelência para entregar a melhor placa veicular do mercado.</p>
-      </div>
-      <div class="features-grid">
-        <div class="feature-card reveal reveal-delay-1" role="article" aria-label="Qualidade Certificada">
-          <div class="feature-icon" aria-hidden="true">🏆</div>
-          <h3 class="feature-title">Qualidade Certificada</h3>
-          <p class="feature-desc">Materiais de alta durabilidade com tratamento UV e resistência às intempéries. Garantia de fábrica em todos os produtos.</p>
-        </div>
-        <div class="feature-card reveal reveal-delay-2" role="article" aria-label="Produção Ágil">
-          <div class="feature-icon" aria-hidden="true">⚡</div>
-          <h3 class="feature-title">Produção Ágil</h3>
-          <p class="feature-desc">Processo automatizado que garante entrega em 24h. Atendemos grandes volumes sem abrir mão da qualidade.</p>
-        </div>
-        <div class="feature-card reveal reveal-delay-3" role="article" aria-label="100% Regularizado">
-          <div class="feature-icon" aria-hidden="true">🔒</div>
-          <h3 class="feature-title">100% Regularizado</h3>
-          <p class="feature-desc">Todas as placas seguem rigorosamente as normas Mercosul e DENATRAN. Documentação completa inclusa.</p>
-        </div>
-        <div class="feature-card reveal reveal-delay-4" role="article" aria-label="Entrega em Todo Brasil">
-          <div class="feature-icon" aria-hidden="true">🚚</div>
-          <h3 class="feature-title">Entrega em Todo Brasil</h3>
-          <p class="feature-desc">Enviamos para qualquer estado. Embalagem reforçada para garantir que sua placa chegue perfeita.</p>
-        </div>
-      </div>
-    </div>
-  </section>
 </div>
 
-<!-- ================================================================
-  PRODUTOS
-================================================================ -->
-<section class="section products" id="produtos" aria-labelledby="products-heading">
+<section class="section features" id="diferenciais">
   <div class="container">
     <div class="text-center">
-      <span class="section-tag">Nossos Produtos</span>
-      <h2 class="section-title" id="products-heading">Placas para todos os veículos</h2>
-      <p class="section-subtitle">Linha completa de placas veiculares Mercosul para carros, motos e veículos especiais, com personalização disponível.</p>
+      <div class="section-tag">Por Que a ElitePlacas</div>
+      <span class="gold-divider"></span>
+      <h2 class="section-title">Excelência em cada detalhe</h2>
+      <p class="section-subtitle">Não fabricamos apenas placas. Fabricamos a identidade oficial do seu veículo — com precisão, qualidade e orgulho.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal reveal-delay-1"><div class="feature-icon">🏆</div><h3 class="feature-title">Materiais Premium</h3><p class="feature-desc">Alumínio aeronáutico de alta pureza com tratamento anticorrosivo. Duradouro em qualquer condição climática do Brasil.</p></div>
+      <div class="feature-card reveal reveal-delay-2"><div class="feature-icon">🎨</div><h3 class="feature-title">Impressão de Precisão</h3><p class="feature-desc">Tecnologia de impressão UV de 1200 DPI com tinta resistente a UV, lavagens e abrasão por mais de 10 anos.</p></div>
+      <div class="feature-card reveal reveal-delay-3"><div class="feature-icon">📋</div><h3 class="feature-title">Conformidade Total</h3><p class="feature-desc">Cada placa produzida segue rigorosamente as normas da Resolução CONTRAN e especificações do DENATRAN.</p></div>
+      <div class="feature-card reveal reveal-delay-4"><div class="feature-icon">🤝</div><h3 class="feature-title">Atendimento Exclusivo</h3><p class="feature-desc">Consultores dedicados para cada cliente. Atendimento personalizado do pedido à entrega com total transparência.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section products" id="produtos">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag">Nossa Linha Premium</div>
+      <span class="gold-divider"></span>
+      <h2 class="section-title">Placas para todos os veículos</h2>
+      <p class="section-subtitle">Uma linha completa de placas Mercosul para carros, motos e frotas com acabamento superior.</p>
     </div>
     <div class="products-grid">
-      <article class="product-card reveal" aria-label="Placa Mercosul para Carro">
-        <div class="product-card-visual bg-blue">
-          <span class="product-card-badge">Mais Vendido</span>
-          <div class="plate-mercosul">
-            <div class="plate-mercosul-top">
-              <span class="plate-top-country">BRASIL</span>
-              <div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div>
-              <span class="plate-top-country">BR</span>
-            </div>
-            <div class="plate-mercosul-body"><span class="plate-text">ABC<span>1D23</span></span></div>
-            <div class="plate-mercosul-bottom"></div>
-          </div>
-        </div>
+      <article class="product-card reveal">
+        <div class="product-card-visual bg-blue"><span class="product-card-badge">👑 Premium</span><div class="plate-mercosul"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">ELT<span>1D23</span></span></div><div class="plate-mercosul-bottom"></div></div></div>
         <div class="product-card-body">
-          <p class="product-card-category">Carro / Utilitário</p>
-          <h3 class="product-card-title">Placa Mercosul para Carro</h3>
-          <p class="product-card-desc">Placa padrão Mercosul para automóveis, seguindo todas as especificações do DENATRAN. Alumínio premium com impressão UV de alta definição.</p>
-          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Placa%20Mercosul%20para%20Carro." class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-            Solicitar Orçamento
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+          <p class="product-card-category">Automóvel</p>
+          <h3 class="product-card-title">Placa Premium para Carro</h3>
+          <p class="product-card-desc">Placa Mercosul para automóveis com alumínio aeronáutico, impressão de alta resolução e acabamento impecável.</p>
+          <a href="https://wa.me/5511999999999?text=Tenho%20interesse%20na%20Placa%20Premium%20para%20Carro." class="btn btn--primary" target="_blank" rel="noopener noreferrer">Solicitar Orçamento</a>
         </div>
       </article>
-      <article class="product-card reveal reveal-delay-2" aria-label="Placa Mercosul para Moto">
-        <div class="product-card-visual bg-navy">
-          <div class="plate-mercosul plate-moto">
-            <div class="plate-mercosul-top">
-              <span class="plate-top-country">BRASIL</span>
-              <div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div>
-              <span class="plate-top-country">BR</span>
-            </div>
-            <div class="plate-mercosul-body"><span class="plate-text">XYZ<span>9A87</span></span></div>
-            <div class="plate-mercosul-bottom"></div>
-          </div>
-        </div>
+      <article class="product-card reveal reveal-delay-2">
+        <div class="product-card-visual bg-navy"><div class="plate-mercosul plate-moto"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">ELT<span>9M87</span></span></div><div class="plate-mercosul-bottom"></div></div></div>
         <div class="product-card-body">
           <p class="product-card-category">Motocicleta</p>
-          <h3 class="product-card-title">Placa Mercosul para Moto</h3>
-          <p class="product-card-desc">Placa Mercosul no formato menor, específica para motocicletas. Resistente a vibração, intempéries e desbotamento.</p>
-          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Placa%20Mercosul%20para%20Moto." class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-            Solicitar Orçamento
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+          <h3 class="product-card-title">Placa Premium para Moto</h3>
+          <p class="product-card-desc">Placa Mercosul para motocicletas com resistência extra à vibração e intempéries. Acabamento de qualidade superior.</p>
+          <a href="https://wa.me/5511999999999?text=Tenho%20interesse%20na%20Placa%20Premium%20para%20Moto." class="btn btn--primary" target="_blank" rel="noopener noreferrer">Solicitar Orçamento</a>
         </div>
       </article>
-      <article class="product-card reveal reveal-delay-3" aria-label="Placa Edição Especial">
-        <div class="product-card-visual bg-dark">
-          <span class="product-card-badge">Premium</span>
-          <div class="plate-mercosul" style="background:#1a0033;border-color:#4a148c;">
-            <div class="plate-mercosul-top" style="background:#2d0066;">
-              <span class="plate-top-country">BRASIL</span>
-              <div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div>
-              <span class="plate-top-country">BR</span>
-            </div>
-            <div class="plate-mercosul-body" style="background:#1a0033;">
-              <span class="plate-text" style="color:#c9a227;">ABC<span style="color:#fff;">1D23</span></span>
-            </div>
-            <div class="plate-mercosul-bottom" style="background:#2d0066;"></div>
-          </div>
-        </div>
+      <article class="product-card reveal reveal-delay-3">
+        <div class="product-card-visual bg-dark"><span class="product-card-badge">Corporativo</span><div class="plate-mercosul" style="background:#0d0010;border-color:#3a0060;"><div class="plate-mercosul-top" style="background:#4a148c;"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body" style="background:#0d0010;"><span class="plate-text" style="color:#d4af37;">ELT<span style="color:#f0d060;">1C00</span></span></div><div class="plate-mercosul-bottom" style="background:#4a148c;"></div></div></div>
         <div class="product-card-body">
-          <p class="product-card-category">Especial / Premium</p>
-          <h3 class="product-card-title">Placa Edição Especial</h3>
-          <p class="product-card-desc">Para veículos que merecem destaque. Placas com acabamento diferenciado, disponíveis em variações autorizadas pelo DETRAN.</p>
-          <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Tenho%20interesse%20nas%20Placas%20Especiais." class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-            Solicitar Orçamento
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
+          <p class="product-card-category">Empresas & Frotas</p>
+          <h3 class="product-card-title">Atendimento Corporativo</h3>
+          <p class="product-card-desc">Programa exclusivo para empresas e revendas. Capacidade produtiva, preços corporativos e atendimento VIP dedicado.</p>
+          <a href="https://wa.me/5511999999999?text=Quero%20saber%20sobre%20o%20atendimento%20corporativo." class="btn btn--primary" target="_blank" rel="noopener noreferrer">Consultar Programa</a>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ================================================================
-  COMO FUNCIONA
-================================================================ -->
-<section class="section how-it-works" id="como-funciona" aria-labelledby="how-heading">
+<section class="section how-it-works" id="como-funciona">
   <div class="container">
     <div class="text-center">
-      <span class="section-tag">Processo simples</span>
-      <h2 class="section-title" id="how-heading">Como funciona o pedido</h2>
-      <p class="section-subtitle">Em apenas 4 passos simples você recebe sua placa Mercosul homologada, onde estiver no Brasil.</p>
+      <div class="section-tag">Nosso Processo</div>
+      <span class="gold-divider"></span>
+      <h2 class="section-title">Simplicidade com excelência</h2>
+      <p class="section-subtitle">Um processo refinado e eficiente para garantir que sua placa chegue perfeita, dentro do prazo.</p>
     </div>
     <div class="steps-grid">
-      <div class="step-card reveal reveal-delay-1" role="article">
-        <div class="step-number" aria-hidden="true">01</div>
-        <h3 class="step-title">Solicitação</h3>
-        <p class="step-desc">Entre em contato pelo WhatsApp ou formulário e informe os dados do seu veículo.</p>
-      </div>
-      <div class="step-card reveal reveal-delay-2" role="article">
-        <div class="step-number" aria-hidden="true">02</div>
-        <h3 class="step-title">Documentação</h3>
-        <p class="step-desc">Envie o CRLV e documentos do proprietário. Verificamos tudo rapidamente.</p>
-      </div>
-      <div class="step-card reveal reveal-delay-3" role="article">
-        <div class="step-number" aria-hidden="true">03</div>
-        <h3 class="step-title">Fabricação</h3>
-        <p class="step-desc">Sua placa é produzida em nossa fábrica com equipamentos de última geração.</p>
-      </div>
-      <div class="step-card reveal reveal-delay-4" role="article">
-        <div class="step-number" aria-hidden="true">04</div>
-        <h3 class="step-title">Entrega</h3>
-        <p class="step-desc">Entregamos em todo o Brasil. Retire em nossa loja ou receba em casa com segurança.</p>
-      </div>
+      <div class="step-card reveal reveal-delay-1"><div class="step-number">I</div><h3 class="step-title">Consulta Inicial</h3><p class="step-desc">Entre em contato e nosso consultor dedicado irá orientar você em cada etapa com atenção personalizada.</p></div>
+      <div class="step-card reveal reveal-delay-2"><div class="step-number">II</div><h3 class="step-title">Análise Documental</h3><p class="step-desc">Verificação cuidadosa de toda a documentação necessária, garantindo conformidade legal completa.</p></div>
+      <div class="step-card reveal reveal-delay-3"><div class="step-number">III</div><h3 class="step-title">Fabricação Premium</h3><p class="step-desc">Sua placa é produzida com os mais exigentes controles de qualidade em nossa fábrica certificada.</p></div>
+      <div class="step-card reveal reveal-delay-4"><div class="step-number">IV</div><h3 class="step-title">Entrega Segura</h3><p class="step-desc">Embalagem especial para proteção total e entrega com rastreamento para qualquer estado do Brasil.</p></div>
     </div>
-    <div class="text-center" style="margin-top:3rem;">
-      <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20iniciar%20meu%20pedido%20de%20placa%20Mercosul." class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-        Iniciar meu Pedido Agora
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </a>
+    <div class="text-center" style="margin-top:3.5rem;">
+      <a href="https://wa.me/5511999999999" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Iniciar Meu Pedido Premium</a>
     </div>
   </div>
 </section>
 
-<!-- ================================================================
-  SOBRE
-================================================================ -->
-<section class="section about" id="sobre" aria-labelledby="about-heading">
+<section class="section about" id="sobre">
   <div class="container">
     <div class="about-inner">
       <div class="about-visual reveal">
-        <div class="about-image-wrapper">
-          <div class="about-image-placeholder">
-            <span class="about-image-icon">🏭</span>
-            <span>Fábrica ElitePlacas</span>
-          </div>
-        </div>
-        <div class="about-badge" aria-hidden="true">
-          <div class="about-badge-icon">🏆</div>
-          <div class="about-badge-text">
-            <strong>+10</strong>
-            <span>Anos fabricando placas</span>
-          </div>
-        </div>
+        <div class="about-image-wrapper"><div class="about-image-placeholder"><span class="about-image-icon">👑</span><span>Fábrica ElitePlacas</span></div></div>
+        <div class="about-badge"><div class="about-badge-icon">🏆</div><div class="about-badge-text"><strong>+15</strong><span>Anos no mercado</span></div></div>
       </div>
       <div class="about-content">
-        <span class="section-tag">Nossa História</span>
-        <h2 class="section-title" id="about-heading">Tradição e inovação em placas veiculares</h2>
-        <p class="lead">Somos especializados na fabricação de placas veiculares Mercosul, com mais de 10 anos de experiência atendendo revendedoras, despachantes e pessoas físicas em todo o Brasil.</p>
-        <p style="color:var(--color-text-light);">Nossa fábrica utiliza tecnologia de impressão UV de alta resolução, garantindo legibilidade, durabilidade e conformidade total com as normas vigentes do DENATRAN e Resolução CONTRAN.</p>
-        <ul class="about-list" role="list">
-          <li class="about-list-item"><span class="about-list-icon" aria-hidden="true">✓</span><span class="about-list-text">Fábrica própria com equipamentos de última geração</span></li>
-          <li class="about-list-item"><span class="about-list-icon" aria-hidden="true">✓</span><span class="about-list-text">Capacidade de produção de 500+ placas por dia</span></li>
-          <li class="about-list-item"><span class="about-list-icon" aria-hidden="true">✓</span><span class="about-list-text">Materiais certificados e de procedência garantida</span></li>
-          <li class="about-list-item"><span class="about-list-icon" aria-hidden="true">✓</span><span class="about-list-text">Atendimento personalizado para empresas e revendas</span></li>
-          <li class="about-list-item"><span class="about-list-icon" aria-hidden="true">✓</span><span class="about-list-text">Rastreabilidade completa de cada placa produzida</span></li>
+        <div class="section-tag">Nossa História</div>
+        <span class="gold-divider"></span>
+        <h2 class="section-title">Quinze anos construindo excelência</h2>
+        <p style="color:var(--color-text-mid);font-size:1.08rem;font-weight:300;line-height:1.8;">A ElitePlacas foi fundada com uma missão clara: elevar o padrão de qualidade da fabricação de placas veiculares no Brasil. Em 15 anos, construímos uma reputação inabalável de precisão, confiabilidade e excelência no atendimento.</p>
+        <p style="color:var(--color-text-light);font-weight:300;line-height:1.8;">Nossos processos são auditados regularmente e nossas instalações utilizam tecnologia de ponta para garantir que cada placa que sai de nossa fábrica seja perfeita — sem exceções.</p>
+        <ul class="about-list">
+          <li class="about-list-item"><span class="about-list-icon">✦</span><span class="about-list-text">Fábrica própria com certificação ISO e equipamentos de precisão</span></li>
+          <li class="about-list-item"><span class="about-list-icon">✦</span><span class="about-list-text">Mais de 60.000 placas produzidas com zero registros de não conformidade</span></li>
+          <li class="about-list-item"><span class="about-list-icon">✦</span><span class="about-list-text">Atendimento B2B premium para revendas, despachantes e frotas corporativas</span></li>
+          <li class="about-list-item"><span class="about-list-icon">✦</span><span class="about-list-text">Consultor dedicado para acompanhar cada pedido do início ao fim</span></li>
         </ul>
-        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20empresa%20e%20os%20produtos." class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-          Fale Conosco
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
+        <a href="https://wa.me/5511999999999" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Converse com um Consultor</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================================================================
-  DEPOIMENTOS
-================================================================ -->
-<section class="section testimonials" id="depoimentos" aria-labelledby="testimonials-heading">
+<section class="section testimonials" id="depoimentos">
   <div class="container">
     <div class="text-center">
-      <span class="section-tag">Depoimentos</span>
-      <h2 class="section-title" id="testimonials-heading">O que nossos clientes dizem</h2>
-      <p class="section-subtitle">Mais de 50 mil clientes já confiaram em nós. Veja o que eles têm a dizer.</p>
+      <div class="section-tag">Depoimentos</div>
+      <span class="gold-divider"></span>
+      <h2 class="section-title">A opinião de quem escolheu o melhor</h2>
+      <p class="section-subtitle">Clientes que valorizam qualidade confiam na ElitePlacas há anos.</p>
     </div>
     <div class="testimonials-grid">
-      <article class="testimonial-card reveal reveal-delay-1" aria-label="Depoimento de Carlos Silva">
-        <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
-        <blockquote class="testimonial-text">"Serviço impecável! Recebi a placa do meu carro em 24h, perfeita, com toda a documentação. Recomendo sem hesitar."</blockquote>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar" aria-hidden="true">CS</div>
-          <div>
-            <div class="testimonial-name">Carlos Silva</div>
-            <div class="testimonial-role">Proprietário de veículo, SP</div>
-          </div>
-        </div>
+      <article class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-stars">★★★★★</div>
+        <blockquote class="testimonial-text">"Trabalho com despachante há 12 anos e nunca vi qualidade tão consistente. As placas da ElitePlacas têm um acabamento que supera qualquer concorrente."</blockquote>
+        <div class="testimonial-author"><div class="testimonial-avatar">MM</div><div><div class="testimonial-name">Marina Monteiro</div><div class="testimonial-role">Despachante, SP</div></div></div>
       </article>
-      <article class="testimonial-card reveal reveal-delay-2" aria-label="Depoimento de Ana Rodrigues">
-        <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
-        <blockquote class="testimonial-text">"Trabalho como despachante e são meu fornecedor de placas há 5 anos. Qualidade constante, entrega pontual e atendimento excelente."</blockquote>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar" aria-hidden="true">AR</div>
-          <div>
-            <div class="testimonial-name">Ana Rodrigues</div>
-            <div class="testimonial-role">Despachante, MG</div>
-          </div>
-        </div>
+      <article class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-stars">★★★★★</div>
+        <blockquote class="testimonial-text">"Encomendo placas para a frota da empresa há 5 anos. O atendimento personalizado e a qualidade Premium fazem toda a diferença no nosso dia a dia."</blockquote>
+        <div class="testimonial-author"><div class="testimonial-avatar">BR</div><div><div class="testimonial-name">Bruno Ramos</div><div class="testimonial-role">Gestor de Frota, RS</div></div></div>
       </article>
-      <article class="testimonial-card reveal reveal-delay-3" aria-label="Depoimento de Marcos Pereira">
-        <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
-        <blockquote class="testimonial-text">"Placa da minha moto chegou em perfeito estado, embalagem ótima. O processo pelo WhatsApp foi super rápido e prático."</blockquote>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar" aria-hidden="true">MP</div>
-          <div>
-            <div class="testimonial-name">Marcos Pereira</div>
-            <div class="testimonial-role">Motociclista, RJ</div>
-          </div>
-        </div>
+      <article class="testimonial-card reveal reveal-delay-3">
+        <div class="testimonial-stars">★★★★★</div>
+        <blockquote class="testimonial-text">"Placa perfeita, embalagem excelente e entregue no prazo. Para quem busca qualidade real sem compromisso, a ElitePlacas é a única escolha."</blockquote>
+        <div class="testimonial-author"><div class="testimonial-avatar">FS</div><div><div class="testimonial-name">Felipe Santos</div><div class="testimonial-role">Colecionador de automóveis, MG</div></div></div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ================================================================
-  CTA
-================================================================ -->
-<section class="cta-section" id="cta" aria-labelledby="cta-heading">
+<section class="cta-section" id="cta">
   <div class="container">
     <div class="cta-inner">
       <div class="cta-content">
-        <h2 class="cta-title" id="cta-heading">Pronto para solicitar sua placa Mercosul?</h2>
-        <p class="cta-subtitle">Entre em contato agora pelo WhatsApp e receba seu orçamento em minutos. Atendemos carros, motos e frotas.</p>
+        <span class="cta-eyebrow">Padrão Elite</span>
+        <h2 class="cta-title">Seu veículo merece uma placa à sua altura</h2>
+        <p class="cta-subtitle">Entre em contato com nossos consultores e receba uma proposta personalizada com atendimento exclusivo.</p>
       </div>
       <div class="cta-actions">
-        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20de%20placas%20Mercosul." class="btn btn--cta-primary" target="_blank" rel="noopener noreferrer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-          </svg>
-          Falar no WhatsApp
+        <a href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20uma%20proposta%20premium." class="btn btn--accent" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Falar com Consultor
         </a>
-        <a href="#contato" class="btn btn--cta-secondary">Formulário de Contato</a>
+        <a href="#contato" class="btn btn--ghost-gold">Formulário de Contato</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================================================================
-  CONTATO
-================================================================ -->
-<section class="section contact" id="contato" aria-labelledby="contact-heading">
+<section class="section contact" id="contato">
   <div class="container">
     <div class="contact-inner">
       <div class="contact-info">
-        <span class="section-tag">Fale Conosco</span>
-        <h2 class="section-title" id="contact-heading">Entre em contato</h2>
-        <p class="section-subtitle">Estamos prontos para atender seu pedido. Escolha o canal de contato de sua preferência.</p>
-        <div class="contact-cards" role="list">
-          <div class="contact-card" role="listitem">
-            <div class="contact-card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            </div>
-            <div>
-              <div class="contact-card-label">WhatsApp</div>
-              <a href="https://wa.me/5511999999999" class="contact-card-value" target="_blank" rel="noopener noreferrer">(11) 9 9999-9999</a>
-            </div>
+        <div class="section-tag">Atendimento Elite</div>
+        <span class="gold-divider"></span>
+        <h2 class="section-title">Entre em contato</h2>
+        <p class="section-subtitle">Nossos consultores estão prontos para oferecer a melhor experiência de atendimento do setor.</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
+            <div><div class="contact-card-label">WhatsApp</div><div class="contact-card-value"><a href="https://wa.me/5511999999999">(11) 9 9999-9999</a></div></div>
           </div>
-          <div class="contact-card" role="listitem">
-            <div class="contact-card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 7.8 19.79 19.79 0 01.07 4.18 2 2 0 012.06 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.18 9.91a16 16 0 006.91 6.91l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
-            </div>
-            <div>
-              <div class="contact-card-label">Telefone</div>
-              <a href="tel:+5511999999999" class="contact-card-value">(11) 9 9999-9999</a>
-            </div>
+          <div class="contact-card">
+            <div class="contact-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div><div class="contact-card-label">E-mail</div><div class="contact-card-value"><a href="mailto:contato@eliteplacas.com.br">contato@eliteplacas.com.br</a></div></div>
           </div>
-          <div class="contact-card" role="listitem">
-            <div class="contact-card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </div>
-            <div>
-              <div class="contact-card-label">E-mail</div>
-              <a href="mailto:contato@eliteplacas.com.br" class="contact-card-value">contato@eliteplacas.com.br</a>
-            </div>
-          </div>
-          <div class="contact-card" role="listitem">
-            <div class="contact-card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <div>
-              <div class="contact-card-label">Endereço</div>
-              <span class="contact-card-value">Av. Paulista, 1500 – São Paulo, SP</span>
-            </div>
+          <div class="contact-card">
+            <div class="contact-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="contact-card-label">Endereço</div><div class="contact-card-value">Rua do Comércio, 1200 – Belo Horizonte, MG</div></div>
           </div>
         </div>
       </div>
       <div class="contact-form-wrapper">
-        <h3 class="contact-form-title">Envie uma mensagem</h3>
-        <p class="contact-form-subtitle">Preencha o formulário e entraremos em contato em até 2 horas.</p>
-        <form id="pv-contact-form" class="form-grid" novalidate aria-label="Formulário de contato">
-          <div class="form-group">
-            <label class="form-label" for="pv-name">Nome *</label>
-            <input type="text" id="pv-name" name="name" class="form-input" placeholder="Seu nome completo" required autocomplete="name">
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="pv-email">E-mail *</label>
-            <input type="email" id="pv-email" name="email" class="form-input" placeholder="seu@email.com" required autocomplete="email">
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="pv-phone">Telefone / WhatsApp</label>
-            <input type="tel" id="pv-phone" name="phone" class="form-input" placeholder="(11) 9 9999-9999" autocomplete="tel">
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="pv-type">Tipo de Placa</label>
-            <select id="pv-type" name="type" class="form-select">
-              <option value="">Selecione...</option>
-              <option value="carro">Placa para Carro</option>
-              <option value="moto">Placa para Moto</option>
-              <option value="especial">Placa Especial</option>
-              <option value="frota">Frota / Empresa</option>
-              <option value="segunda-via">Segunda Via</option>
-            </select>
-          </div>
-          <div class="form-group full">
-            <label class="form-label" for="pv-message">Mensagem *</label>
-            <textarea id="pv-message" name="message" class="form-textarea" placeholder="Descreva seu pedido ou dúvida..." required></textarea>
-          </div>
-          <div class="form-group full">
-            <button type="submit" class="btn btn--primary form-submit" id="pv-submit">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-              Enviar Mensagem
-            </button>
-          </div>
+        <h3 class="contact-form-title">Solicite sua proposta</h3>
+        <p class="contact-form-subtitle">Preencha o formulário e um consultor entrará em contato em breve.</p>
+        <form id="pv-contact-form" class="form-grid" novalidate>
+          <div class="form-group"><label class="form-label" for="pv-name">Nome *</label><input type="text" id="pv-name" name="name" class="form-input" placeholder="Seu nome completo" required autocomplete="name"></div>
+          <div class="form-group"><label class="form-label" for="pv-email">E-mail *</label><input type="email" id="pv-email" name="email" class="form-input" placeholder="seu@email.com" required autocomplete="email"></div>
+          <div class="form-group"><label class="form-label" for="pv-phone">Telefone / WhatsApp</label><input type="tel" id="pv-phone" name="phone" class="form-input" placeholder="(11) 9 9999-9999" autocomplete="tel"></div>
+          <div class="form-group"><label class="form-label" for="pv-type">Tipo de Placa</label><select id="pv-type" name="type" class="form-select"><option value="">Selecione...</option><option value="carro">Placa para Carro</option><option value="moto">Placa para Moto</option><option value="frota">Frota Corporativa</option><option value="especial">Placa Especial</option><option value="segunda-via">Segunda Via</option></select></div>
+          <div class="form-group full"><label class="form-label" for="pv-message">Mensagem *</label><textarea id="pv-message" name="message" class="form-textarea" placeholder="Descreva sua necessidade..." required></textarea></div>
+          <div class="form-group full"><button type="submit" class="btn btn--primary form-submit" id="pv-submit">Enviar Solicitação</button></div>
           <div id="pv-form-message" class="form-group full" style="display:none;" role="alert" aria-live="polite"></div>
         </form>
       </div>
@@ -1486,36 +702,24 @@
   </div>
 </section>
 
-<!-- ================================================================
-  FOOTER
-================================================================ -->
-<footer class="site-footer" aria-label="Rodapé do site">
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="#inicio" class="site-logo" aria-label="ElitePlacas">
-          <span class="logo-icon" aria-hidden="true">🚗</span>
-          <span class="logo-text">Elite<span>Placas</span></span>
-        </a>
-        <p>Fabricamos placas veiculares Mercosul com excelência, distinção e total conformidade com a legislação brasileira. Atendemos todo o Brasil.</p>
-        <div class="footer-social" aria-label="Redes sociais">
-          <a href="https://wa.me/5511999999999" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          </a>
-          <a href="#" class="social-btn" aria-label="Instagram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-          </a>
-          <a href="#" class="social-btn" aria-label="Facebook">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
-          </a>
+        <a href="#inicio" class="site-logo"><span class="logo-icon">👑</span><span class="logo-text">Elite<span>Placas</span></span></a>
+        <p>Quinze anos fabricando as melhores placas Mercosul do Brasil. Para quem não abre mão da excelência em cada detalhe.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/5511999999999" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
         </div>
       </div>
-      <nav class="footer-nav" aria-label="Navegação do rodapé">
+      <nav class="footer-nav">
         <h4>Navegação</h4>
         <ul>
           <li><a href="#inicio">Início</a></li>
           <li><a href="#produtos">Produtos</a></li>
-          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#como-funciona">Processo</a></li>
           <li><a href="#sobre">Sobre Nós</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
@@ -1523,162 +727,51 @@
       <div class="footer-nav">
         <h4>Produtos</h4>
         <ul>
-          <li><a href="#produtos">Placa Carro Mercosul</a></li>
-          <li><a href="#produtos">Placa Moto Mercosul</a></li>
+          <li><a href="#produtos">Placa Carro Premium</a></li>
+          <li><a href="#produtos">Placa Moto Premium</a></li>
+          <li><a href="#produtos">Frota Corporativa</a></li>
           <li><a href="#produtos">Placa Especial</a></li>
-          <li><a href="#produtos">Placa Personalizada</a></li>
           <li><a href="#produtos">Segunda Via</a></li>
         </ul>
       </div>
       <div class="footer-nav">
         <h4>Contato</h4>
         <ul>
-          <li><a href="tel:+5511999999999">📞 (11) 9 9999-9999</a></li>
+          <li><a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">💬 (11) 9 9999-9999</a></li>
           <li><a href="mailto:contato@eliteplacas.com.br">✉️ contato@eliteplacas.com.br</a></li>
-          <li>📍 Av. Paulista, 1500 – SP</li>
-          <li><a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li>
+          <li>📍 Rua do Comércio, 1200 – BH, MG</li>
         </ul>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
     <div class="container" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
-      <p class="footer-bottom-text">&copy; 2026 <strong>ElitePlacas</strong>. Todos os direitos reservados.</p>
-      <nav class="footer-bottom-links" aria-label="Links legais">
-        <a href="#">Política de Privacidade</a>
-        <a href="#">Termos de Uso</a>
-      </nav>
+      <p class="footer-bottom-text">&copy; 2026 <strong style="color:rgba(255,255,255,.5);">ElitePlacas</strong>. Todos os direitos reservados.</p>
+      <nav class="footer-bottom-links"><a href="#">Privacidade</a><a href="#">Termos</a></nav>
     </div>
   </div>
 </footer>
 
 <script>
-(function () {
+(function(){
   'use strict';
-  var WA_NUMBER = '5511999999999';
-  var WA_BASE   = 'https://wa.me/' + WA_NUMBER;
-
-  var header = document.getElementById('site-header');
-  function updateHeader() {
-    if (!header) return;
-    header.classList.toggle('scrolled', window.scrollY > 50);
-  }
-  window.addEventListener('scroll', updateHeader, { passive: true });
-  updateHeader();
-
-  var toggle = document.getElementById('menu-toggle');
-  var nav    = document.getElementById('main-nav');
-  if (toggle && nav) {
-    toggle.addEventListener('click', function () {
-      var isOpen = nav.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(isOpen));
-      toggle.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
-      var spans = toggle.querySelectorAll('span');
-      if (isOpen) {
-        spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
-        spans[1].style.opacity   = '0';
-        spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
-      } else {
-        spans.forEach(function (s) { s.style.transform = ''; s.style.opacity = ''; });
-      }
-    });
-    nav.querySelectorAll('a').forEach(function (link) {
-      link.addEventListener('click', function () {
-        nav.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-        toggle.querySelectorAll('span').forEach(function (s) { s.style.transform = ''; s.style.opacity = ''; });
-      });
-    });
-  }
-
-  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-    anchor.addEventListener('click', function (e) {
-      var id = anchor.getAttribute('href').slice(1);
-      if (!id) return;
-      var target = document.getElementById(id);
-      if (!target) return;
-      e.preventDefault();
-      var top = target.getBoundingClientRect().top + window.scrollY - 80;
-      window.scrollTo({ top: top, behavior: 'smooth' });
-    });
-  });
-
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { entry.target.classList.add('visible'); io.unobserve(entry.target); }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-  } else {
-    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('visible'); });
-  }
-
-  function animateCounter(el, end, suffix) {
-    var step = end / (1800 / 16); var current = 0;
-    var timer = setInterval(function () {
-      current += step;
-      if (current >= end) { current = end; clearInterval(timer); }
-      el.textContent = Math.floor(current).toLocaleString('pt-BR') + suffix;
-    }, 16);
-  }
-  var statsObserver = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (!entry.isIntersecting) return;
-      var el = entry.target; var raw = el.dataset.count || el.textContent;
-      var suffix = raw.replace(/[0-9.,]/g, ''); var number = parseFloat(raw.replace(/[^0-9.]/g, ''));
-      if (!isNaN(number)) animateCounter(el, number, suffix);
-      statsObserver.unobserve(el);
-    });
-  }, { threshold: 0.5 });
-  document.querySelectorAll('.hero-stat-number').forEach(function (el) { el.dataset.count = el.textContent; statsObserver.observe(el); });
-
-  var waFloat = document.createElement('a');
-  waFloat.href = WA_BASE + '?text=' + encodeURIComponent('Olá! Gostaria de um orçamento de placas veiculares.');
-  waFloat.target = '_blank'; waFloat.rel = 'noopener noreferrer';
-  waFloat.className = 'whatsapp-float';
-  waFloat.setAttribute('aria-label', 'Falar no WhatsApp');
-  waFloat.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
-  document.body.appendChild(waFloat);
-
-  var form = document.getElementById('pv-contact-form');
-  var msgBox = document.getElementById('pv-form-message');
-  var submit = document.getElementById('pv-submit');
-  var typeLabels = { 'carro':'Placa para Carro','moto':'Placa para Moto','especial':'Placa Especial','frota':'Frota / Empresa','segunda-via':'Segunda Via' };
-
-  if (form && msgBox && submit) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var nameEl = form.querySelector('#pv-name'); var emailEl = form.querySelector('#pv-email');
-      var phoneEl = form.querySelector('#pv-phone'); var typeEl = form.querySelector('#pv-type');
-      var msgEl = form.querySelector('#pv-message');
-      if (!nameEl.value.trim() || !emailEl.value.trim() || !msgEl.value.trim()) { showMsg('error', 'Por favor, preencha todos os campos obrigatórios.'); return; }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value.trim())) { showMsg('error', 'Por favor, insira um e-mail válido.'); return; }
-      var text = 'Olá! Recebi uma mensagem pelo site:\n\n' + '👤 Nome: ' + nameEl.value.trim() + '\n' + '📧 E-mail: ' + emailEl.value.trim() + '\n' + (phoneEl.value.trim() ? '📱 Telefone: ' + phoneEl.value.trim() + '\n' : '') + (typeEl.value ? '🚗 Tipo: ' + (typeLabels[typeEl.value] || typeEl.value) + '\n' : '') + '\n💬 Mensagem:\n' + msgEl.value.trim();
-      window.open(WA_BASE + '?text=' + encodeURIComponent(text), '_blank');
-      showMsg('success', 'Redirecionando para o WhatsApp… Obrigado pelo contato!');
-      form.reset();
-    });
-  }
-
-  function showMsg(type, text) {
-    if (!msgBox) return;
-    msgBox.className = 'form-group full form-msg form-msg--' + type;
-    msgBox.textContent = text; msgBox.style.display = 'block';
-    msgBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    setTimeout(function () { msgBox.style.display = 'none'; }, 8000);
-  }
-
-  var phoneInput = document.getElementById('pv-phone');
-  if (phoneInput) {
-    phoneInput.addEventListener('input', function () {
-      var v = this.value.replace(/\D/g, '').slice(0, 11);
-      if (v.length >= 11) v = v.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
-      else if (v.length >= 7) v = v.replace(/(\d{2})(\d{4,5})(\d{0,4})/, '($1) $2-$3');
-      else if (v.length >= 3) v = v.replace(/(\d{2})(\d+)/, '($1) $2');
-      this.value = v;
-    });
-  }
+  var WA_NUMBER='5511999999999';
+  var WA_BASE='https://wa.me/'+WA_NUMBER;
+  var header=document.getElementById('site-header');
+  function updateHeader(){ if(header) header.classList.toggle('scrolled',window.scrollY>50); }
+  window.addEventListener('scroll',updateHeader,{passive:true}); updateHeader();
+  var toggle=document.getElementById('menu-toggle'),nav=document.getElementById('main-nav');
+  if(toggle&&nav){ toggle.addEventListener('click',function(){ var o=nav.classList.toggle('open'); toggle.setAttribute('aria-expanded',String(o)); var s=toggle.querySelectorAll('span'); if(o){s[0].style.transform='rotate(45deg) translate(5px,5px)';s[1].style.opacity='0';s[2].style.transform='rotate(-45deg) translate(5px,-5px)';}else{s.forEach(function(x){x.style.transform='';x.style.opacity='';});} }); nav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); toggle.querySelectorAll('span').forEach(function(x){x.style.transform='';x.style.opacity='';}); }); }); }
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){ a.addEventListener('click',function(e){ var id=a.getAttribute('href').slice(1); if(!id) return; var t=document.getElementById(id); if(!t) return; e.preventDefault(); window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-80,behavior:'smooth'}); }); });
+  if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);} }); },{threshold:.1,rootMargin:'0px 0px -40px 0px'}); document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);}); }else{ document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');}); }
+  function animateCounter(el,end,suffix){ var step=end/(1800/16),current=0; var timer=setInterval(function(){ current+=step; if(current>=end){current=end;clearInterval(timer);} el.textContent=Math.floor(current).toLocaleString('pt-BR')+suffix; },16); }
+  var so=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(!e.isIntersecting) return; var el=e.target,raw=el.dataset.count||el.textContent; var suffix=raw.replace(/[0-9.,]/g,''),number=parseFloat(raw.replace(/[^0-9.]/g,'')); if(!isNaN(number)) animateCounter(el,number,suffix); so.unobserve(el); }); },{threshold:.5}); document.querySelectorAll('.hero-stat-number').forEach(function(el){el.dataset.count=el.textContent;so.observe(el);});
+  var waFloat=document.createElement('a'); waFloat.href=WA_BASE+'?text='+encodeURIComponent('Olá! Gostaria de um orçamento premium de placas veiculares.'); waFloat.target='_blank'; waFloat.rel='noopener noreferrer'; waFloat.className='whatsapp-float'; waFloat.setAttribute('aria-label','Falar no WhatsApp'); waFloat.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>'; document.body.appendChild(waFloat);
+  var form=document.getElementById('pv-contact-form'),msgBox=document.getElementById('pv-form-message');
+  var typeLabels={'carro':'Placa para Carro','moto':'Placa para Moto','frota':'Frota Corporativa','especial':'Placa Especial','segunda-via':'Segunda Via'};
+  if(form&&msgBox){ form.addEventListener('submit',function(e){ e.preventDefault(); var n=form.querySelector('#pv-name'),em=form.querySelector('#pv-email'),ph=form.querySelector('#pv-phone'),tp=form.querySelector('#pv-type'),ms=form.querySelector('#pv-message'); if(!n.value.trim()||!em.value.trim()||!ms.value.trim()){showMsg('error','Por favor, preencha todos os campos obrigatórios.');return;} if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())){showMsg('error','Por favor, insira um e-mail válido.');return;} var text='Olá! Solicitação via site:\n\n👤 Nome: '+n.value.trim()+'\n📧 E-mail: '+em.value.trim()+'\n'+(ph.value.trim()?'📱 Telefone: '+ph.value.trim()+'\n':'')+(tp.value?'🏷️ Tipo: '+(typeLabels[tp.value]||tp.value)+'\n':'')+'\n💬 Mensagem:\n'+ms.value.trim(); window.open(WA_BASE+'?text='+encodeURIComponent(text),'_blank'); showMsg('success','Redirecionando para o WhatsApp. Em breve nosso consultor entrará em contato.'); form.reset(); }); }
+  function showMsg(type,text){ if(!msgBox) return; msgBox.className='form-group full form-msg form-msg--'+type; msgBox.textContent=text; msgBox.style.display='block'; msgBox.scrollIntoView({behavior:'smooth',block:'nearest'}); setTimeout(function(){msgBox.style.display='none';},8000); }
+  var ph=document.getElementById('pv-phone'); if(ph){ ph.addEventListener('input',function(){ var v=this.value.replace(/\D/g,'').slice(0,11); if(v.length>=11) v=v.replace(/(\d{2})(\d{5})(\d{4})/,'($1) $2-$3'); else if(v.length>=7) v=v.replace(/(\d{2})(\d{4,5})(\d{0,4})/,'($1) $2-$3'); else if(v.length>=3) v=v.replace(/(\d{2})(\d+)/,'($1) $2'); this.value=v; }); }
 })();
 </script>
 </body>
