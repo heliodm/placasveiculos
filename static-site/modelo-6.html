@@ -21,19 +21,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --color-primary:      #6a1b9a;
-      --color-primary-dark: #4a148c;
-      --color-primary-mid:  #7b1fa2;
+      --color-primary:      #003087;
+      --color-primary-dark: #001a4d;
+      --color-primary-mid:  #0040b8;
       --color-accent:       #d4af37;
       --color-accent-light: #f0d060;
       --color-accent-dark:  #b8942a;
-      --color-dark:         #12001e;
-      --color-dark-mid:     #1a0028;
-      --color-dark-soft:    #22003a;
+      --color-dark:         #000d26;
+      --color-dark-mid:     #001040;
+      --color-dark-soft:    #001a60;
       --color-white:        #ffffff;
       --color-off-white:    #faf8ff;
       --color-light:        #f3eeff;
-      --color-text:         #1a0028;
+      --color-text:         #001040;
       --color-text-mid:     #4a3060;
       --color-text-light:   #7a6090;
       --color-border:       #e1d4f5;
@@ -43,10 +43,10 @@
       --radius-md:  12px;
       --radius-lg:  20px;
       --radius-xl:  32px;
-      --shadow-sm:  0 2px 10px rgba(106,27,154,.08);
-      --shadow-md:  0 10px 40px rgba(106,27,154,.14);
-      --shadow-lg:  0 24px 64px rgba(106,27,154,.20);
-      --shadow-xl:  0 40px 100px rgba(106,27,154,.28);
+      --shadow-sm:  0 2px 10px rgba(0,48,135,.08);
+      --shadow-md:  0 10px 40px rgba(0,48,135,.14);
+      --shadow-lg:  0 24px 64px rgba(0,48,135,.20);
+      --shadow-xl:  0 40px 100px rgba(0,48,135,.28);
       --shadow-gold: 0 4px 20px rgba(212,175,55,.3);
       --transition: all .35s cubic-bezier(.4,0,.2,1);
       --container-max: 1180px;
@@ -110,9 +110,9 @@
     .btn--primary {
       background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary-mid));
       color: var(--color-white);
-      box-shadow: 0 4px 20px rgba(106,27,154,.4), inset 0 1px 0 rgba(255,255,255,.1);
+      box-shadow: 0 4px 20px rgba(0,48,135,.4), inset 0 1px 0 rgba(255,255,255,.1);
     }
-    .btn--primary:hover { background: linear-gradient(135deg, #38006b, var(--color-primary-dark)); color: var(--color-white); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(106,27,154,.5); }
+    .btn--primary:hover { background: linear-gradient(135deg, #001a80, var(--color-primary-dark)); color: var(--color-white); transform: translateY(-2px); box-shadow: 0 8px 32px rgba(0,48,135,.5); }
     .btn--accent {
       background: linear-gradient(135deg, var(--color-accent-dark), var(--color-accent));
       color: var(--color-dark); box-shadow: var(--shadow-gold);
@@ -162,7 +162,7 @@
       background: var(--color-dark);
     }
     .hero-bg { position: absolute; inset: 0; overflow: hidden; }
-    .hero-bg-gradient { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 70% at 70% 50%, rgba(106,27,154,.4) 0%, transparent 60%), radial-gradient(ellipse 50% 50% at 20% 80%, rgba(74,20,140,.3) 0%, transparent 50%), var(--color-dark); }
+    .hero-bg-gradient { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 70% at 70% 50%, rgba(0,48,135,.4) 0%, transparent 60%), radial-gradient(ellipse 50% 50% at 20% 80%, rgba(0,26,77,.3) 0%, transparent 50%), var(--color-dark); }
     .hero-bg-texture { position: absolute; inset: 0; background-image: repeating-linear-gradient(45deg, transparent, transparent 80px, rgba(212,175,55,.012) 80px, rgba(212,175,55,.012) 82px); }
     .hero-bg-vignette { position: absolute; inset: 0; background: radial-gradient(ellipse 100% 100% at 50% 50%, transparent 40%, rgba(0,0,0,.4) 100%); }
     .hero-orb { position: absolute; border-radius: 50%; filter: blur(100px); }
@@ -200,7 +200,7 @@
       border: 1px solid rgba(212,175,55,.18);
       border-radius: var(--radius-xl);
     }
-    .plate-showcase-elite::before { content: ''; position: absolute; inset: 0; border-radius: var(--radius-xl); background: linear-gradient(135deg, rgba(106,27,154,.12), rgba(212,175,55,.06)); }
+    .plate-showcase-elite::before { content: ''; position: absolute; inset: 0; border-radius: var(--radius-xl); background: linear-gradient(135deg, rgba(0,48,135,.12), rgba(212,175,55,.06)); }
     .plate-corner { position: absolute; width: 20px; height: 20px; border-color: var(--color-accent); border-style: solid; opacity: .5; }
     .plate-corner-tl { top: 12px; left: 12px; border-width: 1px 0 0 1px; }
     .plate-corner-tr { top: 12px; right: 12px; border-width: 1px 1px 0 0; }
@@ -209,20 +209,8 @@
     .plate-card-label { font-size: .68rem; color: rgba(212,175,55,.7); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; text-align: center; margin-bottom: .75rem; }
 
     /* PLATE MOCKUP */
-    .plate-mercosul { width: 240px; height: 80px; background: #fff; border-radius: 6px; border: 2px solid #ccc; position: relative; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,.35), 0 0 0 1px rgba(212,175,55,.1); display: flex; flex-direction: column; font-family: var(--font-heading); }
-    .plate-mercosul-top { background: var(--color-primary); height: 18px; display: flex; align-items: center; justify-content: space-between; padding: 0 6px; flex-shrink: 0; }
-    .plate-top-country { color: #fff; font-size: .5rem; font-weight: 700; letter-spacing: .08em; }
-    .plate-top-flag { display: flex; gap: 1px; align-items: center; }
-    .flag-bar { width: 3px; height: 9px; border-radius: 1px; }
-    .flag-green  { background: #009c3b; }
-    .flag-yellow { background: #FFDF00; }
-    .flag-blue   { background: #002776; }
-    .plate-mercosul-body { flex: 1; display: flex; align-items: center; justify-content: center; padding: 0 8px; }
-    .plate-text { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; letter-spacing: .15em; color: #1a1a1a; text-transform: uppercase; }
-    .plate-text span { color: var(--color-primary); }
-    .plate-mercosul-bottom { height: 8px; background: var(--color-primary); flex-shrink: 0; }
-    .plate-moto { width: 160px; height: 80px; }
-    .plate-moto .plate-text { font-size: 1.4rem; }
+    .plate-mercosul { width: 240px; height: auto; display: block; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,.35); transition: var(--transition); }
+    .plate-moto { width: 140px; }
 
     /* BADGES STRIP */
     .badges-strip { background: var(--color-dark-mid); border-top: 1px solid rgba(212,175,55,.12); border-bottom: 1px solid rgba(212,175,55,.12); padding: 1.75rem 0; }
@@ -239,9 +227,9 @@
       transition: var(--transition); position: relative;
     }
     .feature-card::after { content: ''; position: absolute; bottom: 0; left: 1.5rem; right: 1.5rem; height: 2px; background: linear-gradient(90deg, var(--color-accent-dark), var(--color-accent-light)); transform: scaleX(0); transition: var(--transition); border-radius: 1px; }
-    .feature-card:hover { border-color: rgba(106,27,154,.18); box-shadow: var(--shadow-md); transform: translateY(-5px); }
+    .feature-card:hover { border-color: rgba(0,48,135,.18); box-shadow: var(--shadow-md); transform: translateY(-5px); }
     .feature-card:hover::after { transform: scaleX(1); }
-    .feature-icon { width: 54px; height: 54px; border-radius: 50%; background: rgba(106,27,154,.07); border: 1px solid rgba(106,27,154,.12); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 1.3rem; }
+    .feature-icon { width: 54px; height: 54px; border-radius: 50%; background: rgba(0,48,135,.07); border: 1px solid rgba(0,48,135,.12); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 1.3rem; }
     .feature-title { font-size: 1.05rem; font-family: var(--font-heading); font-weight: 700; color: var(--color-dark); margin-bottom: .6rem; }
     .feature-desc { font-size: .88rem; color: var(--color-text-light); line-height: 1.65; margin: 0; font-weight: 300; }
 
@@ -255,7 +243,7 @@
     .product-card:hover { border-color: rgba(212,175,55,.4); transform: translateY(-8px); box-shadow: 0 24px 60px rgba(0,0,0,.4); }
     .product-card-visual { height: 220px; display: flex; align-items: center; justify-content: center; padding: 2rem; position: relative; overflow: hidden; }
     .product-card-visual.bg-blue  { background: linear-gradient(135deg, var(--color-dark-soft), var(--color-primary-dark)); }
-    .product-card-visual.bg-navy  { background: linear-gradient(135deg, #0d001a, #2a004a); }
+    .product-card-visual.bg-navy  { background: linear-gradient(135deg, #000d26, #001a60); }
     .product-card-visual.bg-dark  { background: linear-gradient(135deg, #080008, #1a0030); }
     .product-card-visual::after { content: ''; position: absolute; bottom: 0; left: 15%; right: 15%; height: 1px; background: linear-gradient(90deg, transparent, var(--color-accent), transparent); }
     .product-card-visual .plate-mercosul { transition: var(--transition); }
@@ -298,7 +286,7 @@
     .testimonials .section-subtitle { color: rgba(255,255,255,.5); }
     .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
     .testimonial-card { background: rgba(255,255,255,.04); border: 1px solid rgba(212,175,55,.1); border-radius: var(--radius-lg); padding: 2.25rem; transition: var(--transition); }
-    .testimonial-card:hover { background: rgba(106,27,154,.08); border-color: rgba(212,175,55,.3); transform: translateY(-4px); }
+    .testimonial-card:hover { background: rgba(0,48,135,.08); border-color: rgba(212,175,55,.3); transform: translateY(-4px); }
     .testimonial-stars { display: flex; gap: .2rem; margin-bottom: 1.25rem; color: var(--color-accent); font-size: .9rem; }
     .testimonial-text { color: rgba(255,255,255,.75); font-size: .92rem; line-height: 1.8; margin-bottom: 1.75rem; font-style: italic; font-weight: 300; }
     .testimonial-author { display: flex; align-items: center; gap: 1rem; }
@@ -321,8 +309,8 @@
     .contact-info .section-subtitle { margin-bottom: 2.5rem; }
     .contact-cards { display: flex; flex-direction: column; gap: 1rem; }
     .contact-card { display: flex; align-items: center; gap: 1.1rem; padding: 1.3rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border); background: var(--color-white); transition: var(--transition); }
-    .contact-card:hover { border-color: rgba(106,27,154,.2); box-shadow: var(--shadow-sm); }
-    .contact-card-icon { width: 46px; height: 46px; border-radius: 50%; background: rgba(106,27,154,.07); border: 1px solid rgba(106,27,154,.12); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; color: var(--color-primary); }
+    .contact-card:hover { border-color: rgba(0,48,135,.2); box-shadow: var(--shadow-sm); }
+    .contact-card-icon { width: 46px; height: 46px; border-radius: 50%; background: rgba(0,48,135,.07); border: 1px solid rgba(0,48,135,.12); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; color: var(--color-primary); }
     .contact-card-label { font-size: .68rem; color: var(--color-text-light); font-weight: 700; text-transform: uppercase; letter-spacing: .1em; }
     .contact-card-value { font-weight: 400; color: var(--color-text); font-size: .9rem; }
     .contact-form-wrapper { background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius-xl); padding: 2.75rem; box-shadow: var(--shadow-sm); }
@@ -333,11 +321,11 @@
     .form-group.full { grid-column: 1 / -1; }
     .form-label { font-size: .78rem; font-weight: 700; color: var(--color-text-mid); letter-spacing: .06em; text-transform: uppercase; }
     .form-input, .form-select, .form-textarea { width: 100%; padding: .875rem 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: .92rem; color: var(--color-text); background: var(--color-white); transition: var(--transition); outline: none; font-weight: 300; }
-    .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--color-primary); box-shadow: 0 0 0 3px rgba(106,27,154,.1); }
+    .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--color-primary); box-shadow: 0 0 0 3px rgba(0,48,135,.1); }
     .form-textarea { resize: vertical; min-height: 120px; }
     .form-submit { margin-top: .5rem; width: 100%; justify-content: center; }
     .form-msg { padding: 1rem 1.25rem; border-radius: var(--radius-sm); font-size: .88rem; font-weight: 400; }
-    .form-msg--success { background: rgba(106,27,154,.07); border: 1px solid rgba(106,27,154,.2); color: var(--color-primary-dark); }
+    .form-msg--success { background: rgba(0,48,135,.07); border: 1px solid rgba(0,48,135,.2); color: var(--color-primary-dark); }
     .form-msg--error   { background: rgba(239,68,68,.06); border: 1px solid rgba(239,68,68,.2); color: #991b1b; }
 
     /* FOOTER */
@@ -413,7 +401,6 @@
     @media (max-width: 480px) {
       .plate-mercosul { width: 190px; }
       .plate-moto     { width: 130px; }
-      .plate-text     { font-size: 1.5rem; }
     }
     @media print { .site-header, .site-footer, .whatsapp-float { display: none !important; } }
   </style>
@@ -489,11 +476,11 @@
           <span class="plate-corner plate-corner-br"></span>
           <div>
             <div class="plate-card-label">Placa Mercosul Premium — Carro</div>
-            <div class="plate-mercosul"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">ELT<span>6P24</span></span></div><div class="plate-mercosul-bottom"></div></div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" class="plate-mercosul" role="img" aria-label="Placa Mercosul para Carro"><defs><linearGradient id="pbg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f0ede6"/><stop offset="100%" stop-color="#dedad2"/></linearGradient><linearGradient id="psh1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0.55"/><stop offset="40%" stop-color="#fff" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.07"/></linearGradient><filter id="pf1"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.35"/></filter></defs><rect x="2" y="2" width="396" height="126" rx="7" fill="url(#pbg1)" filter="url(#pf1)"/><rect x="2" y="2" width="396" height="126" rx="7" fill="none" stroke="#003087" stroke-width="2.5"/><path d="M9,2 L391,2 Q398,2 398,9 L398,29 L2,29 L2,9 Q2,2 9,2Z" fill="#003087"/><text x="16" y="21" font-family="Arial Black,Impact,Arial,sans-serif" font-size="11.5" font-weight="900" fill="white" letter-spacing="1.8">BRASIL</text><polygon points="183,6 196,15 183,24 170,15" fill="#009c3b"/><polygon points="183,9 193,15 183,21 173,15" fill="#FFDF00"/><circle cx="183" cy="15" r="5.8" fill="#002776"/><path d="M178,17 Q183,11 188,17" fill="none" stroke="white" stroke-width="0.9" stroke-linecap="round"/><circle cx="181" cy="13.5" r="0.9" fill="white"/><circle cx="185" cy="13" r="0.9" fill="white"/><circle cx="183" cy="17" r="0.9" fill="white"/><text x="204" y="20" font-family="Arial,sans-serif" font-size="9" fill="#FFD700" letter-spacing="3">★★★★</text><text x="384" y="21" font-family="Arial Black,Impact,Arial,sans-serif" font-size="12" font-weight="900" fill="white" text-anchor="end" letter-spacing="1">BR</text><text x="200" y="97" font-family="Courier New,Lucida Console,Courier,monospace" font-size="52" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="5">ABC1D23</text><path d="M2,110 L398,110 L398,120 Q398,128 391,128 L9,128 Q2,128 2,120 L2,110Z" fill="#003087"/><text x="200" y="123" font-family="Arial,Helvetica,sans-serif" font-size="8.5" fill="white" text-anchor="middle" letter-spacing="1.5">SÃO PAULO — SP</text><rect x="2" y="2" width="396" height="126" rx="7" fill="url(#psh1)" pointer-events="none"/><circle cx="34" cy="66" r="4.5" fill="#c8c0b2" stroke="#a09880" stroke-width="1"/><circle cx="34" cy="66" r="2" fill="#8a8070"/><line x1="32.6" y1="66" x2="35.4" y2="66" stroke="#5a5050" stroke-width="0.8"/><line x1="34" y1="64.6" x2="34" y2="67.4" stroke="#5a5050" stroke-width="0.8"/><circle cx="366" cy="66" r="4.5" fill="#c8c0b2" stroke="#a09880" stroke-width="1"/><circle cx="366" cy="66" r="2" fill="#8a8070"/><line x1="364.6" y1="66" x2="367.4" y2="66" stroke="#5a5050" stroke-width="0.8"/><line x1="366" y1="64.6" x2="366" y2="67.4" stroke="#5a5050" stroke-width="0.8"/></svg>
           </div>
           <div>
             <div class="plate-card-label">Placa Mercosul Premium — Moto</div>
-            <div class="plate-mercosul plate-moto"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">ELT<span>6M24</span></span></div><div class="plate-mercosul-bottom"></div></div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 190" class="plate-mercosul plate-moto" role="img" aria-label="Placa Mercosul para Moto"><defs><linearGradient id="mbg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f0ede6"/><stop offset="100%" stop-color="#dedad2"/></linearGradient><linearGradient id="msh2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0.55"/><stop offset="40%" stop-color="#fff" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.07"/></linearGradient><filter id="mf2"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.35"/></filter></defs><rect x="1" y="1" width="148" height="188" rx="6" fill="url(#mbg2)" filter="url(#mf2)"/><rect x="1" y="1" width="148" height="188" rx="6" fill="none" stroke="#003087" stroke-width="2"/><path d="M6,1 L144,1 Q149,1 149,6 L149,25 L1,25 L1,6 Q1,1 6,1Z" fill="#003087"/><text x="10" y="17" font-family="Arial Black,Impact,Arial,sans-serif" font-size="7.5" font-weight="900" fill="white" letter-spacing="1">BRASIL</text><polygon points="78,4 85,12 78,20 71,12" fill="#009c3b"/><polygon points="78,6 83,12 78,18 73,12" fill="#FFDF00"/><circle cx="78" cy="12" r="4" fill="#002776"/><path d="M74.5,14 Q78,9 81.5,14" fill="none" stroke="white" stroke-width="0.7" stroke-linecap="round"/><circle cx="77" cy="11" r="0.6" fill="white"/><circle cx="79.5" cy="10.5" r="0.6" fill="white"/><circle cx="78" cy="14" r="0.6" fill="white"/><text x="88" y="17" font-family="Arial,sans-serif" font-size="7" fill="#FFD700" letter-spacing="1">★★</text><text x="142" y="17" font-family="Arial Black,Impact,Arial,sans-serif" font-size="8" font-weight="900" fill="white" text-anchor="end">BR</text><text x="75" y="85" font-family="Courier New,Lucida Console,Courier,monospace" font-size="42" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="2">XYZ</text><line x1="12" y1="100" x2="138" y2="100" stroke="#003087" stroke-width="2"/><text x="75" y="158" font-family="Courier New,Lucida Console,Courier,monospace" font-size="38" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="2">9A87</text><path d="M1,172 L149,172 L149,182 Q149,188 144,188 L6,188 Q1,188 1,182 L1,172Z" fill="#003087"/><text x="75" y="183" font-family="Arial,Helvetica,sans-serif" font-size="6.5" fill="white" text-anchor="middle" letter-spacing="1">SÃO PAULO</text><rect x="1" y="1" width="148" height="188" rx="6" fill="url(#msh2)" pointer-events="none"/><circle cx="75" cy="183" r="3" fill="#c8c0b2" stroke="#a09880" stroke-width="0.8"/><circle cx="75" cy="183" r="1.4" fill="#8a8070"/></svg>
           </div>
         </div>
       </div>
@@ -540,7 +527,7 @@
     </div>
     <div class="products-grid">
       <article class="product-card reveal">
-        <div class="product-card-visual bg-blue"><span class="product-card-badge">👑 Premium</span><div class="plate-mercosul"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">ELT<span>1D23</span></span></div><div class="plate-mercosul-bottom"></div></div></div>
+        <div class="product-card-visual bg-blue"><span class="product-card-badge">👑 Premium</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" class="plate-mercosul" role="img" aria-label="Placa Mercosul para Carro"><defs><linearGradient id="pbg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f0ede6"/><stop offset="100%" stop-color="#dedad2"/></linearGradient><linearGradient id="psh3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0.55"/><stop offset="40%" stop-color="#fff" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.07"/></linearGradient><filter id="pf3"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.35"/></filter></defs><rect x="2" y="2" width="396" height="126" rx="7" fill="url(#pbg3)" filter="url(#pf3)"/><rect x="2" y="2" width="396" height="126" rx="7" fill="none" stroke="#003087" stroke-width="2.5"/><path d="M9,2 L391,2 Q398,2 398,9 L398,29 L2,29 L2,9 Q2,2 9,2Z" fill="#003087"/><text x="16" y="21" font-family="Arial Black,Impact,Arial,sans-serif" font-size="11.5" font-weight="900" fill="white" letter-spacing="1.8">BRASIL</text><polygon points="183,6 196,15 183,24 170,15" fill="#009c3b"/><polygon points="183,9 193,15 183,21 173,15" fill="#FFDF00"/><circle cx="183" cy="15" r="5.8" fill="#002776"/><path d="M178,17 Q183,11 188,17" fill="none" stroke="white" stroke-width="0.9" stroke-linecap="round"/><circle cx="181" cy="13.5" r="0.9" fill="white"/><circle cx="185" cy="13" r="0.9" fill="white"/><circle cx="183" cy="17" r="0.9" fill="white"/><text x="204" y="20" font-family="Arial,sans-serif" font-size="9" fill="#FFD700" letter-spacing="3">★★★★</text><text x="384" y="21" font-family="Arial Black,Impact,Arial,sans-serif" font-size="12" font-weight="900" fill="white" text-anchor="end" letter-spacing="1">BR</text><text x="200" y="97" font-family="Courier New,Lucida Console,Courier,monospace" font-size="52" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="5">ABC1D23</text><path d="M2,110 L398,110 L398,120 Q398,128 391,128 L9,128 Q2,128 2,120 L2,110Z" fill="#003087"/><text x="200" y="123" font-family="Arial,Helvetica,sans-serif" font-size="8.5" fill="white" text-anchor="middle" letter-spacing="1.5">SÃO PAULO — SP</text><rect x="2" y="2" width="396" height="126" rx="7" fill="url(#psh3)" pointer-events="none"/><circle cx="34" cy="66" r="4.5" fill="#c8c0b2" stroke="#a09880" stroke-width="1"/><circle cx="34" cy="66" r="2" fill="#8a8070"/><line x1="32.6" y1="66" x2="35.4" y2="66" stroke="#5a5050" stroke-width="0.8"/><line x1="34" y1="64.6" x2="34" y2="67.4" stroke="#5a5050" stroke-width="0.8"/><circle cx="366" cy="66" r="4.5" fill="#c8c0b2" stroke="#a09880" stroke-width="1"/><circle cx="366" cy="66" r="2" fill="#8a8070"/><line x1="364.6" y1="66" x2="367.4" y2="66" stroke="#5a5050" stroke-width="0.8"/><line x1="366" y1="64.6" x2="366" y2="67.4" stroke="#5a5050" stroke-width="0.8"/></svg></div>
         <div class="product-card-body">
           <p class="product-card-category">Automóvel</p>
           <h3 class="product-card-title">Placa Premium para Carro</h3>
@@ -549,7 +536,7 @@
         </div>
       </article>
       <article class="product-card reveal reveal-delay-2">
-        <div class="product-card-visual bg-navy"><div class="plate-mercosul plate-moto"><div class="plate-mercosul-top"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body"><span class="plate-text">ELT<span>9M87</span></span></div><div class="plate-mercosul-bottom"></div></div></div>
+        <div class="product-card-visual bg-navy"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 190" class="plate-mercosul plate-moto" role="img" aria-label="Placa Mercosul para Moto"><defs><linearGradient id="mbg4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f0ede6"/><stop offset="100%" stop-color="#dedad2"/></linearGradient><linearGradient id="msh4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0.55"/><stop offset="40%" stop-color="#fff" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.07"/></linearGradient><filter id="mf4"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.35"/></filter></defs><rect x="1" y="1" width="148" height="188" rx="6" fill="url(#mbg4)" filter="url(#mf4)"/><rect x="1" y="1" width="148" height="188" rx="6" fill="none" stroke="#003087" stroke-width="2"/><path d="M6,1 L144,1 Q149,1 149,6 L149,25 L1,25 L1,6 Q1,1 6,1Z" fill="#003087"/><text x="10" y="17" font-family="Arial Black,Impact,Arial,sans-serif" font-size="7.5" font-weight="900" fill="white" letter-spacing="1">BRASIL</text><polygon points="78,4 85,12 78,20 71,12" fill="#009c3b"/><polygon points="78,6 83,12 78,18 73,12" fill="#FFDF00"/><circle cx="78" cy="12" r="4" fill="#002776"/><path d="M74.5,14 Q78,9 81.5,14" fill="none" stroke="white" stroke-width="0.7" stroke-linecap="round"/><circle cx="77" cy="11" r="0.6" fill="white"/><circle cx="79.5" cy="10.5" r="0.6" fill="white"/><circle cx="78" cy="14" r="0.6" fill="white"/><text x="88" y="17" font-family="Arial,sans-serif" font-size="7" fill="#FFD700" letter-spacing="1">★★</text><text x="142" y="17" font-family="Arial Black,Impact,Arial,sans-serif" font-size="8" font-weight="900" fill="white" text-anchor="end">BR</text><text x="75" y="85" font-family="Courier New,Lucida Console,Courier,monospace" font-size="42" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="2">XYZ</text><line x1="12" y1="100" x2="138" y2="100" stroke="#003087" stroke-width="2"/><text x="75" y="158" font-family="Courier New,Lucida Console,Courier,monospace" font-size="38" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="2">9A87</text><path d="M1,172 L149,172 L149,182 Q149,188 144,188 L6,188 Q1,188 1,182 L1,172Z" fill="#003087"/><text x="75" y="183" font-family="Arial,Helvetica,sans-serif" font-size="6.5" fill="white" text-anchor="middle" letter-spacing="1">SÃO PAULO</text><rect x="1" y="1" width="148" height="188" rx="6" fill="url(#msh4)" pointer-events="none"/><circle cx="75" cy="183" r="3" fill="#c8c0b2" stroke="#a09880" stroke-width="0.8"/><circle cx="75" cy="183" r="1.4" fill="#8a8070"/></svg></div>
         <div class="product-card-body">
           <p class="product-card-category">Motocicleta</p>
           <h3 class="product-card-title">Placa Premium para Moto</h3>
@@ -558,7 +545,7 @@
         </div>
       </article>
       <article class="product-card reveal reveal-delay-3">
-        <div class="product-card-visual bg-dark"><span class="product-card-badge">Corporativo</span><div class="plate-mercosul" style="background:#0d0010;border-color:#3a0060;"><div class="plate-mercosul-top" style="background:#4a148c;"><span class="plate-top-country">BRASIL</span><div class="plate-top-flag"><span class="flag-bar flag-green"></span><span class="flag-bar flag-yellow"></span><span class="flag-bar flag-blue"></span></div><span class="plate-top-country">BR</span></div><div class="plate-mercosul-body" style="background:#0d0010;"><span class="plate-text" style="color:#d4af37;">ELT<span style="color:#f0d060;">1C00</span></span></div><div class="plate-mercosul-bottom" style="background:#4a148c;"></div></div></div>
+        <div class="product-card-visual bg-dark"><span class="product-card-badge">Corporativo</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" class="plate-mercosul" role="img" aria-label="Placa Mercosul para Carro"><defs><linearGradient id="pbg5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f0ede6"/><stop offset="100%" stop-color="#dedad2"/></linearGradient><linearGradient id="psh5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0.55"/><stop offset="40%" stop-color="#fff" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.07"/></linearGradient><filter id="pf5"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.35"/></filter></defs><rect x="2" y="2" width="396" height="126" rx="7" fill="url(#pbg5)" filter="url(#pf5)"/><rect x="2" y="2" width="396" height="126" rx="7" fill="none" stroke="#003087" stroke-width="2.5"/><path d="M9,2 L391,2 Q398,2 398,9 L398,29 L2,29 L2,9 Q2,2 9,2Z" fill="#003087"/><text x="16" y="21" font-family="Arial Black,Impact,Arial,sans-serif" font-size="11.5" font-weight="900" fill="white" letter-spacing="1.8">BRASIL</text><polygon points="183,6 196,15 183,24 170,15" fill="#009c3b"/><polygon points="183,9 193,15 183,21 173,15" fill="#FFDF00"/><circle cx="183" cy="15" r="5.8" fill="#002776"/><path d="M178,17 Q183,11 188,17" fill="none" stroke="white" stroke-width="0.9" stroke-linecap="round"/><circle cx="181" cy="13.5" r="0.9" fill="white"/><circle cx="185" cy="13" r="0.9" fill="white"/><circle cx="183" cy="17" r="0.9" fill="white"/><text x="204" y="20" font-family="Arial,sans-serif" font-size="9" fill="#FFD700" letter-spacing="3">★★★★</text><text x="384" y="21" font-family="Arial Black,Impact,Arial,sans-serif" font-size="12" font-weight="900" fill="white" text-anchor="end" letter-spacing="1">BR</text><text x="200" y="97" font-family="Courier New,Lucida Console,Courier,monospace" font-size="52" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="5">ABC1D23</text><path d="M2,110 L398,110 L398,120 Q398,128 391,128 L9,128 Q2,128 2,120 L2,110Z" fill="#003087"/><text x="200" y="123" font-family="Arial,Helvetica,sans-serif" font-size="8.5" fill="white" text-anchor="middle" letter-spacing="1.5">SÃO PAULO — SP</text><rect x="2" y="2" width="396" height="126" rx="7" fill="url(#psh5)" pointer-events="none"/><circle cx="34" cy="66" r="4.5" fill="#c8c0b2" stroke="#a09880" stroke-width="1"/><circle cx="34" cy="66" r="2" fill="#8a8070"/><line x1="32.6" y1="66" x2="35.4" y2="66" stroke="#5a5050" stroke-width="0.8"/><line x1="34" y1="64.6" x2="34" y2="67.4" stroke="#5a5050" stroke-width="0.8"/><circle cx="366" cy="66" r="4.5" fill="#c8c0b2" stroke="#a09880" stroke-width="1"/><circle cx="366" cy="66" r="2" fill="#8a8070"/><line x1="364.6" y1="66" x2="367.4" y2="66" stroke="#5a5050" stroke-width="0.8"/><line x1="366" y1="64.6" x2="366" y2="67.4" stroke="#5a5050" stroke-width="0.8"/></svg></div>
         <div class="product-card-body">
           <p class="product-card-category">Empresas & Frotas</p>
           <h3 class="product-card-title">Atendimento Corporativo</h3>
